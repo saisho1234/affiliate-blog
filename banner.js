@@ -73,6 +73,14 @@
       px: 'https://www11.a8.net/0.gif?a8mat=4BGH3H+G5OISY+1N1U+609HU',
       color: '#7c3aed',
       label: '詳細を見る →'
+    },
+    {
+      name: 'クラウティ',
+      desc: 'オンライン英会話｜無料体験レッスンあり・家族で分けあえる',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BGUE3+YJ5V6+46SW+5YJRM',
+      px: 'https://www15.a8.net/0.gif?a8mat=4BGUE3+YJ5V6+46SW+5YJRM',
+      color: '#e11d48',
+      label: '無料体験を見る →'
     }
   ];
 
@@ -89,15 +97,13 @@
   else if (path.includes('vpn-comparison')) idx = 6; // スイカVPN
   else if (path.includes('vpn') || path.includes('security') || path.includes('privacy') || path.includes('ablenet')) idx = 5;
   else if (path.includes('chatgpt-freelance') || path.includes('ai-side-job')) idx = 7; // Karigo
-  else if (path.includes('deepl')) {
-    idx = 1;
-    // deepl記事では翻訳文脈に合わせたNotta訴求に上書き
-    programs[1] = Object.assign({}, programs[1], {
-      desc: 'AI翻訳42言語対応＋文字起こし｜月3時間無料・登録60秒',
-      label: '無料で翻訳を試す →'
-    });
+  // DeepL・翻訳・英会話系: Nottaは有料契約のみ報酬で11月4,000imp/成果0。無料体験で報酬のクラウティへ(2026-11-28)
+  else if (path.includes('deepl') || path.includes('translate') || path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) {
+    idx = 8;
+    if (path.includes('deepl') || path.includes('translate')) {
+      programs[8] = Object.assign({}, programs[8], { desc: '翻訳に頼らず話せる英語へ｜オンライン英会話の無料体験あり' });
+    }
   }
-  else if (path.includes('translate') || path.includes('ai-translate')) idx = 1;
   else if (path.includes('design') || path.includes('canva') || path.includes('miri') || path.includes('gamma') || path.includes('free-ai')) idx = 0;
   else if (path.includes('writing') || path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity')) idx = 1;
   else idx = 0; // デフォルト: MiriCanvas
