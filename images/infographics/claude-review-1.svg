@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" width="800" height="1040" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="800" height="1040" fill="#f8fafc" rx="16"/>
+<rect x="0" y="0" width="800" height="84" fill="#2563eb" rx="16"/><rect x="0" y="68" width="800" height="16" fill="#2563eb"/>
+<text x="400" y="52" text-anchor="middle" fill="white" font-size="32" font-weight="bold">Claudeが特に得意な7つのこと</text>
+<rect x="28" y="108" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="164" r="28" fill="#2563eb"/>
+<text x="75" y="174" text-anchor="middle" fill="white" font-size="28" font-weight="bold">1</text>
+<text x="122" y="156" fill="#1e293b" font-size="28" font-weight="bold">長文の要約・分析</text>
+<text x="122" y="192" fill="#475569" font-size="24">10万字の論文やマニュアルも一気に読み込む</text>
+<rect x="28" y="234" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="290" r="28" fill="#2563eb"/>
+<text x="75" y="300" text-anchor="middle" fill="white" font-size="28" font-weight="bold">2</text>
+<text x="122" y="282" fill="#1e293b" font-size="28" font-weight="bold">コーディング補助</text>
+<text x="122" y="318" fill="#475569" font-size="24">原因説明→修正コード→再発防止策まで提示</text>
+<rect x="28" y="360" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="416" r="28" fill="#2563eb"/>
+<text x="75" y="426" text-anchor="middle" fill="white" font-size="28" font-weight="bold">3</text>
+<text x="122" y="408" fill="#1e293b" font-size="28" font-weight="bold">英文ライティング・校正</text>
+<text x="122" y="444" fill="#475569" font-size="24">ビジネス英語の微妙なニュアンスを添削</text>
+<rect x="28" y="486" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="542" r="28" fill="#2563eb"/>
+<text x="75" y="552" text-anchor="middle" fill="white" font-size="28" font-weight="bold">4</text>
+<text x="122" y="534" fill="#1e293b" font-size="28" font-weight="bold">感情的に繊細な文章</text>
+<text x="122" y="570" fill="#475569" font-size="24">謝罪文・お悔やみ・クレーム対応メール</text>
+<rect x="28" y="612" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="668" r="28" fill="#2563eb"/>
+<text x="75" y="678" text-anchor="middle" fill="white" font-size="28" font-weight="bold">5</text>
+<text x="122" y="660" fill="#1e293b" font-size="28" font-weight="bold">データ分析・CSV解析</text>
+<text x="122" y="696" fill="#475569" font-size="24">数字の背景にある仮説まで提示</text>
+<rect x="28" y="738" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="794" r="28" fill="#2563eb"/>
+<text x="75" y="804" text-anchor="middle" fill="white" font-size="28" font-weight="bold">6</text>
+<text x="122" y="786" fill="#1e293b" font-size="28" font-weight="bold">研究レポートの作成</text>
+<text x="122" y="822" fill="#475569" font-size="24">序論→先行研究→考察→結論の構成</text>
+<rect x="28" y="864" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="920" r="28" fill="#2563eb"/>
+<text x="75" y="930" text-anchor="middle" fill="white" font-size="28" font-weight="bold">7</text>
+<text x="122" y="912" fill="#1e293b" font-size="28" font-weight="bold">システム設計の相談</text>
+<text x="122" y="948" fill="#475569" font-size="24">要件整理→技術選定→構成案→注意点</text>
+<text x="400" y="1016" text-anchor="middle" fill="#94a3b8" font-size="24">AI navi (ai-navi.app)｜記事本文の内容をもとに作成</text>
+</svg>

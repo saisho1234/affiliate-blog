@@ -1878,3 +1878,80 @@ main img, article img, .article-wrap img { border-radius: 6px; }
   .summary-box, .summary-3lines, .point-box, .highlight-box, .experience-box, .author-experience, .article-toc, .toc { padding: 16px 16px !important; }
   :is(.article-body, .article-container, .content-section, .article-content) > :is(ul, ol):not([class]):not([style]) { padding: 14px 14px 10px; }
 }
+
+/* =====================================================================
+   文字の壁を減らす改修（2026-11-28）
+   人気ブログ（マクリン・ヒトデブログ等）の作りを参考に、
+   ①スマホの記事冒頭を短く ②目次は高さを抑える ③表は必ず横スクロール
+   ④囲みの見出しラベル ⑤段落間のリズム を整える。
+   ===================================================================== */
+
+/* --- ① 著者ボックス: スマホでは「アイコン＋名前＋肩書き」の1行に圧縮 --- */
+@media (max-width: 768px) {
+  .author-box { gap: 10px !important; padding: 10px 14px !important; margin: 14px 0 !important; align-items: center !important; }
+  .author-box .author-avatar, .author-box > img { flex-shrink: 0; }
+  .author-box .author-avatar img, .author-box > img, .author-box .author-avatar { width: 36px !important; height: 36px !important; min-width: 36px; }
+  .author-box .author-bio, .author-box .author-info p, .author-box .author-info .author-links { display: none !important; }
+  .author-box .author-name, .author-box .author-info h4 { font-size: .88rem !important; margin: 0 !important; line-height: 1.4; }
+  .author-box .author-title, .author-box .author-info .author-title { font-size: .74rem !important; margin: 0 !important; line-height: 1.4; }
+  /* 冒頭の体験談は文字を一段小さく、余白を詰める */
+  .article-header ~ .author-experience, .article-wrap > .author-experience:first-of-type { padding: 14px 16px !important; margin: 14px 0 !important; }
+  .article-header ~ .author-experience p, .article-wrap > .author-experience:first-of-type p { font-size: .9rem !important; line-height: 1.8 !important; }
+  /* 冒頭アイキャッチは帯状に（スクロール量を減らす） */
+  .article-hero-img { margin: 12px 0 16px !important; }
+  .article-hero-img img { height: 120px !important; margin: 0 !important; object-fit: cover; }
+  .article-meta { font-size: .78rem; gap: 4px 12px; }
+  .article-header h1, main > h1, article > h1 { font-size: 1.35rem; line-height: 1.5; }
+}
+
+/* --- ② 目次: 項目が多くても高さを抑え、中でスクロール（PC 420px / スマホ 260px） --- */
+.article-toc > ol, .article-toc > ul, .toc > ol, .toc > ul {
+  max-height: 420px; overflow-y: auto; overscroll-behavior: contain;
+  /* 下に続きがあることを示す影（スクロールしきると消える） */
+  background:
+    linear-gradient(#fff 30%, rgba(255,255,255,0)) center top / 100% 24px no-repeat local,
+    linear-gradient(rgba(255,255,255,0), #fff 70%) center bottom / 100% 24px no-repeat local,
+    radial-gradient(farthest-side at 50% 0, rgba(0,0,0,.12), transparent) center top / 100% 8px no-repeat scroll,
+    radial-gradient(farthest-side at 50% 100%, rgba(0,0,0,.12), transparent) center bottom / 100% 8px no-repeat scroll;
+  margin-bottom: 0 !important;
+}
+.article-toc ol ol, .article-toc ul ul, .toc ol ol, .toc ul ul { max-height: none; overflow: visible; background: none; }
+@media (max-width: 768px) {
+  .article-toc > ol, .article-toc > ul, .toc > ol, .toc > ul { max-height: 260px; }
+  .article-toc, .toc { margin: 20px 0 28px !important; padding: 14px 14px !important; }
+  .article-toc li, .toc li { font-size: .9rem !important; line-height: 1.6 !important; margin-bottom: .35em !important; }
+}
+
+/* --- ③ 表: 囲み（.table-wrap 等）が無い表もスマホでは横スクロール（画面外に切れない） --- */
+@media (max-width: 768px) {
+  :is(main, article, .article-wrap) table:not(:is(.table-wrapper, .compare-table-wrap, .table-wrap, .tbl-scroll, [style*="overflow"]) table) {
+    display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  :is(main, article, .article-wrap) table th, :is(main, article, .article-wrap) table td { white-space: normal; }
+}
+
+/* --- ④ 囲みの見出しラベル（point-box / summary-box で使用） --- */
+.box-label { font-weight: 700; color: var(--primary) !important; font-size: .95rem !important; margin: 0 0 8px !important; letter-spacing: .04em; }
+.box-label::before { content: ""; display: inline-block; width: .5em; height: .5em; background: var(--accent); border-radius: 50%; margin-right: .5em; vertical-align: .1em; }
+.point-box > ul, .point-box > ol { margin: 0; padding-left: 1.4em; }
+.point-box > ul > li, .point-box > ol > li { margin-bottom: .3em; }
+.point-box > :last-child { margin-bottom: 0 !important; }
+.point-box strong { background: none; }
+
+/* --- ⑤ 段落のリズム: スマホは段落間を少し詰め、連続段落でも区切りが見えるように --- */
+@media (max-width: 768px) {
+  main p, article p, .article-wrap p { margin-bottom: 1.4em; }
+  main p, main li, article p, article li, .article-wrap p, .article-wrap li { line-height: 1.9; letter-spacing: .02em; }
+}
+/* 囲み内の段落は詰める（インライン style で margin:0 の段落を分割したもの用） */
+.author-experience p + p, .experience-box p + p { margin-top: 0; }
+/* details（Q&Aの折りたたみ）内の段落・リスト */
+details > p + p { margin-top: .8em; }
+details > ol, details > ul { padding-left: 1.4em; }
+/* 要点ボックスの箇条書きも要約ボックスと同じチェック印に */
+.point-box > ul:not([style]) { list-style: none; padding-left: 0; }
+.point-box > ul:not([style]) > li { position: relative; padding-left: 1.6em; }
+.point-box > ul:not([style]) > li::before {
+  content: ""; position: absolute; left: .25em; top: .45em; width: .4em; height: .75em;
+  border-right: 3px solid var(--accent); border-bottom: 3px solid var(--accent); transform: rotate(45deg);
+}

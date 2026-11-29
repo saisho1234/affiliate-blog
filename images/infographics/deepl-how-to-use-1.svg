@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="800" height="860" fill="#f8fafc" rx="16"/>
+<rect x="0" y="0" width="800" height="84" fill="#2563eb" rx="16"/><rect x="0" y="68" width="800" height="16" fill="#2563eb"/>
+<text x="400" y="52" text-anchor="middle" fill="white" font-size="32" font-weight="bold">DeepLブラウザ版の使い方 5ステップ</text>
+<rect x="28" y="108" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="164" r="28" fill="#2563eb"/>
+<text x="75" y="174" text-anchor="middle" fill="white" font-size="28" font-weight="bold">1</text>
+<text x="122" y="156" fill="#1e293b" font-size="28" font-weight="bold">DeepL翻訳のページを開く</text>
+<text x="122" y="192" fill="#475569" font-size="24">URLが deepl.com であることを確認</text>
+<rect x="28" y="234" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="290" r="28" fill="#2563eb"/>
+<text x="75" y="300" text-anchor="middle" fill="white" font-size="28" font-weight="bold">2</text>
+<text x="122" y="282" fill="#1e293b" font-size="28" font-weight="bold">翻訳元と翻訳先の言語を選ぶ</text>
+<text x="122" y="318" fill="#475569" font-size="24">翻訳元は「言語を検出」のままでOK</text>
+<rect x="28" y="360" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="416" r="28" fill="#2563eb"/>
+<text x="75" y="426" text-anchor="middle" fill="white" font-size="28" font-weight="bold">3</text>
+<text x="122" y="408" fill="#1e293b" font-size="28" font-weight="bold">文章を貼り付ける</text>
+<text x="122" y="444" fill="#475569" font-size="24">翻訳ボタン不要。右側に訳文が表示される</text>
+<rect x="28" y="486" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="542" r="28" fill="#2563eb"/>
+<text x="75" y="552" text-anchor="middle" fill="white" font-size="28" font-weight="bold">4</text>
+<text x="122" y="534" fill="#1e293b" font-size="28" font-weight="bold">訳語を選び直す</text>
+<text x="122" y="570" fill="#475569" font-size="24">単語をクリックすると別の訳語の候補が出る</text>
+<rect x="28" y="612" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="668" r="28" fill="#2563eb"/>
+<text x="75" y="678" text-anchor="middle" fill="white" font-size="28" font-weight="bold">5</text>
+<text x="122" y="660" fill="#1e293b" font-size="28" font-weight="bold">ログインして文字数の上限を広げる</text>
+<text x="122" y="696" fill="#475569" font-size="24">無料アカウントで1回の文字数が増える</text>
+<rect x="28" y="738" width="744" height="58" fill="#fff7ed" rx="12" stroke="#f97316" stroke-width="2"/>
+<text x="400" y="774" text-anchor="middle" fill="#9a3412" font-size="24" font-weight="bold">会社PCなどアプリを入れられない環境でも使える</text>
+<text x="400" y="836" text-anchor="middle" fill="#94a3b8" font-size="24">AI navi (ai-navi.app)｜記事本文の内容をもとに作成</text>
+</svg>

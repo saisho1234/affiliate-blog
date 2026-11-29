@@ -1,11 +1,9 @@
 # articles - .html to clean URL 301 redirects
 /articles/ablenet-vps-review.html /articles/ablenet-vps-review 301
-/articles/adobe-firefly-review.html /articles/adobe-firefly-review 301
 /articles/ai-business-tools.html /articles/ai-business-tools 301
 /articles/ai-email-tools.html /articles/ai-email-tools 301
 /articles/ai-image-commercial-use.html /articles/ai-image-commercial-use 301
 /articles/ai-image-generation.html /articles/ai-image-generation 301
-/articles/ai-marketing-tools.html /articles/ai-marketing-tools 301
 /articles/ai-memo-tools.html /articles/ai-memo-tools 301
 /articles/ai-presentation-tools.html /articles/ai-presentation-tools 301
 /articles/ai-seo-tools.html /articles/ai-seo-tools 301
@@ -20,10 +18,8 @@
 /articles/awarefy-review.html /articles/awarefy-review 301
 /articles/bunken-review.html /articles/bunken-review 301
 /articles/canva-pro-review.html /articles/canva-pro-review 301
-/articles/chatgpt-business.html /articles/chatgpt-business 301
 /articles/chatgpt-freelance-guide.html /articles/chatgpt-freelance-guide 301
 /articles/chatgpt-howto.html /articles/chatgpt-howto 301
-/articles/chatgpt-pricing.html /articles/chatgpt-pricing 301
 /articles/chatgpt-review.html /articles/chatgpt-review 301
 /articles/claude-howto.html /articles/claude-howto 301
 /articles/claude-pricing.html /articles/claude-pricing 301
@@ -31,7 +27,6 @@
 /articles/claude-vs-chatgpt.html /articles/claude-vs-chatgpt 301
 /articles/conoha-ai-canvas-howto.html /articles/conoha-ai-canvas-howto 301
 /articles/conoha-ai-canvas-pricing.html /articles/conoha-ai-canvas-pricing 301
-/articles/conoha-ai-canvas-review.html /articles/conoha-ai-canvas-review 301
 /articles/copilot-review.html /articles/copilot-review 301
 /articles/deepl-limit.html /articles/deepl-limit 301
 /articles/deepl-review.html /articles/deepl-review 301
@@ -52,12 +47,10 @@
 /articles/plaud-note-howto.html /articles/plaud-note-howto 301
 /articles/plaud-note-pricing.html /articles/plaud-note-pricing 301
 /articles/plaud-note-review.html /articles/plaud-note-review 301
-/articles/plaud-note-vs-pro.html /articles/plaud-note-vs-pro 301
 /articles/stable-diffusion-guide.html /articles/stable-diffusion-guide 301
 /articles/twomi-review.html /articles/twomi-review 301
 /articles/value-ai-writer-howto.html /articles/value-ai-writer-howto 301
 /articles/value-ai-writer-pricing.html /articles/value-ai-writer-pricing 301
-/articles/value-ai-writer-review.html /articles/value-ai-writer-review 301
 /articles/zenchord1-pricing.html /articles/zenchord1-pricing 301
 /articles/zenchord1-review.html /articles/zenchord1-review 301
 
@@ -67,11 +60,27 @@
 /diagnosis.html /diagnosis 301
 /articles/ai-writing-check.html /articles/ai-proofreading-tools 301
 /articles/ai-writing-check /articles/ai-proofreading-tools 301
-/articles/chatgpt-plus-guide.html /articles/chatgpt-pricing 301
-/articles/chatgpt-plus-guide /articles/chatgpt-pricing 301
+/articles/chatgpt-plus-guide.html /articles/chatgpt-free-limit 301
+/articles/chatgpt-plus-guide /articles/chatgpt-free-limit 301
 /articles/ai-image-generator-free.html /articles/ai-image-free-tools 301
 /articles/ai-image-generator-free /articles/ai-image-free-tools 301
 /articles/translation-tool-comparison.html /articles/ai-translate-tools 301
 /articles/translation-tool-comparison /articles/ai-translate-tools 301
 /articles/irusiru-free-plan.html /articles/irusiru-pricing 301
 /articles/irusiru-free-plan /articles/irusiru-pricing 301
+
+# 2026-11-28 クロール済み未登録記事の統合
+/articles/adobe-firefly-review /articles/ai-image-generation 301
+/articles/adobe-firefly-review.html /articles/ai-image-generation 301
+/articles/ai-marketing-tools /articles/ai-business-tools 301
+/articles/ai-marketing-tools.html /articles/ai-business-tools 301
+/articles/chatgpt-business /articles/chatgpt-howto 301
+/articles/chatgpt-business.html /articles/chatgpt-howto 301
+/articles/chatgpt-pricing /articles/chatgpt-free-limit 301
+/articles/chatgpt-pricing.html /articles/chatgpt-free-limit 301
+/articles/conoha-ai-canvas-review /articles/conoha-ai-canvas-howto 301
+/articles/conoha-ai-canvas-review.html /articles/conoha-ai-canvas-howto 301
+/articles/plaud-note-vs-pro /articles/plaud-note-pricing 301
+/articles/plaud-note-vs-pro.html /articles/plaud-note-pricing 301
+/articles/value-ai-writer-review /articles/value-ai-writer-pricing 301
+/articles/value-ai-writer-review.html /articles/value-ai-writer-pricing 301
