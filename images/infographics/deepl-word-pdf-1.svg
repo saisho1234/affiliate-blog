@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="800" height="860" fill="#f8fafc" rx="16"/>
+<rect x="0" y="0" width="800" height="84" fill="#2563eb" rx="16"/><rect x="0" y="68" width="800" height="16" fill="#2563eb"/>
+<text x="400" y="52" text-anchor="middle" fill="white" font-size="32" font-weight="bold">DeepLでファイルを翻訳する5ステップ</text>
+<rect x="28" y="108" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="164" r="28" fill="#2563eb"/>
+<text x="75" y="174" text-anchor="middle" fill="white" font-size="28" font-weight="bold">1</text>
+<text x="122" y="156" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳の画面を開く</text>
+<text x="122" y="192" fill="#475569" font-size="24">トップ画面上部の「ファイル翻訳」タブから</text>
+<rect x="28" y="234" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="290" r="28" fill="#2563eb"/>
+<text x="75" y="300" text-anchor="middle" fill="white" font-size="28" font-weight="bold">2</text>
+<text x="122" y="282" fill="#1e293b" font-size="28" font-weight="bold">ファイルをアップロードする</text>
+<text x="122" y="318" fill="#475569" font-size="24">パスワード・編集制限は事前に解除</text>
+<rect x="28" y="360" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="416" r="28" fill="#2563eb"/>
+<text x="75" y="426" text-anchor="middle" fill="white" font-size="28" font-weight="bold">3</text>
+<text x="122" y="408" fill="#1e293b" font-size="28" font-weight="bold">翻訳先の言語を選ぶ</text>
+<text x="122" y="444" fill="#475569" font-size="24">判定がずれたら翻訳元を手動で指定</text>
+<rect x="28" y="486" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="542" r="28" fill="#2563eb"/>
+<text x="75" y="552" text-anchor="middle" fill="white" font-size="28" font-weight="bold">4</text>
+<text x="122" y="534" fill="#1e293b" font-size="28" font-weight="bold">翻訳してダウンロードする</text>
+<text x="122" y="570" fill="#475569" font-size="24">元のファイルとは別名で保存</text>
+<rect x="28" y="612" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
+<circle cx="75" cy="668" r="28" fill="#2563eb"/>
+<text x="75" y="678" text-anchor="middle" fill="white" font-size="28" font-weight="bold">5</text>
+<text x="122" y="660" fill="#1e293b" font-size="28" font-weight="bold">原文と並べて確認する</text>
+<text x="122" y="696" fill="#475569" font-size="24">レイアウトの崩れや訳抜けをチェック</text>
+<rect x="28" y="738" width="744" height="58" fill="#fff7ed" rx="12" stroke="#f97316" stroke-width="2"/>
+<text x="400" y="774" text-anchor="middle" fill="#9a3412" font-size="24" font-weight="bold">Word・PDF・PowerPointとも基本の手順は同じ</text>
+<text x="400" y="836" text-anchor="middle" fill="#94a3b8" font-size="24">AI navi (ai-navi.app)｜記事本文の内容をもとに作成</text>
+</svg>
