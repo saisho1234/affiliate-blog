@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="就活生・ゆいのイラスト">
+  <circle cx="60" cy="60" r="60" fill="#dbeafe"/>
+  <!-- 体（リクルートスーツ） -->
+  <path d="M22 120c2-22 16-34 38-34s36 12 38 34z" fill="#27303f"/>
+  <path d="M50 87l10 16 10-16z" fill="#fff"/>
+  <path d="M50 87l10 16-6 17h-6zM70 87l-10 16 6 17h6z" fill="#1f2633"/>
+  <rect x="53" y="74" width="14" height="12" rx="5" fill="#f6c9a0"/>
+  <!-- 後ろ髪 -->
+  <path d="M33 56c-2-24 12-36 27-36s30 12 27 36c1 10 3 16 6 20-8 2-14 0-18-6H45c-4 6-10 8-18 6 3-4 5-10 6-20z" fill="#4a3428"/>
+  <ellipse cx="60" cy="55" rx="23" ry="24" fill="#ffdcc0"/>
+  <!-- 前髪 -->
+  <path d="M36 52c0-17 10-27 24-27 15 0 25 10 24 27-9-3-16-9-19-16-4 8-15 14-29 16z" fill="#4a3428"/>
+  <!-- 困り眉・目 -->
+  <path d="M45 45q5 1 9-3M66 42q4 4 9 3" fill="none" stroke="#4a3428" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="50" cy="55" rx="3" ry="3.8" fill="#2b2b33"/><ellipse cx="70" cy="55" rx="3" ry="3.8" fill="#2b2b33"/>
+  <circle cx="51" cy="54" r="1" fill="#fff"/><circle cx="71" cy="54" r="1" fill="#fff"/>
+  <ellipse cx="43" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/><ellipse cx="77" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/>
+  <path d="M55 67q5-3 10 0" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"/>
+  <!-- 汗 -->
+  <path d="M88 38c3 4 4 7 2 9s-5 0-5-3 2-4 3-6z" fill="#60a5fa"/>
+</svg>

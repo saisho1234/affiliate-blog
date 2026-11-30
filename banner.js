@@ -86,6 +86,7 @@
 
   // 現在の記事に合わせてプログラムを選択（URLベース）
   const path = location.pathname;
+  if (path.includes('shukatsu')) return; // 就活カテゴリ: A8審査中のため固定バナー非表示（承認後にOfferBox/キミスカを追加）
   let idx = 0;
   if (path.includes('plaud') || path.includes('ic-recorder')) idx = 4;
   else if (path.includes('notta') || path.includes('transcri') || path.includes('memo') || path.includes('voice') || path.includes('record') || path.includes('zenchord') || path.includes('meeting-minutes') || path.includes('english-meeting')) idx = 1;

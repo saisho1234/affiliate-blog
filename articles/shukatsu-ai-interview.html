@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策 | AI navi</title>
+ <meta name="description" content="ChatGPTを面接官役にして、ひとりで面接練習する方法を大学生向けに図解。想定質問づくり・音声での模擬面接・回答の添削の3パターンと、コピペで使えるプロンプト、録画チェックのコツをまとめました。">
+ <meta name="keywords" content="面接練習 AI, 面接 ChatGPT, AI 面接対策, 面接練習 一人, 就活 面接 大学生">
+ <meta property="og:title" content="AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-ai-interview">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="ChatGPTを面接官役にして、ひとりで面接練習する3ステップとプロンプトを大学生向けに図解。">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-ai-interview">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策","image":"https://ai-navi.app/images/student/interview-hero.svg","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"AIで面接練習する方法","item":"https://ai-navi.app/articles/shukatsu-ai-interview"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ChatGPTの無料版でも面接練習はできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。想定質問の作成や回答の添削はテキストで十分に練習できます。スマホアプリの音声会話機能も使えますが、利用できる量はプランによって変わるため、上限に達したらテキストでの練習に切り替えましょう。"}},
+ {"@type":"Question","name":"AIの面接練習だけで本番に通用しますか？","acceptedAnswer":{"@type":"Answer","text":"質問への慣れや話の組み立てには役立ちますが、表情・姿勢・緊張した場での受け答えはAIでは確認しきれません。録画でのセルフチェックや、キャリアアドバイザー・友人との模擬面接と組み合わせるのがおすすめです。"}},
+ {"@type":"Question","name":"どんな質問から練習すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"自己紹介・ガクチカ・志望動機・長所と短所の4つは多くの面接で聞かれやすいので、まずここから始めましょう。ESに書いた内容をAIに渡すと、そこから深掘り質問を作ってもらえます。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; <a href="shukatsu-chatgpt-es">大学生の就活×AI</a> &gt; AIで面接練習</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策</h1>
+ <div class="article-meta"><span>2026年11月30日</span><span>読了 約5分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/interview-hero.svg" alt="スマホのAI面接官と面接練習をする就活生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">来週はじめての面接です…。練習したいけど、友だちに面接官をお願いするのはちょっと恥ずかしくて。</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">それならChatGPTに<strong>面接官役</strong>をやってもらおう。夜中でも何回でも付き合ってくれるし、声に出す練習もできるよ！</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <ul>
+ <li>AIは<strong>想定質問づくり・模擬面接・添削</strong>の3つに使える</li>
+ <li>本番に近づけるなら<strong>声に出して答える</strong>のがいちばん効く</li>
+ <li>表情や声は<strong>録画</strong>で、最後は<strong>人に見てもらう</strong>のが仕上げ</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>AIでできる面接練習は3パターン</h2>
+ <figure class="stu-figure"><img src="/images/student/interview-3ways.svg" alt="AIでできる面接練習3パターン：想定質問を作る・音声で模擬面接・回答を添削" width="800" height="320" loading="lazy"></figure>
+ <p><strong>①想定質問を作る</strong>は、ESや志望企業の情報を渡して「聞かれそうな質問」を一覧にしてもらう方法。<strong>②音声で模擬面接</strong>は、ChatGPTのスマホアプリの音声会話機能を使って、実際に声でやり取りする方法です。<strong>③回答を添削</strong>は、自分の答えを文字で貼って改善点をもらう方法です。</p>
+ <p>おすすめは①→②→③の順。質問に慣れてから声で練習し、詰まったところを文字で直していきます。</p>
+
+ <h2><span class="h2-no">2</span>ひとりでできる3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">ESを渡して質問を作る</div><div class="s-text">提出したESをAIに貼り、深掘りされそうな質問を出してもらう</div></li>
+ <li><img src="/images/student/step-voice.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">声に出して答える</div><div class="s-text">音声会話で面接官役をお願いし、1問ずつ答えていく</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">添削して言い直す</div><div class="s-text">詰まった答えを文字で直し、もう一度声に出す</div></li>
+ </ul>
+ <p>面接の質問はESの内容から来ることが多いので、まだESが固まっていない人は先に<a href="shukatsu-chatgpt-es">ChatGPTでESとガクチカを作る方法</a>を読んでおくとスムーズです。<strong>面接はESが台本</strong>です。</p>
+
+ <h2><span class="h2-no">3</span>コピペで使えるプロンプト</h2>
+ <h3>① 面接官役になって1問ずつ深掘り</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2で使う（音声でもOK）</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは新卒採用の面接官です。これから私と模擬面接をしてください。
+・質問は1回に1つだけ。私が答えるまで次に進まないでください
+・私の答えに対して「なぜ？」「具体的には？」と2回まで深掘りしてください
+・最初は自己紹介から始めて、全部で5問くらいで終わってください
+・最後にまとめて良かった点と気になった点を教えてください
+
+【志望業界】（例）IT業界
+【私のES】（ここにガクチカや志望動機を貼る）</pre></div>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">声でやると、文字のときより全然言葉が出てこない…！</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">それに気づけたのが大収穫！本番で詰まるより、ここで詰まっておくほうがずっといいよ。</div>
+ </div>
+
+ <h3>② 回答を評価して改善点を3つ</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP3で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>次の質問に対する私の回答を、新卒採用の面接官の目線で評価してください。
+・改善点を3つ、優先度の高い順に挙げてください
+・それぞれ「どこを」「どう直すか」を短く書いてください
+・私が言っていない経験や数字は付け足さないでください
+
+【質問】学生時代に力を入れたことは何ですか？
+【私の回答】（ここに話した内容を貼る）</pre></div>
+
+ <h3>③ 想定質問を一覧にする</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP1で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>以下のESを読んだ面接官が、深掘りしそうな質問を10個挙げてください。
+答えにくそうな質問には★を付けてください。
+
+【私のES】（ここに貼る）</pre></div>
+
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div><strong>★が付いた質問から練習する</strong>のが近道。答えやすい質問ばかり繰り返しても、本番の不安は減りません。</div></div>
+
+ <h3>ビフォー・アフター例</h3>
+ <p>質問は「学生時代に力を入れたことは？」。添削の前と後で、話し始めの部分を比べてみます。</p>
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">練習前</span>えっと、アルバイトを頑張りました。飲食店で働いていて、いろいろ工夫して、お店に貢献できたと思います。</div>
+ <div class="ba-after"><span class="ba-label">添削→言い直し</span>飲食店のアルバイトで、新人が仕事を覚えやすくする工夫に力を入れました。作業手順を1枚にまとめ、初日に先輩が付き添う形を店長に提案しました。</div>
+ </div>
+ <p>右は<strong>最初の一言で「何をしたか」が分かる</strong>ので、面接官も次の質問をしやすくなります。</p>
+
+ <h2><span class="h2-no">4</span>AI練習の注意点</h2>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>AIの評価を鵜呑みにしない。</strong>AIはほめすぎたり、逆に細かすぎる指摘をしたりします。「なるほど」と思えた点だけ取り入れればOKです。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>表情・声はAIでは分からない。</strong>スマホで自分を録画して、あとで見返しましょう。チェックするのは下の3つです。</div></div>
+ <figure class="stu-figure"><img src="/images/student/interview-check.svg" alt="録画で確認する3つのポイント：目線・声の大きさ・話す長さ1分" width="800" height="320" loading="lazy"></figure>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報は伏せる。</strong>本名・大学名・志望企業の選考情報などは、ぼかして入力しましょう。</div></div>
+
+ <h2><span class="h2-no">5</span>AI練習の次は「人に見てもらう」</h2>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">AIで話す練習ができたら、最後はプロに見てもらうのが安心。就活エージェントなら<strong>無料で模擬面接</strong>をしてくれるところもあるよ。</div>
+ </div>
+ <p>AIは「質問に慣れる」「話を組み立てる」のが得意。一方で、その業界の面接で何が見られるか、緊張したときの受け答えはどうかは、人に見てもらうほうが分かります。</p>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">就活エージェント・無料</span>
+ <div class="svc-name">ユニゾンキャリア就活</div>
+ <ul><li>IT・Web業界に特化した新卒向けエージェント</li><li>アドバイザーとの無料面談で相談できる</li><li>面接対策のサポートを受けられる</li></ul>
+ <!-- A8審査中 s00000025272002 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn" href="https://unison-career.com/" target="_blank" rel="nofollow noopener">ユニゾンキャリアに無料相談する →</a>
+ </div>
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キャリアチケット就職スカウト</div>
+ <ul><li>価値観をもとに企業とマッチするスカウト型</li><li>登録したプロフィールを見た企業から声がかかる</li><li>面接で話す内容の整理にも役立つ</li></ul>
+ <!-- A8審査中 s00000011866024 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn navy" href="https://careerticket.jp/" target="_blank" rel="nofollow noopener">キャリアチケットを見てみる →</a>
+ </div>
+ </div>
+ <p class="stu-note">※サービス内容は2026年11月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ChatGPTの無料版でも面接練習はできますか？</div><div class="faq-a">できます。想定質問づくりや添削はテキストで十分です。音声会話の使える量はプランで変わるので、上限に達したら文字での練習に切り替えましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">AIの練習だけで本番に通用しますか？</div><div class="faq-a">質問への慣れには役立ちますが、表情や緊張した場での受け答えは確認しきれません。録画や、人との模擬面接と組み合わせるのがおすすめです。</div></div>
+ <div class="faq-item"><div class="faq-q">どんな質問から練習すればいい？</div><div class="faq-a">自己紹介・ガクチカ・志望動機・長所と短所の4つから始めましょう。ESを渡すと、そこから深掘り質問を作ってもらえます。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>AIで想定質問→音声で模擬面接→添削の順に練習</li>
+ <li>声に出して答え、録画で目線・声・長さをチェック</li>
+ <li>仕上げはエージェントなど人に見てもらう</li>
+ </ol>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTで自己分析する方法｜強みが3つ見つかる</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

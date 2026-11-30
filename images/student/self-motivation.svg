@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-label="モチベーショングラフの例：小学校から大学までの気持ちの上がり下がり">
+  <rect width="800" height="330" rx="20" fill="#fff7ed"/>
+  <g font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+    <text x="400" y="44" text-anchor="middle" font-size="24" font-weight="800" fill="#1e3a8a">モチベーショングラフの例</text>
+    <line x1="80" y1="70" x2="80" y2="270" stroke="#9ca3af" stroke-width="2"/>
+    <line x1="80" y1="170" x2="760" y2="170" stroke="#d1d5db" stroke-width="2" stroke-dasharray="6 6"/>
+    <line x1="80" y1="270" x2="760" y2="270" stroke="#9ca3af" stroke-width="2"/>
+    <text x="46" y="100" font-size="16" font-weight="800" fill="#10b981">上</text>
+    <text x="46" y="262" font-size="16" font-weight="800" fill="#ef4444">下</text>
+    <g text-anchor="middle" font-size="17" font-weight="700" fill="#4b5563">
+      <text x="170" y="298">小学校</text><text x="330" y="298">中学</text><text x="500" y="298">高校</text><text x="690" y="298">大学</text>
+    </g>
+    <path d="M100 140 C130 115 150 100 170 100 S290 232 330 232 S430 106 470 106 S550 228 580 228 S660 100 700 100 S740 96 755 96" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="170" cy="100" r="8" fill="#1e3a8a"/><circle cx="330" cy="232" r="8" fill="#1e3a8a"/>
+    <circle cx="470" cy="106" r="8" fill="#1e3a8a"/><circle cx="580" cy="228" r="8" fill="#1e3a8a"/><circle cx="700" cy="100" r="8" fill="#1e3a8a"/>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <rect x="112" y="62" width="116" height="26" rx="13" fill="#ecfdf5"/><text x="170" y="80" fill="#047857">学級委員</text>
+      <rect x="272" y="190" width="116" height="26" rx="13" fill="#fef2f2"/><text x="330" y="208" fill="#b91c1c">部活で補欠</text>
+      <rect x="406" y="68" width="128" height="26" rx="13" fill="#ecfdf5"/><text x="470" y="86" fill="#047857">文化祭リーダー</text>
+      <rect x="522" y="186" width="116" height="26" rx="13" fill="#fef2f2"/><text x="580" y="204" fill="#b91c1c">受験で挫折</text>
+      <rect x="636" y="62" width="128" height="26" rx="13" fill="#ecfdf5"/><text x="700" y="80" fill="#047857">バイトで新人係</text>
+    </g>
+  </g>
+</svg>

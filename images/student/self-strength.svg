@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-label="強みは行動のクセと根拠エピソードのセットで考える">
+  <rect width="800" height="330" rx="20" fill="#eff6ff"/>
+  <g font-family="'Hiragino Sans','Noto Sans JP',sans-serif" text-anchor="middle">
+    <text x="400" y="44" font-size="24" font-weight="800" fill="#1e3a8a">強み ＝ 行動のクセ ＋ 根拠エピソード</text>
+    <rect x="30" y="70" width="230" height="240" rx="16" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+    <path d="M30 122V86a16 16 0 0 1 16-16h198a16 16 0 0 1 16 16v36z" fill="#1e3a8a"/>
+    <text x="145" y="104" font-size="20" font-weight="800" fill="#fff">仕組みを作る</text>
+    <text x="145" y="152" font-size="14" font-weight="700" fill="#f97316">行動のクセ</text>
+    <text x="145" y="178" font-size="16" fill="#1f2937">困ったら手順や</text>
+    <text x="145" y="200" font-size="16" fill="#1f2937">ルールを作りたくなる</text>
+    <line x1="56" y1="218" x2="234" y2="218" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="145" y="244" font-size="14" font-weight="700" fill="#10b981">根拠エピソード</text>
+    <text x="145" y="270" font-size="16" fill="#1f2937">バイトの新人用</text>
+    <text x="145" y="292" font-size="16" fill="#1f2937">マニュアルを作った</text>
+
+    <rect x="285" y="70" width="230" height="240" rx="16" fill="#fff" stroke="#fdba74" stroke-width="2"/>
+    <path d="M285 122V86a16 16 0 0 1 16-16h198a16 16 0 0 1 16 16v36z" fill="#f97316"/>
+    <text x="400" y="104" font-size="20" font-weight="800" fill="#fff">続ける力</text>
+    <text x="400" y="152" font-size="14" font-weight="700" fill="#f97316">行動のクセ</text>
+    <text x="400" y="178" font-size="16" fill="#1f2937">小さな目標を決めて</text>
+    <text x="400" y="200" font-size="16" fill="#1f2937">毎日少しずつ進める</text>
+    <line x1="311" y1="218" x2="489" y2="218" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="400" y="244" font-size="14" font-weight="700" fill="#10b981">根拠エピソード</text>
+    <text x="400" y="270" font-size="16" fill="#1f2937">補欠から自主練を</text>
+    <text x="400" y="292" font-size="16" fill="#1f2937">続けて試合に出た</text>
+
+    <rect x="540" y="70" width="230" height="240" rx="16" fill="#fff" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M540 122V86a16 16 0 0 1 16-16h198a16 16 0 0 1 16 16v36z" fill="#10b981"/>
+    <text x="655" y="104" font-size="20" font-weight="800" fill="#fff">人をまとめる</text>
+    <text x="655" y="152" font-size="14" font-weight="700" fill="#f97316">行動のクセ</text>
+    <text x="655" y="178" font-size="16" fill="#1f2937">全員の意見を聞いて</text>
+    <text x="655" y="200" font-size="16" fill="#1f2937">役割を割り振る</text>
+    <line x1="566" y1="218" x2="744" y2="218" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="655" y="244" font-size="14" font-weight="700" fill="#10b981">根拠エピソード</text>
+    <text x="655" y="270" font-size="16" fill="#1f2937">文化祭でクラスの</text>
+    <text x="655" y="292" font-size="16" fill="#1f2937">出し物をまとめた</text>
+  </g>
+</svg>

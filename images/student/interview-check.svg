@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" role="img" aria-label="録画で確認する3つのポイント：目線・声の大きさ・話す長さ1分">
+  <rect width="800" height="320" rx="20" fill="#fff7ed"/>
+  <g font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+    <!-- 録画スマホ -->
+    <rect x="36" y="40" width="150" height="250" rx="20" fill="#1f2937"/>
+    <rect x="46" y="54" width="130" height="222" rx="10" fill="#dbeafe"/>
+    <circle cx="68" cy="76" r="7" fill="#ef4444"/>
+    <text x="82" y="82" font-size="16" font-weight="800" fill="#ef4444">REC</text>
+    <path d="M71 276c2-30 18-44 40-44s38 14 40 44z" fill="#27303f"/>
+    <path d="M101 232l10 14 10-14z" fill="#fff"/>
+    <rect x="104" y="208" width="14" height="24" rx="5" fill="#f6c9a0"/>
+    <path d="M83 186c-2-24 10-36 28-36s30 12 28 36c1 10 3 16 6 20-8 2-14 0-18-6H95c-4 6-10 8-18 6 3-4 5-10 6-20z" fill="#4a3428"/>
+    <ellipse cx="111" cy="184" rx="26" ry="28" fill="#ffdcc0"/>
+    <path d="M85 180c0-20 11-30 26-30 16 0 27 10 26 30-9-3-17-9-20-17-4 9-16 15-32 17z" fill="#4a3428"/>
+    <ellipse cx="101" cy="186" rx="3" ry="3.6" fill="#2b2b33"/><ellipse cx="121" cy="186" rx="3" ry="3.6" fill="#2b2b33"/>
+    <path d="M105 197q6 5 12 0" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"/>
+    <text x="492" y="56" text-anchor="middle" font-size="24" font-weight="800" fill="#1e3a8a">録画でここをチェック</text>
+    <!-- 目線 -->
+    <rect x="216" y="80" width="176" height="210" rx="16" fill="#fff" stroke="#e5e7eb" stroke-width="2"/>
+    <circle cx="304" cy="140" r="38" fill="#eff6ff"/>
+    <path d="M276 140q28-26 56 0q-28 26-56 0z" fill="#fff" stroke="#1e3a8a" stroke-width="3"/>
+    <circle cx="304" cy="140" r="9" fill="#1e3a8a"/>
+    <text x="304" y="216" text-anchor="middle" font-size="22" font-weight="800" fill="#1f2937">目線</text>
+    <text x="304" y="246" text-anchor="middle" font-size="15" fill="#4b5563">カメラを見て</text>
+    <text x="304" y="268" text-anchor="middle" font-size="15" fill="#4b5563">話せているか</text>
+    <!-- 声 -->
+    <rect x="404" y="80" width="176" height="210" rx="16" fill="#fff" stroke="#e5e7eb" stroke-width="2"/>
+    <circle cx="492" cy="140" r="38" fill="#ffedd5"/>
+    <path d="M470 130h10l14-12v44l-14-12h-10z" fill="#f97316"/>
+    <path d="M502 128q8 12 0 24M510 120q14 20 0 40" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round"/>
+    <text x="492" y="216" text-anchor="middle" font-size="22" font-weight="800" fill="#1f2937">声の大きさ</text>
+    <text x="492" y="246" text-anchor="middle" font-size="15" fill="#4b5563">語尾まで</text>
+    <text x="492" y="268" text-anchor="middle" font-size="15" fill="#4b5563">聞き取れるか</text>
+    <!-- 長さ -->
+    <rect x="592" y="80" width="176" height="210" rx="16" fill="#fff" stroke="#e5e7eb" stroke-width="2"/>
+    <circle cx="680" cy="140" r="38" fill="#ecfdf5"/>
+    <circle cx="680" cy="144" r="24" fill="#fff" stroke="#10b981" stroke-width="4"/>
+    <rect x="674" y="112" width="12" height="6" rx="2" fill="#10b981"/>
+    <path d="M680 144v-14M680 144l9 6" stroke="#10b981" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="680" y="216" text-anchor="middle" font-size="22" font-weight="800" fill="#1f2937">話す長さ</text>
+    <text x="680" y="246" text-anchor="middle" font-size="15" fill="#4b5563">1つの答えは</text>
+    <text x="680" y="268" text-anchor="middle" font-size="15" fill="#4b5563">1分くらいが目安</text>
+  </g>
+</svg>

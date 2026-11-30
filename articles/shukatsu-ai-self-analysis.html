@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ChatGPTで自己分析する方法｜質問に答えるだけで強みが見つかる | AI navi</title>
+ <meta name="description" content="ChatGPTを使った自己分析のやり方を大学生向けに図解。モチベーショングラフ→AIにインタビューしてもらう→強み3つと根拠に整理する3ステップと、コピペで使えるプロンプトを紹介します。">
+ <meta name="keywords" content="自己分析 AI, 自己分析 ChatGPT, 自己分析 やり方 大学生, 強み 見つけ方, 就活 AI">
+ <meta property="og:title" content="ChatGPTで自己分析する方法｜質問に答えるだけで強みが見つかる">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-ai-self-analysis">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="ChatGPTに質問役をしてもらう自己分析の3ステップと、コピペOKのプロンプトを大学生向けに図解。">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-ai-self-analysis">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"ChatGPTで自己分析する方法｜質問に答えるだけで強みが見つかる","image":"https://ai-navi.app/images/student/self-hero.svg","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"ChatGPTで自己分析する方法","item":"https://ai-navi.app/articles/shukatsu-ai-self-analysis"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ChatGPTの性格診断や強みの分析は当たりますか？","acceptedAnswer":{"@type":"Answer","text":"AIはあなたが入力した内容をもとに推測しているだけなので、入力が少ないと誰にでも当てはまる結果になりがちです。結果は「仮説」として受け取り、友人の意見や診断ツールと照らし合わせて確かめましょう。"}},
+ {"@type":"Question","name":"自己分析は無料版のChatGPTでもできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。質問に答えて強みを整理する使い方なら無料版で十分です。会話が長くなったら、途中までの回答を箇条書きにまとめてもらい、新しいチャットに貼って続けるとスムーズです。"}},
+ {"@type":"Question","name":"自己分析にはどれくらい時間をかければいいですか？","acceptedAnswer":{"@type":"Answer","text":"最初のたたき台は1〜2時間ほどで作れます。一度で完成させようとせず、ESや面接の準備をしながら気づいたことを書き足していくのがおすすめです。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; 大学生の就活×AI &gt; ChatGPTで自己分析</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>ChatGPTで自己分析する方法｜質問に答えるだけで強みが見つかる</h1>
+ <div class="article-meta"><span>2026年11月30日</span><span>読了 約5分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/self-hero.svg" alt="ChatGPTに質問してもらいながら自己分析する大学生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">「あなたの強みは？」って聞かれても、「コミュ力…？」くらいしか出てこないんです。自己分析って何から始めればいいんですか？</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">ひとりでノートに向かうと手が止まりやすいよね。ChatGPTに<strong>インタビュアー役</strong>をお願いすると、答えるだけで材料が集まるよ。</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <ul>
+ <li>AIは<strong>「質問してくれる相手」</strong>として使うと自己分析が進む</li>
+ <li>強みは<strong>「行動のクセ＋根拠エピソード」</strong>のセットで考える</li>
+ <li>AIの結果は仮説。<strong>無料の診断ツールでダブルチェック</strong>すると安心</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>なぜ自己分析にAIが向いているのか</h2>
+ <p>自己分析が進まない理由の多くは、「自分で自分に質問するのが難しい」ことです。ChatGPTを使うと、次の3つを手伝ってもらえます。</p>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">質問役</span><div class="s-title">深掘りしてくれる</div><div class="s-text">「なぜそうしたの？」を何度でも聞いてくれる</div></li>
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">客観視</span><div class="s-title">共通点を見つける</div><div class="s-text">バラバラの経験から、繰り返し出てくる行動を拾ってくれる</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">言語化</span><div class="s-title">言葉にしてくれる</div><div class="s-text">モヤっとした感覚を、伝わる言葉に置き換えてくれる</div></li>
+ </ul>
+ <p>ただし、AIが知っているのは<strong>あなたが入力したことだけ</strong>。材料を出すのは自分、整理するのがAI、という役割分担がポイントです。</p>
+
+ <h2><span class="h2-no">2</span>自己分析の3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-graph.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">過去を書き出す</div><div class="s-text">モチベーショングラフで、気持ちが上下した出来事をメモ</div></li>
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">AIにインタビューしてもらう</div><div class="s-text">出来事ごとに「なぜ？」「どう動いた？」を答える</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">強み3つに整理</div><div class="s-text">行動のクセと根拠エピソードをセットでまとめる</div></li>
+ </ul>
+
+ <h3>STEP1：モチベーショングラフを描く</h3>
+ <figure class="stu-figure"><img src="/images/student/self-motivation.svg" alt="モチベーショングラフの例：小学校の学級委員、中学の部活で補欠、高校の文化祭リーダー、受験で挫折、大学のバイトで新人係" width="800" height="330" loading="lazy"></figure>
+ <p>横軸に時期、縦軸に気持ちの上がり下がりをとって線を引くだけです。紙でもスマホのメモでもOK。大事なのは<strong>山と谷の理由を一言ずつ書く</strong>こと。谷から立ち直った場面には、強みのヒントが隠れていることが多いです。</p>
+
+ <h3>STEP2：AIにインタビューしてもらう</h3>
+ <p>書き出した出来事をChatGPTに渡して、質問してもらいます。下のプロンプト①をそのまま使ってください。答えはきれいな文章でなくて大丈夫です。</p>
+
+ <h3>STEP3：強み3つ＋根拠エピソードに整理</h3>
+ <figure class="stu-figure"><img src="/images/student/self-strength.svg" alt="強みは行動のクセと根拠エピソードのセット：仕組みを作る・続ける力・人をまとめるの3つの例" width="800" height="330" loading="lazy"></figure>
+ <p>「強み」は性格の名前ではなく、<strong>いろいろな場面で繰り返している行動</strong>です。それを裏付けるエピソードが1つあれば、ESでも面接でも使えます。</p>
+
+ <h2><span class="h2-no">3</span>コピペで使えるプロンプト</h2>
+ <h3>① インタビュアー役になってもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは就活生の自己分析を手伝うキャリアアドバイザーです。
+私の過去の出来事をもとに、インタビューをしてください。
+
+・質問は1回に1つだけ
+・「なぜそうしたのか」「具体的に何をしたのか」「そのときどう感じたか」を深掘りする
+・私が答えるまで次の質問はしない
+・1つの出来事につき3〜4問聞いたら、次の出来事へ進む
+
+【出来事メモ】
+・（例）高校の文化祭でクラスのリーダーをした
+・（例）大学受験で第一志望に落ちた
+・（例）飲食店のバイトで新人の教育係をしている</pre></div>
+
+ <h3>② 強みと向いている仕事の仮説を出してもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP3で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>ここまでの私の回答だけを使って、次の形式でまとめてください。
+
+1. 複数の出来事に共通している行動のクセを3つ
+2. それぞれの根拠になるエピソード（私が話した内容のみ）
+3. その強みが活きそうな仕事のタイプ（仮説として3つ）
+
+・私が言っていない事実は足さないでください
+・「コミュニケーション能力」のような広い言葉ではなく、具体的な行動で書いてください</pre></div>
+
+ <h3>③ 弱みも一緒に整理する</h3>
+ <div class="prompt-box"><div class="pb-head"><span>余裕があれば</span><button class="pb-copy" type="button">コピー</button></div><pre>今の3つの強みについて、裏返すと弱みになりそうな点と、
+その弱みをカバーするために私が普段やっていそうな工夫を質問してください。
+1つずつ質問し、私の答えをもとに最後に短くまとめてください。</pre></div>
+
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div><strong>「広い言葉を使わない」</strong>と指定するのがコツ。AIは放っておくと「協調性」「主体性」のような、誰にでも当てはまる言葉でまとめがちです。</div></div>
+
+ <h3>ビフォー・アフター例</h3>
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">なんとなくの自己分析</span>私の強みはコミュニケーション能力です。誰とでも仲良くなれます。</div>
+ <div class="ba-after"><span class="ba-label">AIに深掘りしてもらった後</span>私の強みは、困りごとを「仕組み」で解決することです。バイトで新人が同じミスを繰り返していたので、手順を1枚にまとめて渡しました。</div>
+ </div>
+ <p>右のほうが<strong>どんな場面で・何をする人か</strong>が伝わり、面接官も質問しやすくなります。</p>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">「コミュ力」って、具体的に言うと全然違う強みになるんですね…！</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">そうそう。見つけた強みは<a href="shukatsu-chatgpt-es">ESのガクチカ</a>にもそのまま使えるよ。</div>
+ </div>
+
+ <h2><span class="h2-no">4</span>AIで自己分析するときの注意点</h2>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>AIの性格診断を信じすぎない。</strong>AIは入力された内容から推測しているだけです。結果は「仮説」として受け取りましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>複数の方法でクロスチェック。</strong>友人や家族に「私ってどんな人？」と聞く、診断ツールを受けるなど、別の角度からも確かめると納得感が増します。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報は入れない。</strong>本名・大学名・バイト先の店名などは伏せて、「飲食店」「サークル」のようにぼかして入力しましょう。</div></div>
+
+ <h2><span class="h2-no">5</span>AI＋無料の診断ツールでダブルチェック</h2>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">AIで出した強みが合っているか不安なら、<strong>就活サイトの無料診断</strong>と比べてみよう。同じ傾向が出たら、自信を持って書けるよ。</div>
+ </div>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">1</span><div class="s-title">AIで仮説を作る</div><div class="s-text">この記事の手順で強み3つを出す</div></li>
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">2</span><div class="s-title">診断ツールを受ける</div><div class="s-text">逆求人サイトに無料登録して診断</div></li>
+ <li><img src="/images/student/step-scout.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">3</span><div class="s-title">プロフィールに反映</div><div class="s-text">強みを書いておくと企業からスカウトが届くことも</div></li>
+ </ul>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">自己分析ツール・無料</span>
+ <div class="svc-name">OfferBox（オファーボックス）</div>
+ <ul><li>自己分析ツール「AnalyzeU+」が無料で使える</li><li>プロフィールを見た企業からオファーが届く</li><li>AIで見つけた強みをそのまま書ける</li></ul>
+ <!-- A8審査中 s00000019828001 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn" href="https://offerbox.jp/" target="_blank" rel="nofollow noopener">OfferBoxで無料診断する →</a>
+ </div>
+ <div class="svc-card">
+ <span class="svc-tag">適性検査・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>無料の適性検査で自分の傾向を確認できる</li><li>プロフィールを見た企業からスカウトが届く</li><li>AIの結果と比べて答え合わせに使える</li></ul>
+ <!-- A8審査中 s00000009978003 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn navy" href="https://kimisuka.com/" target="_blank" rel="nofollow noopener">キミスカを見てみる →</a>
+ </div>
+ </div>
+ <p class="stu-note">※サービス内容は2026年11月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ChatGPTの性格診断や強みの分析は当たりますか？</div><div class="faq-a">入力した内容から推測しているだけなので、材料が少ないと誰にでも当てはまる結果になりがちです。仮説として受け取り、友人の意見や診断ツールと比べて確かめましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">無料版のChatGPTでもできますか？</div><div class="faq-a">できます。会話が長くなったら途中までの回答を箇条書きにまとめてもらい、新しいチャットに貼って続けるとスムーズです。<a href="gemini-review">Gemini</a>や<a href="claude-review">Claude</a>でも同じプロンプトが使えます。</div></div>
+ <div class="faq-item"><div class="faq-q">どれくらい時間をかければいいですか？</div><div class="faq-a">たたき台なら1〜2時間ほどで作れます。一度で完成させず、ESや面接の準備をしながら書き足していきましょう。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>モチベーショングラフで過去の出来事を書き出す</li>
+ <li>ChatGPTにインタビューしてもらい、強みを「行動のクセ＋エピソード」で整理</li>
+ <li>AIの結果は無料の診断ツールでダブルチェック</li>
+ </ol>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ <a href="shukatsu-ai-interview"><img src="/images/student/interview-hero.svg" alt="" width="800" height="400" loading="lazy"><span>AIで面接練習する方法｜ひとりで本番対策</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

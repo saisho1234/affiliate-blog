@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="ChatGPTと一緒にESを書く大学生のイラスト">
+  <rect width="800" height="400" fill="#fff7ed"/>
+  <circle cx="700" cy="70" r="110" fill="#ffedd5"/><circle cx="90" cy="350" r="120" fill="#dbeafe"/>
+  <text x="50" y="92" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="38" font-weight="800" fill="#1e3a8a">ChatGPTでES・ガクチカ</text>
+  <text x="50" y="140" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="30" font-weight="800" fill="#f97316">「たたき台→自分の言葉」で仕上げる</text>
+  <rect x="50" y="166" width="230" height="38" rx="19" fill="#1e3a8a"/>
+  <text x="165" y="192" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#fff">コピペOKのプロンプト付き</text>
+  <!-- ES用紙 -->
+  <g transform="translate(70 228) rotate(-4)">
+    <rect width="200" height="150" rx="10" fill="#fff" stroke="#e5e7eb" stroke-width="2"/>
+    <rect x="16" y="14" width="80" height="14" rx="4" fill="#1e3a8a"/>
+    <rect x="16" y="42" width="168" height="8" rx="4" fill="#e5e7eb"/><rect x="16" y="60" width="150" height="8" rx="4" fill="#e5e7eb"/>
+    <rect x="16" y="78" width="160" height="8" rx="4" fill="#e5e7eb"/><rect x="16" y="96" width="120" height="8" rx="4" fill="#e5e7eb"/>
+    <circle cx="170" cy="126" r="16" fill="#10b981"/><path d="M162 126l6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- ノートPC -->
+  <g transform="translate(380 170)">
+    <rect x="0" y="0" width="300" height="190" rx="14" fill="#1f2937"/>
+    <rect x="12" y="12" width="276" height="166" rx="6" fill="#f8fafc"/>
+    <rect x="-24" y="190" width="348" height="16" rx="8" fill="#9ca3af"/>
+    <rect x="26" y="28" width="170" height="34" rx="12" fill="#dbeafe"/>
+    <rect x="38" y="40" width="120" height="8" rx="4" fill="#93c5fd"/>
+    <rect x="96" y="74" width="178" height="56" rx="12" fill="#ffedd5"/>
+    <rect x="108" y="86" width="150" height="8" rx="4" fill="#fdba74"/><rect x="108" y="104" width="110" height="8" rx="4" fill="#fdba74"/>
+    <rect x="26" y="140" width="130" height="28" rx="12" fill="#dbeafe"/>
+    <circle cx="44" cy="154" r="4" fill="#60a5fa"/><circle cx="58" cy="154" r="4" fill="#60a5fa"/><circle cx="72" cy="154" r="4" fill="#60a5fa"/>
+  </g>
+  <!-- キャラクター -->
+  <g transform="translate(640 210) scale(1.25)">
+    <path d="M22 120c2-22 16-34 38-34s36 12 38 34z" fill="#1e3a8a"/>
+    <rect x="53" y="74" width="14" height="12" rx="5" fill="#f6c9a0"/>
+    <ellipse cx="60" cy="54" rx="24" ry="25" fill="#ffd9b8"/>
+    <path d="M35 52c-3-20 10-32 26-32 17 0 29 11 26 31-5-8-12-13-20-14 2 4 1 7-1 9-6-7-16-10-27-6-2 4-3 8-4 12z" fill="#2b2b33"/>
+    <ellipse cx="50" cy="55" rx="3" ry="3.6" fill="#2b2b33"/><ellipse cx="70" cy="55" rx="3" ry="3.6" fill="#2b2b33"/>
+    <path d="M53 65q7 7 14 0" fill="#fff" stroke="#9a3412" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- きらきら -->
+  <path d="M330 150l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#f97316"/>
+  <path d="M720 160l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#10b981"/>
+</svg>

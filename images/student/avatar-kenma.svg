@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="筆者・健真のイラスト">
+  <circle cx="60" cy="60" r="60" fill="#fde7cf"/>
+  <circle cx="98" cy="24" r="8" fill="#fff" opacity=".7"/><circle cx="18" cy="86" r="5" fill="#fff" opacity=".7"/>
+  <!-- 体（パーカー） -->
+  <path d="M22 120c2-22 16-34 38-34s36 12 38 34z" fill="#1e3a8a"/>
+  <path d="M48 88c4 8 20 8 24 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="52" y1="96" x2="51" y2="108" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="96" x2="69" y2="108" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 首 -->
+  <rect x="53" y="74" width="14" height="12" rx="5" fill="#f6c9a0"/>
+  <!-- 顔 -->
+  <ellipse cx="60" cy="54" rx="24" ry="25" fill="#ffd9b8"/>
+  <ellipse cx="35" cy="57" rx="4.5" ry="6" fill="#f6c9a0"/><ellipse cx="85" cy="57" rx="4.5" ry="6" fill="#f6c9a0"/>
+  <!-- 髪 -->
+  <path d="M35 52c-3-20 10-32 26-32 17 0 29 11 26 31-5-8-12-13-20-14 2 4 1 7-1 9-6-7-16-10-27-6-2 4-3 8-4 12z" fill="#2b2b33"/>
+  <!-- 眉・目 -->
+  <path d="M45 46q5-3 10 0M65 46q5-3 10 0" fill="none" stroke="#2b2b33" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="50" cy="55" rx="3" ry="3.6" fill="#2b2b33"/><ellipse cx="70" cy="55" rx="3" ry="3.6" fill="#2b2b33"/>
+  <circle cx="51" cy="54" r="1" fill="#fff"/><circle cx="71" cy="54" r="1" fill="#fff"/>
+  <!-- 頬・口 -->
+  <ellipse cx="43" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/><ellipse cx="77" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/>
+  <path d="M53 65q7 7 14 0" fill="#fff" stroke="#9a3412" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

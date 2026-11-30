@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="ES作成でAIに任せていいこと・自分でやること">
+  <rect width="800" height="360" rx="20" fill="#f8fafc"/>
+  <rect x="24" y="24" width="364" height="312" rx="16" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <rect x="412" y="24" width="364" height="312" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <circle cx="72" cy="72" r="24" fill="#10b981"/><path d="M60 72l8 8 16-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="108" y="82" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="26" font-weight="800" fill="#047857">AIに任せてOK</text>
+  <circle cx="460" cy="72" r="24" fill="#f97316"/><text x="460" y="82" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="26" font-weight="900" fill="#fff">!</text>
+  <text x="496" y="82" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="26" font-weight="800" fill="#c2410c">自分でやる</text>
+  <g font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="21" fill="#1f2937">
+    <text x="56" y="140">・経験の棚卸しの質問役</text><text x="56" y="190">・文章の構成（型）づくり</text>
+    <text x="56" y="240">・文字数の調整・言い換え</text><text x="56" y="290">・誤字脱字のチェック</text>
+    <text x="444" y="140">・エピソードと数字（事実）</text><text x="444" y="190">・なぜそう動いたか（動機）</text>
+    <text x="444" y="240">・最終的な言い回しの決定</text><text x="444" y="290">・面接で話せるかの確認</text>
+  </g>
+</svg>

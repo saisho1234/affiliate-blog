@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き【2026】 | AI navi</title>
+ <meta name="description" content="ChatGPTでES・ガクチカを書く手順を大学生向けに図解。経験の書き出し→AIで構成→自分の言葉に直す3ステップと、そのまま使えるプロンプト、バレない・落ちないための注意点をまとめました。">
+ <meta name="keywords" content="ES ChatGPT, ガクチカ AI, エントリーシート AI, ChatGPT 就活, ES 書き方 大学生">
+ <meta property="og:title" content="ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-chatgpt-es">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="ChatGPTでES・ガクチカを書く3ステップと、そのまま使えるプロンプトを大学生向けに図解。">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-chatgpt-es">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き","image":"https://ai-navi.app/images/student/es-hero.svg","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"ChatGPTでESとガクチカを作る方法","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ChatGPTで書いたESはバレますか？","acceptedAnswer":{"@type":"Answer","text":"AIが作った文章をそのまま出すと、具体的な事実が少なく誰にでも当てはまる文章になりやすく、読み手に違和感を持たれがちです。エピソード・数字・動機は自分で書き、AIは構成や言い換えの補助に使うのが安全です。"}},
+ {"@type":"Question","name":"ChatGPTは無料版でもESに使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。経験の整理、構成づくり、文字数調整といった用途なら無料版で十分です。利用回数の上限に達した場合は時間を置くか、GeminiやClaudeなど他の無料AIを併用しましょう。"}},
+ {"@type":"Question","name":"ガクチカに書くほどの経験がない場合は？","acceptedAnswer":{"@type":"Answer","text":"アルバイト・ゼミ・サークル・授業の課題など、日常の中で工夫した場面で十分です。ChatGPTに質問役をしてもらい、困ったこと・工夫したこと・変わったことを順に答えると、書ける材料が見つかりやすくなります。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; 大学生の就活×AI &gt; ChatGPTでES・ガクチカ</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</h1>
+ <div class="article-meta"><span>2026年11月30日</span><span>読了 約5分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/es-hero.svg" alt="ChatGPTと一緒にESを書く大学生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">ESの締め切りが来週なのに、ガクチカが1行も書けてません…。ChatGPTに全部書いてもらってもいいですか？</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">丸投げはおすすめしないよ。でも<strong>「質問役」と「整える役」</strong>として使えば、30分でたたき台ができるよ！</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <ul>
+ <li>AIに任せるのは<strong>質問・構成・文字数調整</strong>まで</li>
+ <li>エピソード・数字・動機は<strong>自分で書く</strong></li>
+ <li>完成したESは<strong>逆求人サイトのプロフィールにも流用</strong>すると、企業から声がかかる</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>AIに任せていいこと・ダメなこと</h2>
+ <figure class="stu-figure"><img src="/images/student/es-okng.svg" alt="ES作成でAIに任せていいこと（質問役・構成・文字数調整・誤字チェック）と自分でやること（事実・動機・最終判断・面接で話せるか）" width="800" height="360" loading="lazy"></figure>
+ <p>ESは面接で深掘りされる「台本」です。AIが作った話を自分の経験のように話すと、2〜3回質問されただけで詰まります。<strong>中身は自分、形はAI</strong>と覚えておきましょう。</p>
+
+ <h2><span class="h2-no">2</span>30分でできる3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">経験をメモで書き出す</div><div class="s-text">文章にしなくてOK。箇条書きで「何を・何人で・どれくらい」</div></li>
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">AIに質問させて構成</div><div class="s-text">深掘り質問に答えると、4つの箱に整理してくれる</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">自分の言葉に直す</div><div class="s-text">声に出して読み、言わない言葉は自分の言い方に</div></li>
+ </ul>
+
+ <h3>ガクチカの型は「4つの箱」</h3>
+ <figure class="stu-figure"><img src="/images/student/es-star.svg" alt="ガクチカの型：状況・課題・行動・結果と学び" width="800" height="300" loading="lazy"></figure>
+ <p>いちばん大事なのは<strong>③行動</strong>。「チームで頑張った」ではなく「<strong>自分が</strong>何をしたか」を書きます。</p>
+
+ <h2><span class="h2-no">3</span>コピペで使えるプロンプト</h2>
+ <h3>① 質問役になってもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは就活のキャリアアドバイザーです。
+私の「学生時代に力を入れたこと」を一緒に整理したいです。
+次のメモをもとに、状況・課題・行動・結果を明らかにする質問を1つずつしてください。
+私が答えるまで次の質問はしないでください。
+
+【メモ】
+・（例）飲食店のアルバイト2年、新人教育を担当
+・（例）新人がすぐ辞めるのが課題だった</pre></div>
+
+ <h3>② 文字数に合わせて整える</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2の最後に使う</span><button class="pb-copy" type="button">コピー</button></div><pre>ここまでの私の回答だけを使って、ガクチカを400字で作ってください。
+・私が言っていない事実や数字は足さないでください
+・結論→課題→行動→結果と学び の順
+・大学生が書いた自然な文体で、硬すぎる言葉は使わない</pre></div>
+
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div><strong>「言っていない事実は足さない」</strong>の一文が大事。AIは話を盛りがちで、面接で聞かれても答えられない内容が入ります。</div></div>
+
+ <h3>ビフォー・アフター例</h3>
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">AIに丸投げ</span>私はアルバイトでリーダーシップを発揮し、チームの課題解決に貢献しました。この経験から主体性の大切さを学びました。</div>
+ <div class="ba-after"><span class="ba-label">質問→自分の言葉</span>新人の半数が3か月以内に辞めるのを変えたくて、作業手順を写真付きの1枚にまとめ、初日に先輩が付き添う形にしました。</div>
+ </div>
+ <p>右のほうが<strong>数字・具体的な行動</strong>があり、面接で質問しやすい文章です。</p>
+
+ <h2><span class="h2-no">4</span>落ちないための注意点</h2>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>そのまま提出しない。</strong>AIらしい言い回し（「貢献しました」「大切さを学びました」）が並ぶと、どの学生も同じに見えます。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報を入れすぎない。</strong>本名・大学名・アルバイト先の店名は伏せて入力しましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>企業のルールを確認。</strong>生成AIの利用について注意書きがある企業もあります。募集要項は必ずチェック。</div></div>
+
+ <h2><span class="h2-no">5</span>書いたESは「逆求人」で2回使う</h2>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">せっかく作ったガクチカ、1社に出して終わりはもったいない！逆求人サイトのプロフィールに貼ると、<strong>読んだ企業からスカウトが届く</strong>よ。</div>
+ </div>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">1</span><div class="s-title">ESを完成させる</div><div class="s-text">この記事の手順で400字版を作る</div></li>
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">2</span><div class="s-title">プロフィールに貼る</div><div class="s-text">逆求人サイトに無料登録して転記</div></li>
+ <li><img src="/images/student/step-scout.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">3</span><div class="s-title">スカウトを待つ</div><div class="s-text">自分では探せなかった企業と出会える</div></li>
+ </ul>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">OfferBox（オファーボックス）</div>
+ <ul><li>プロフィールを見た企業からオファーが届く</li><li>自己分析ツール「AnalyzeU+」も無料</li><li>写真や動画でも自分を伝えられる</li></ul>
+ <!-- A8審査中 s00000019828001 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn" href="https://offerbox.jp/" target="_blank" rel="nofollow noopener">OfferBoxに無料登録する →</a>
+ </div>
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>企業の本気度が分かる3種類のスカウト</li><li>無料の適性検査で強みを確認できる</li><li>ESの内容をそのまま活かせる</li></ul>
+ <!-- A8審査中 s00000009978003 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn navy" href="https://kimisuka.com/" target="_blank" rel="nofollow noopener">キミスカを見てみる →</a>
+ </div>
+ </div>
+ <p class="stu-note">※サービス内容は2026年11月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ChatGPTで書いたESはバレますか？</div><div class="faq-a">そのまま出すと、具体的な事実が少ない「誰にでも当てはまる文章」になりやすく、違和感を持たれがちです。事実と動機は自分で書きましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">無料版でも使えますか？</div><div class="faq-a">使えます。整理・構成・文字数調整なら無料版で十分です。上限に達したら<a href="gemini-review">Gemini</a>や<a href="claude-review">Claude</a>を併用しましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">書くほどの経験がありません</div><div class="faq-a">アルバイト・ゼミ・授業の課題で工夫した場面で十分です。プロンプト①で質問してもらうと材料が見つかります。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>AIは「質問役」と「整える役」に使う</li>
+ <li>事実・数字・動機は自分で書く</li>
+ <li>完成したESは逆求人のプロフィールにも使う</li>
+ </ol>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-ai-interview"><img src="/images/student/interview-hero.svg" alt="" width="800" height="400" loading="lazy"><span>AIで面接練習する方法｜ひとりで本番対策</span></a>
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTで自己分析する方法｜強みが3つ見つかる</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

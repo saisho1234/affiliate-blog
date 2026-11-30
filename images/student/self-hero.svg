@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="ChatGPTで自己分析する大学生のイラスト">
+  <rect width="800" height="400" fill="#eff6ff"/>
+  <circle cx="710" cy="60" r="110" fill="#dbeafe"/><circle cx="80" cy="360" r="120" fill="#ffedd5"/>
+  <text x="50" y="92" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="40" font-weight="800" fill="#1e3a8a">ChatGPTで自己分析</text>
+  <text x="50" y="140" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="26" font-weight="800" fill="#f97316">質問に答えるだけで強みが見つかる</text>
+  <rect x="50" y="164" width="250" height="38" rx="19" fill="#1e3a8a"/>
+  <text x="175" y="190" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#fff">コピペOKのプロンプト付き</text>
+  <!-- 強みカード -->
+  <g font-family="'Hiragino Sans','Noto Sans JP',sans-serif" text-anchor="middle">
+    <g transform="translate(60 240) rotate(-4)">
+      <rect width="130" height="110" rx="14" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+      <circle cx="65" cy="38" r="20" fill="#1e3a8a"/><path d="M55 38l7 7 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="88" font-size="20" font-weight="800" fill="#1f2937">強み1</text>
+    </g>
+    <g transform="translate(210 250)">
+      <rect width="130" height="110" rx="14" fill="#fff" stroke="#fdba74" stroke-width="2"/>
+      <circle cx="65" cy="38" r="20" fill="#f97316"/><path d="M65 24l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#fff"/>
+      <text x="65" y="88" font-size="20" font-weight="800" fill="#1f2937">強み2</text>
+    </g>
+    <g transform="translate(360 240) rotate(4)">
+      <rect width="130" height="110" rx="14" fill="#fff" stroke="#6ee7b7" stroke-width="2"/>
+      <circle cx="65" cy="38" r="20" fill="#10b981"/><path d="M65 50s-12-7-12-15a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff"/>
+      <text x="65" y="88" font-size="20" font-weight="800" fill="#1f2937">強み3</text>
+    </g>
+  </g>
+  <!-- 吹き出し -->
+  <circle cx="612" cy="262" r="5" fill="#fff"/><circle cx="598" cy="248" r="8" fill="#fff"/>
+  <rect x="510" y="168" width="96" height="72" rx="32" fill="#fff"/>
+  <text x="558" y="220" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="40" font-weight="800" fill="#f97316">？</text>
+  <!-- キャラクター -->
+  <g transform="translate(560 208) scale(1.6)">
+    <path d="M22 120c2-22 16-34 38-34s36 12 38 34z" fill="#1e3a8a"/>
+    <path d="M48 88c4 8 20 8 24 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="53" y="74" width="14" height="12" rx="5" fill="#f6c9a0"/>
+    <ellipse cx="60" cy="54" rx="24" ry="25" fill="#ffd9b8"/>
+    <ellipse cx="35" cy="57" rx="4.5" ry="6" fill="#f6c9a0"/><ellipse cx="85" cy="57" rx="4.5" ry="6" fill="#f6c9a0"/>
+    <path d="M35 52c-3-20 10-32 26-32 17 0 29 11 26 31-5-8-12-13-20-14 2 4 1 7-1 9-6-7-16-10-27-6-2 4-3 8-4 12z" fill="#2b2b33"/>
+    <path d="M45 46q5-3 10 0M65 46q5-3 10 0" fill="none" stroke="#2b2b33" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="50" cy="55" rx="3" ry="3.6" fill="#2b2b33"/><ellipse cx="70" cy="55" rx="3" ry="3.6" fill="#2b2b33"/>
+    <ellipse cx="43" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/><ellipse cx="77" cy="64" rx="4.5" ry="2.8" fill="#f9a8a8" opacity=".6"/>
+    <path d="M53 65q7 7 14 0" fill="#fff" stroke="#9a3412" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- 虫めがね -->
+  <g transform="translate(700 180)">
+    <line x1="24" y1="24" x2="50" y2="54" stroke="#92400e" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="34" fill="#e0f2fe" fill-opacity=".85" stroke="#f97316" stroke-width="8"/>
+    <path d="M-14 -10a18 18 0 0 1 14-12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- きらきら -->
+  <path d="M480 52l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#f97316"/>
+  <path d="M650 100l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#10b981"/>
+</svg>
