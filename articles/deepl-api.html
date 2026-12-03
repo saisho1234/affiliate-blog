@@ -28,7 +28,7 @@
     "headline": "DeepL APIの使い方と料金【2026年】Free/Proの違い",
     "image": "https://ai-navi.app/images/og/deepl-api.png",
     "datePublished": "2026-11-23",
-    "dateModified": "2026-11-23",
+    "dateModified": "2026-11-30",
     "author": {
       "@type": "Person",
       "name": "小田 健真",
@@ -101,7 +101,7 @@
     <h1>DeepL APIの使い方と料金【2026年】Free/Proの違いと始め方</h1>
     <div class="article-meta">
       <span>2026年11月23日</span>
-      <span>最終更新: 2026年11月23日</span>
+      <span>最終更新: 2026年11月30日</span>
     </div>
   </div>
   <div class="author-box">
@@ -177,7 +177,7 @@
       <li>DeepLのアカウントにログインし、アカウント設定の「APIキー」の画面を開く</li>
       <li>表示されている認証キー（APIキー）をコピーする。必要に応じて新しいキーを発行する</li>
     </ol>
-    <p>APIキーはパスワードと同じくらい重要な情報です。GitHubなどの公開リポジトリにそのまま書き込むと、第三者に使われて利用枠を消費されたり、Proでは想定外の請求につながったりするおそれがあります。環境変数や秘密情報の管理機能に保存し、ソースコードに直接書かないようにしましょう。</p>
+    <p>APIキーはパスワードと同じくらい重要な情報です。GitHubなどの公開リポジトリにそのまま書き込むと、第三者に使われて利用枠を消費されたり、Proでは想定外の請求につながったりするおそれがあります。環境変数や秘密情報の管理機能に保存し、ソースコードに直接書かないでください。ローカルで試すなら、Mac/Linuxは <code>export DEEPL_API_KEY=キー</code>、WindowsのPowerShellは <code>$env:DEEPL_API_KEY="キー"</code> で設定でき、下のPythonの例はこの値を読み込みます。</p>
 
     <h2 id="s4">最小コードで翻訳してみる（curl・Python）</h2>
     <p>ここでは動作確認用の最小限の例を紹介します。仕様は更新されることがあるため、実装時は<a href="https://developers.deepl.com/docs" target="_blank" rel="nofollow noopener">DeepL APIの公式ドキュメント</a>もあわせて確認してください。<code>YOUR_API_KEY</code> の部分は自分のキーに置き換えます。</p>
@@ -211,7 +211,7 @@ print(result.text)</code></pre>
     <h2 id="s6">料金の考え方と見積もりのコツ</h2>
     <p>Proプランは「基本料金＋使った文字数に応じた料金」という考え方とされています。具体的な単価は変更されることがあるため本記事では断定しませんが、見積もりは次の手順で立てると現実的です。</p>
     <ol>
-      <li><strong>翻訳したい文章の月間文字数を見積もる：</strong>1件あたりの平均文字数×月の件数で概算する</li>
+      <li><strong>翻訳したい文章の月間文字数を見積もる：</strong>1件あたりの平均文字数×月の件数で概算する（例：500文字の問い合わせが1日100件なら、500×100×30日＝月150万文字。Freeの月50万文字では足りない計算になる）</li>
       <li><strong>再翻訳を減らせるか考える：</strong>同じ文章を何度も訳す仕組みなら、結果をキャッシュ（保存）して再利用すると文字数を節約できる</li>
       <li><strong>Freeで実際の消費量を測る：</strong>まずFreeプランで小規模に動かし、usageで実際の消費ペースを確認する</li>
       <li><strong>公式の単価で計算し、上限を設定する：</strong><a href="https://www.deepl.com/pro-api" target="_blank" rel="nofollow noopener">DeepL API公式ページ</a>の単価で月額を計算し、利用上限（コスト上限）を設定できる場合は設定しておく</li>
@@ -222,8 +222,8 @@ print(result.text)</code></pre>
     <ul>
       <li><strong>エンドポイントの取り違え：</strong>FreeのキーでProのURLに接続する（またはその逆）と認証エラーになります。Freeプランのキーは末尾が「:fx」になっているとされ、見分ける目安になります。</li>
       <li><strong>英語の指定：</strong>翻訳先に「EN」だけを指定すると非推奨やエラーになる場合があるため、EN-USかEN-GBを指定します。</li>
-      <li><strong>レート制限：</strong>短時間に大量のリクエストを送ると、一時的に制限されることがあります。エラー時は少し待って再試行する処理を入れておきましょう。</li>
-      <li><strong>HTMLやXMLの翻訳：</strong>タグを含む文章をそのまま送るとタグが崩れることがあります。タグを扱うオプションの有無を公式ドキュメントで確認してください。</li>
+      <li><strong>レート制限：</strong>短時間に大量のリクエストを送ると、一時的に制限されることがあります。HTTPステータス429が返ったら、数秒待ってから再試行する処理（待ち時間を徐々に延ばす方式）を入れておくと安定します。</li>
+      <li><strong>HTMLやXMLの翻訳：</strong>タグを含む文章をそのまま送るとタグが崩れることがあります。APIには <code>tag_handling</code>（html / xml を指定）というオプションがあり、これを指定するとタグを保ったまま訳せます。細かな挙動は公式ドキュメントで確認してください。</li>
       <li><strong>機密情報の扱い：</strong>個人情報や顧客データを送る場合は、データの扱いに関する公式の説明と社内ルールを必ず確認します。</li>
       <li><strong>訳文の品質確認：</strong>APIは自動で大量に訳せる反面、誤訳にも気づきにくくなります。公開前に人が確認する工程を入れておくのが安全です。DeepLが苦手な文章は<a href="../articles/deepl-accuracy">DeepLの翻訳精度は？</a>で解説しています。</li>
     </ul>
@@ -235,7 +235,7 @@ print(result.text)</code></pre>
 </div>
 
     <h2 id="s8">まとめ</h2>
-    <p>DeepL APIは、まずFreeプランでキーを取得し、curlや公式ライブラリで動作を確認するところから始めるのがおすすめです。FreeとProではエンドポイントが異なる点、APIはDeepL Proとは別の契約である点を押さえておけば、大きくつまずくことはありません。</p>
+    <p>DeepL APIは、まずFreeプランでキーを取得し、curlや公式ライブラリで「Hello, world!」が訳せるところまで確認してから、本番の仕組みに組み込む順番が安全です。FreeとProではエンドポイントが異なる点、APIはDeepL Proとは別の契約である点を押さえておけば、大きくつまずくことはありません。</p>
 <p>料金や上限は変わることがあるため、本番運用の前に公式の最新情報で見積もりを立ててください。プログラムを書かずにファイルを訳したい場合は<a href="../articles/deepl-word-pdf">DeepLでWord・PDF・PowerPointを翻訳する方法</a>、基本操作は<a href="../articles/deepl-how-to-use">DeepLの使い方</a>をご覧ください。</p>
 
     <h2 id="faq">よくある質問（FAQ）</h2>

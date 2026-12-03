@@ -27,7 +27,7 @@
     "headline": "ConoHa AI Canvas使い方｜登録〜画像生成の手順【2026年11月】",
     "image": "https://ai-navi.app/images/og/conoha-ai-canvas-howto.png",
     "datePublished": "2026-07-20",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-11-30",
     "author": {
       "@type": "Person",
       "name": "小田 健真",
@@ -96,13 +96,13 @@
     <h1>ConoHa AI Canvasの使い方【2026年11月】登録から画像生成・LoRA導入までの手順</h1>
     <div class="article-meta">
       <span>2026年7月20日</span>
-      <span>最終更新: 2026年11月9日</span>
+      <span>最終更新: 2026年11月30日</span>
       <span>約6,500字</span>
     </div>
   </div>
   <div class="author-experience" style="background:#f8f9fa;border-left:4px solid #4a90e2;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0;">
     <p style="margin:0 0 8px;font-size:0.85em;color:#4a90e2;font-weight:bold;">&#x270D;&#xFE0F; 筆者の体験（小田健真）</p>
-    <p style="margin:0;line-height:1.8;">私は知人の飲食店のHP制作を頼まれたのをきっかけにConoHa AI Canvasを使い始めました。プロンプトを入力するだけで数分でサイトの骨格ができ上がり、正直驚きました。細かいデザイン調整は手動で必要でしたが、ゼロからコーディングするのと比べると作業時間は半分以下。この記事では、私が実際に5ステップで完成させた手順を、つまずきやすいポイントも含めて解説します。</p>
+    <p style="margin:0;line-height:1.8;">私は知人の飲食店のHP制作を頼まれ、そこで使うイメージ画像を用意するためにConoHa AI Canvasを使い始めました。手元のノートPCでは動かせなかったStable Diffusionがブラウザで動いたのには驚きましたが、最初はWebUIを起動したまま放置して利用時間を無駄にする失敗も。この記事では、登録から画像生成までの手順を、そうしたつまずきやすいポイントも含めてまとめます。</p>
   </div>
   <div class="author-box">
     <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
@@ -140,8 +140,8 @@
   <!-- CTA 冒頭 -->
   <div class="cta-block-orange">
     <div class="recommend-badge">★ 編集部おすすめ</div>
-    <h3>結論：ConoHa AI Canvasは「手軽さ」と「本格派」を両立したAI画像生成サービス</h3>
-    <p>高性能GPU不要・ブラウザだけで本格的なStable Diffusion環境が使える。月額1,100円からスタートでき、生成枚数は無制限。初心者がAI画像生成を始めるならこれ一択です。</p>
+    <h3>要するに：GPUなしで「本物のStable Diffusion」を触れるサービス</h3>
+    <p>高性能GPU不要・ブラウザだけで本格的なStable Diffusion環境が使える。月額1,100円からスタートでき、生成枚数は無制限。LoRAやCheckpointを入れて画風を作り込みたい人に向いています。1枚だけ手早く作りたいなら、ChatGPTの画像生成のほうが早い場面もあります。</p>
     <div class="urgency-bar">今なら月額1,100円で10時間使える エントリープランが人気</div>
     <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse btn-lg">【GPU不要】ブラウザだけでAI画像生成を始める →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
     <div class="cta-note">※ 本リンクはアフィリエイトリンクです</div>
@@ -184,7 +184,7 @@
           </div>
           <div><div style="font-size:1.2em;font-weight:700;">ConoHa AI Canvas</div><div style="font-size:0.85em;color:#64748b;">GMOが提供するAI画像生成サービス</div></div>
         </div>
-        <div style="background:#f8fafc;border-radius:8px;padding:12px 16px;font-size:0.9em;line-height:1.8;">✓ FLUX・Stable Diffusionなど最新モデル搭載<br>✓ ブラウザだけで本格的なAI画像生成が可能<br>✓ 無料枠あり・月額プランで本格利用</div>
+        <div style="background:#f8fafc;border-radius:8px;padding:12px 16px;font-size:0.9em;line-height:1.8;">✓ FLUX・Stable Diffusionなど最新モデル搭載<br>✓ ブラウザだけで本格的なAI画像生成が可能<br>✓ 各プランに無料のWebUI利用時間付き</div>
       </div>
     </div>
     <div class="article-img-mid" style="margin: 24px 0; border-radius: 10px; overflow: hidden;">
@@ -192,7 +192,7 @@
     </div>
     <p><strong>ConoHa AI Canvas</strong>は、GMOインターネットグループが提供する<strong>クラウド型AI画像生成サービス</strong>です。Stable Diffusion（AUTOMATIC1111 WebUI）をクラウド上で動かす仕組みで、高性能なGPU搭載PCを持っていなくても、ブラウザだけで本格的なAI画像生成ができます。</p>
 
-    <p>「AI画像生成に興味はあるけど、ローカル環境の構築が難しそう」「高スペックPCを持っていない」という方には、Stable Diffusion環境を最も手軽に始められるサービスです。</p>
+    <p>ローカルでStable Diffusionを動かすにはVRAMの多いGPUと、PythonやCUDAの環境構築が必要です。その両方を飛ばせるのがこのサービスの価値で、「PCはノートしかない」「黒い画面は触りたくない」という人ほど恩恵があります。</p>
 
     <h3>ConoHa AI Canvasの3つの強み</h3>
     <ul>
@@ -201,7 +201,7 @@
       <li><strong>日本語プロンプト対応</strong> — 英語が苦手でも日本語で直感的に使える</li>
     </ul>
 
-    <p>運営元はレンタルサーバー「ConoHa」で知られるGMOインターネットグループ。サーバーインフラの技術力に定評のある日本企業が運営しているため、<strong>安定性とサポートの安心感</strong>も大きなメリットです。</p>
+    <p>運営元はレンタルサーバー「ConoHa」で知られるGMOインターネットグループ。国内企業の運営なので、<strong>請求が円建て・問い合わせも日本語</strong>で完結します。海外サービスで為替や英語サポートに困った経験がある人には地味に効く点です。</p>
 
     
 
@@ -222,19 +222,19 @@
 
     <div class="summary-box">
       <h3>編集部のおすすめ</h3>
-      <p>初めての方は<strong>エントリープラン（月額1,100円）</strong>で十分です。10時間あれば数百枚の画像を生成可能。ブログのアイキャッチやSNS素材を作る程度なら余裕があります。使い慣れてきて利用時間が足りなくなったらスタンダードにアップグレードしましょう。</p>
+      <p>初めての方は<strong>エントリープラン（月額1,100円）</strong>で十分です。注意したいのは、時間は「生成している時間」ではなく「WebUIを起動している時間」で数えられる点。プロンプトを考えながら1時間開きっぱなしにすれば、その1時間がまるごと消費されます。使い慣れてきて利用時間が足りなくなったらスタンダードにアップグレードしましょう。</p>
     </div>
 
     <h3>料金を節約するコツ</h3>
     <ul>
       <li><strong>プロンプトを事前に考えておく</strong> — WebUIを開いてから考えると無駄に時間を消費します</li>
-      <li><strong>使わないときはWebUIを停止する</strong> — 起動中は利用時間がカウントされるため、離席時は停止しましょう</li>
-      <li><strong>バッチ生成を活用する</strong> — 同じプロンプトで一気に複数枚生成すると効率的です</li>
+      <li><strong>使わないときはWebUIを停止する</strong> — 起動中は利用時間がカウントされる。超過すると1分6.6円＝1時間約396円なので、離席時は必ず停止</li>
+      <li><strong>バッチ生成を活用する</strong> — 「Batch count」を4などにして1回で複数枚出すと、生成ボタンを押し直す待ち時間が減る</li>
     </ul>
 
 
     <h2 id="register">登録方法（ステップバイステップ）</h2>
-    <p>ここからは実際にConoHa AI Canvasに登録して画像生成を始めるまでの手順を、画面の流れに沿って解説します。所要時間は<strong>約5〜10分</strong>です。</p>
+    <p>登録から画像生成までの流れを画面順に追います。所要時間は<strong>約5〜10分</strong>。SMS認証があるので、スマホを手元に置いてから始めてください。</p>
 
     <h3>STEP 1: ConoHa公式サイトにアクセス</h3>
     <p>まず<a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank">ConoHa AI Canvas公式サイト</a>にアクセスします。トップページの「今すぐはじめる」ボタンをクリックしましょう。</p>
@@ -250,7 +250,7 @@
     <p>すでにConoHa WINGやConoHa VPSのアカウントをお持ちの方は、同じアカウントでそのままログインできます。</p>
 
     <h3>STEP 3: お支払い方法を登録</h3>
-    <p>クレジットカードまたはConoHaチャージ（プリペイド方式）で支払いを設定します。クレジットカードなら即座に利用開始できます。</p>
+    <p>クレジットカードまたはConoHaチャージ（プリペイド方式）で支払いを設定します。クレジットカードなら即座に利用開始できます。ConoHaチャージはコンビニ払いなどで先に入金しておく方式なので、カードを使いたくない人にも使えます。</p>
 
     <h3>STEP 4: AI Canvasプランを選択</h3>
     <p>管理パネルにログイン後、左メニューから「AI Canvas」を選択します。</p>
@@ -261,10 +261,10 @@
     <p>初めての方は<strong>エントリープラン</strong>がおすすめです。月額1,100円で10時間分のWebUI利用時間が含まれています。</p>
 
     <h3>STEP 5: WebUIを起動して準備完了！</h3>
-    <p>申し込み完了後、管理パネルのAI Canvas画面から<strong>「WebUIを起動」</strong>ボタンをクリックします。数分でStable Diffusion（AUTOMATIC1111）の環境が立ち上がり、すぐに画像生成を始められます。</p>
+    <p>申し込み完了後、管理パネルのAI Canvas画面から<strong>「WebUIを起動」</strong>ボタンをクリックします。数分でStable Diffusion（AUTOMATIC1111）の環境が立ち上がります。この「起動」を押した瞬間から利用時間のカウントが始まるので、プロンプトは先にメモ帳で用意しておくのが節約のコツです。</p>
 
     <div class="summary-box">
-      <h3>登録のポイント</h3>
+      <h3>登録で押さえる4点</h3>
       <ul>
         <li>ConoHaの既存アカウントがあれば新規登録不要</li>
         <li>クレジットカード登録で即座に利用開始</li>
@@ -275,7 +275,7 @@
 
 
     <h2 id="howto">基本的な使い方・画像生成の手順</h2>
-    <p>WebUIが起動したら、いよいよ画像生成です。ここでは最も基本的な「txt2img（テキストから画像を生成）」の手順を解説します。</p>
+    <p>WebUIが起動したら、基本の「txt2img（テキストから画像を生成）」から試します。最初はパラメータを触らず、プロンプトだけ変えて1枚出してみるのが近道です。</p>
 
     <h3>1. txt2imgタブを開く</h3>
     <p>WebUIを開くと、デフォルトで「txt2img」タブが選択されています。ここがメインの画像生成画面です。</p>
@@ -284,7 +284,7 @@
     <p>上部の「Prompt」欄に、生成したい画像の内容を入力します。</p>
     <p><strong>プロンプトの例:</strong></p>
     <p><code>beautiful landscape, sunset over ocean, dramatic clouds, high quality, 4k, photorealistic</code></p>
-    <p>日本語にも対応しているので、<code>美しい風景、海に沈む夕日、ドラマチックな雲</code> のように入力することもできます。</p>
+    <p>日本語でも<code>美しい風景、海に沈む夕日、ドラマチックな雲</code> のように入力できますが、意図とずれる場合は英語のほうが安定します。英語が苦手なら、ChatGPTやDeepLで日本語の指示を英訳してから貼るのが手軽です。</p>
 
     <h3>3. ネガティブプロンプトを入力</h3>
     <p>「Negative prompt」欄には、<strong>生成して欲しくない要素</strong>を記述します。</p>
@@ -301,7 +301,7 @@
     </ul>
 
     <h3>5. 「Generate」ボタンをクリック</h3>
-    <p>設定が終わったら「Generate」ボタンを押すだけです。<strong>数秒〜数十秒で画像が生成</strong>されます。気に入った画像は右クリックか下部の「Save」ボタンで保存しましょう。</p>
+    <p>設定が終わったら「Generate」ボタンを押すだけです。<strong>数秒〜数十秒で画像が生成</strong>されます。気に入った画像は右クリックか下部の「Save」ボタンで保存します。気に入った1枚のSeed値（画像下に表示）をメモしておくと、同じ構図のまま色や服装だけ変えた別パターンを作れます。</p>
 
     <h3>6. img2img（画像から画像を生成）も試してみよう</h3>
     <p>「img2img」タブでは、<strong>既存の画像をベースに新しい画像を生成</strong>できます。写真をアニメ風に変換したり、ラフスケッチから精密なイラストを作ったりと、応用の幅が広い機能です。</p>
@@ -318,7 +318,7 @@
 
 
     <h2 id="prompt">プロンプトのコツ・高品質な画像を作るテクニック</h2>
-    <p>ConoHa AI Canvasで<strong>クオリティの高い画像を生成する</strong>には、プロンプトの書き方が重要です。実際に何百枚も生成して見つけたコツを紹介します。</p>
+    <p>画像の出来はモデルよりもまずプロンプトの書き方で変わります。押さえるのは「要素の順番」と「ネガティブプロンプト」の2つです。</p>
 
     <h3>基本構造：「主題 + スタイル + 品質 + 詳細」</h3>
     <p>良いプロンプトは4つの要素で構成されます。</p>
@@ -351,13 +351,13 @@
 
 
     <h2 id="lora">LoRA・Checkpointの導入方法</h2>
-    <p>ConoHa AI Canvasの魅力のひとつが、<strong>LoRA（Low-Rank Adaptation）やCheckpoint（ベースモデル）を自由に導入できる</strong>点です。アニメ風・リアル風・特定のキャラクター風など、理想の画風で画像を生成できます。</p>
+    <p>ConoHa AI Canvasの魅力のひとつが、<strong>LoRA（Low-Rank Adaptation）やCheckpoint（ベースモデル）を自由に導入できる</strong>点です。ChatGPTやMidjourneyではできない「画風を自分で選んで固定する」使い方ができるのが、Stable Diffusion系の強みです。</p>
 
     <h3>Checkpointとは？</h3>
     <p>画像生成のベースとなるAIモデルファイルです。モデルによって「リアルな人物が得意」「アニメイラストが得意」「風景画が得意」など特性が異なります。</p>
 
     <h3>LoRAとは？</h3>
-    <p>Checkpointに追加で適用する<strong>微調整モデル</strong>です。「特定のキャラクター」「特定の画風」「特定のポーズ」などを再現するために使います。ファイルサイズが小さく、手軽に導入できるのが特徴です。</p>
+    <p>Checkpointに追加で適用する<strong>微調整モデル</strong>です。「特定のキャラクター」「特定の画風」「特定のポーズ」などを再現するために使います。ファイルサイズが数十〜数百MBと小さく、ストレージ30GBのエントリープランでも複数入れられます。</p>
 
     <h3>導入手順</h3>
     <ol>
@@ -373,24 +373,24 @@
         <li><strong>アニメ系:</strong> Anything V5, Counterfeit</li>
         <li><strong>汎用系:</strong> DreamShaper, Deliberate</li>
       </ul>
-      <p>まずは汎用系のDreamShaperあたりから試して、慣れてきたらリアル系・アニメ系のモデルに挑戦してみましょう。</p>
+      <p>まずは汎用系のDreamShaperから。モデルごとに商用利用の可否が違うので、Civitaiのモデルページにあるライセンス表記は、ダウンロード前に必ず確認してください。</p>
     </div>
 
 
     <h2 id="use-case">活用シーン・こんな使い方ができる</h2>
-    <p>ConoHa AI Canvasで生成した画像は、さまざまなシーンで活用できます。実際の活用例を紹介します。</p>
+    <p>使い道ごとに、向いている画像サイズや注意点を添えて並べます。</p>
 
     <h3>1. ブログのアイキャッチ画像</h3>
-    <p>記事のテーマに合ったオリジナル画像を生成すれば、<strong>フリー素材サイトと被らない唯一無二のアイキャッチ</strong>が作れます。SEO的にもオリジナル画像は有利です。</p>
+    <p>記事のテーマに合ったオリジナル画像を生成すれば、<strong>フリー素材サイトと被らないアイキャッチ</strong>が作れます。横長が必要なので、サイズは768×512など横長に設定しておくと後でトリミングせずに済みます。</p>
 
     <h3>2. SNSの投稿素材</h3>
-    <p>Instagram・X（旧Twitter）に投稿するビジュアル素材をAIで量産。毎日投稿するSNS運用の素材不足を解消できます。</p>
+    <p>Instagram・X（旧Twitter）に投稿するビジュアル素材をAIで量産。Instagramなら正方形（512×512や768×768）、Xなら横長と、投稿先に合わせてサイズを変えておくと手間が減ります。</p>
 
     <h3>3. AI画像で副業</h3>
-    <p>生成した画像をストックフォトサイトに出品したり、NFTアートとして販売したり。<strong>AI画像生成スキルは副業にも直結します</strong>。</p>
+    <p>生成した画像をストックフォトサイトに出品したり、NFTアートとして販売したり。ただし出品先によってはAI生成画像の扱いに独自ルールがあるため、規約の確認が先です。</p>
 
     <h3>4. YouTubeサムネイル</h3>
-    <p>注目を集めるサムネイル画像をAIで作成。Photoshopのスキルがなくてもプロ級のサムネが完成します。</p>
+    <p>注目を集めるサムネイル画像をAIで作成。文字入れはStable Diffusionが苦手な部分なので、背景だけ生成してCanvaなどで文字を載せる分業が現実的です。</p>
 
     <h3>5. Webデザインの素材・モックアップ</h3>
     <p>Webサイトのデザインカンプやプレゼン資料に使う素材をすぐに生成。デザイナーへの発注前のイメージ共有にも便利です。</p>
@@ -399,7 +399,7 @@
 
 
     <h2 id="experience">実際に使ってみた体験レビュー</h2>
-    <p>ここからは、AI navi編集部が実際にConoHa AI Canvasを使ってみた感想をお伝えします。</p>
+    <p>AI navi編集部で使ってみた感想です。</p>
 
     <div class="summary-box">
       <h3>AI navi編集部の評価（5段階）</h3>
@@ -420,13 +420,13 @@
     <p><strong>日本語プロンプトが思った以上に使える。</strong>「桜の咲く日本庭園、春の朝、柔らかい光」のように日本語で入力しても、かなり意図通りの画像が生成されました。もちろん英語プロンプトの方が精度は高いですが、日本語だけでも十分実用的です。</p>
 
     <h3>気になった点</h3>
-    <p><strong>WebUI起動中は常に利用時間がカウントされる</strong>ため、プロンプトを考えながら操作していると予想以上に時間を消費します。事前にプロンプトをメモ帳にまとめておくのがベストです。</p>
+    <p><strong>WebUI起動中は常に利用時間がカウントされる</strong>ため、プロンプトを考えながら操作していると予想以上に時間を消費します。事前にプロンプトをメモ帳にまとめ、生成が終わったらすぐ停止する、を習慣にするだけでかなり違います。</p>
 
     <p><strong>完全な初心者にはAUTOMATIC1111のUIが少し複雑に感じるかもしれません。</strong>パラメータの意味がわからないと戸惑う場面もありますが、デフォルト設定のままでも十分きれいな画像は生成できます。</p>
 
 
     <h2 id="compare">他のAI画像生成ツールとの比較</h2>
-    <p>ConoHa AI Canvasと主要なAI画像生成ツールを比較してみましょう。</p>
+    <p>「どこまで画風を作り込みたいか」で選ぶツールが変わります。</p>
 
     <div class="compare-table-wrap">
       <table class="compare-table">
@@ -517,11 +517,11 @@
 
 
     <h2 id="summary">まとめ</h2>
-    <p>ConoHa AI Canvasは、<strong>「Stable Diffusionを使いたいけど環境構築が面倒」「高性能GPUを持っていない」</strong>という方にとって、ベストな選択肢です。</p>
+    <p>ConoHa AI Canvasは、<strong>「Stable Diffusionを使いたいけど環境構築が面倒」「高性能GPUを持っていない」</strong>人のためのサービスです。</p>
 
     <p>月額1,100円のエントリープランから始められ、生成枚数は無制限。LoRAやCheckpointも自由に導入でき、ローカル版と同等のカスタマイズ性を持ちながら、面倒な環境構築は一切不要です。</p>
 
-    <p>ブログのアイキャッチ画像、SNS素材、副業用のイラスト制作など、AI画像生成のスキルはこれからの時代に必須。ConoHa AI Canvasで、まずは最初の1枚を生成してみてください。</p>
+    <p>始めるなら、エントリープランで登録 → プロンプトを3つほどメモ帳に用意 → WebUIを起動して生成 → 終わったら停止、の順に。最初の1時間で、自分に月何時間必要かの見当がつきます。</p>
 
     <div class="summary-box">
       <h3>この記事のまとめ</h3>
@@ -531,7 +531,7 @@
         <li>環境構築ゼロ、ブラウザだけで本格的なAI画像生成が可能</li>
         <li>日本語プロンプト対応で初心者にもやさしい</li>
         <li>LoRA・Checkpointの導入で自由にカスタマイズ可能</li>
-        <li>ブログ・SNS・副業など活用シーンは無限大</li>
+        <li>WebUIは起動中ずっと課金対象。使い終わったら必ず停止</li>
       </ul>
     </div>
 

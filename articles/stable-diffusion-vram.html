@@ -28,7 +28,7 @@
     "headline": "Stable Diffusion VRAM不足の解決法7選【2026年】",
     "image": "https://ai-navi.app/images/og/stable-diffusion-vram.png",
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-11-30",
     "author": {
       "@type": "Person",
       "name": "小田 健真",
@@ -65,7 +65,7 @@
     {"@type":"Question","name":"WebUI ForgeとAUTOMATIC1111の違いは？どちらがVRAMに優しい？","acceptedAnswer":{"@type":"Answer","text":"WebUI ForgeはAUTOMATIC1111をベースにメモリ管理を大幅に最適化したフォーク版です。同じGPUでもVRAM使用量が30〜50%削減され、特に6〜8GBのGPUで効果が顕著です。VRAM不足に悩んでいるならForgeへの移行を強くおすすめします。"}},
     {"@type":"Question","name":"VRAM 4GBのGPUでもStable Diffusionは動きますか？","acceptedAnswer":{"@type":"Answer","text":"はい、SD1.5モデルなら--lowvramと--xformersオプションを使うことで動作します。ただしSDXLやFlux.1の動作は厳しく、生成速度も大幅に低下します。4GBで使う場合はGoogle Colabなどクラウド環境の併用も検討してください。"}},
     {"@type":"Question","name":"Google ColabでStable Diffusionを無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"Google Colabの無料プランでもStable Diffusionを動かすことは可能ですが、2024年以降は無料枠でのGPU割り当てが制限されています。安定して使うにはColab Pro（月約1,179円）の契約を推奨します。Tesla T4（16GB VRAM）が割り当てられるため、ローカルの低スペックPCより快適に生成できます。"}},
-    {"@type":"Question","name":"NVIDIAドライバの「システムメモリフォールバック」とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"NVIDIAドライバ536.40以降に搭載された機能で、VRAMが不足するとシステムRAMを代わりに使用します。エラーは出なくなりますが、生成速度が10倍以上遅くなることがあります。Stable Diffusionでは無効化を推奨します。NVIDIAコントロールパネルの3D設定から「システムメモリフォールバックを許可」をオフにしてください。"}},
+    {"@type":"Question","name":"NVIDIAドライバの「システムメモリフォールバック」とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"NVIDIAドライバ536.40以降に搭載された機能で、VRAMが不足するとシステムRAMを代わりに使用します。エラーは出なくなりますが、生成速度が10倍以上遅くなることがあります。Stable Diffusionでは無効化を推奨します。NVIDIAコントロールパネルの「3D設定の管理」で「CUDA - システムメモリフォールバックポリシー」を「Prefer No Sysmem Fallback」に変更してください。"}},
     {"@type":"Question","name":"VAEを変更するとVRAM使用量は減りますか？","acceptedAnswer":{"@type":"Answer","text":"はい、FP16（半精度）のVAEに変更することでVRAM使用量を約1GB削減できます。また、webui-user.batに--no-half-vaeオプションを追加すると、VAE処理時のメモリスパイクを防げます。真っ黒な画像が生成される場合はVAE関連の問題であることが多いです。"}},
     {"@type":"Question","name":"Stable Diffusionで推奨されるGPUは何ですか？予算別に教えてください","acceptedAnswer":{"@type":"Answer","text":"予算別のおすすめは、2万円台: GTX 1660 Super（6GB・SD1.5向け）、4万円台: RTX 3060（12GB・SDXL対応）、7万円台: RTX 4060 Ti（16GB・全モデル快適）、10万円以上: RTX 4070以上（Flux.1も快適）です。コスパで選ぶならRTX 3060 12GBで、中古なら2〜3万円で入手可能です。"}}]}
   </script>
@@ -101,7 +101,7 @@
     </div>
     <div class="article-meta">
       <span>2026年8月15日</span>
-      <span>最終更新: 2026年11月13日</span>
+      <span>最終更新: 2026年11月30日</span>
       <span>約7,500字</span>
     </div>
   </div>
@@ -180,7 +180,7 @@
       </ol>
     </div>
 
-    <p>重要なのは、<strong>VRAMが足りない＝画像生成自体ができないわけではない</strong>という点です。適切な設定を行えば、VRAM 4GBのGPUでもStable Diffusionを動かすことは可能です。以下で具体的な解決策を解説します。</p>
+    <p>とはいえ、<strong>VRAMが足りない＝生成できない、ではありません</strong>。起動オプションとUIを見直せば、VRAM 4GBのGPUでもSD1.5なら動きます。エラーが出たら、まずタスクマネージャーで「専用GPUメモリ」がどこで上限に張り付くかを確認してください。起動直後なら原因1（モデル）、生成ボタンを押した瞬間なら原因2〜4（解像度・バッチ・拡張機能）、と切り分けができます。</p>
 
     <!-- CTA: ConoHa AI Canvas -->
     <div style="background:#f0fff4;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
@@ -274,10 +274,10 @@
     </div>
 
     <h2 id="solutions">VRAM不足を解決する7つの方法</h2>
-    <p>ここからが本題です。<strong>効果が高い順に7つの解決法</strong>を紹介します。上から順に試していくことで、大半のVRAM不足エラーは解消できます。</p>
+    <p><strong>手間が少なく効果が大きい順</strong>に並べています。1つ試すたびに同じプロンプト・同じ解像度で生成し直すと、どの対策が効いたのか分かります。</p>
 
     <h3 id="sol1">方法1：--medvram / --lowvram オプションを追加する【最優先】</h3>
-    <p>最も基本的かつ効果の高い対策です。Stable Diffusion WebUIの起動時にメモリ節約オプションを指定することで、VRAMの使用量を大幅に削減できます。</p>
+    <p>テキストファイルを1行書き換えるだけで、インストールし直しも不要。起動時にモデルの一部だけをVRAMに載せ、残りはメインメモリに退避させる仕組みです。</p>
 
     <h4>設定手順</h4>
     <ol>
@@ -353,7 +353,8 @@
       </ul>
     </div>
 
-    <p>ForgeはVRAM管理を自動で最適化するため、多くの場合は<code>--medvram</code>や<code>--lowvram</code>などのオプションを追加しなくても動作します。VRAM不足に悩んでいるなら、<strong>Forgeへの移行が2026年時点でおすすめの解決策</strong>です。</p>
+    <p>ForgeはVRAMの割り振りを自動で調整するため、<code>--medvram</code>や<code>--lowvram</code>を付けなくても動くケースが多くあります。AUTOMATIC1111で付けていたオプションをそのまま持ち込むと、かえって遅くなることがあるので、まずはオプションなしで起動してみてください。</p>
+    <p>移行の手間を減らすコツは、AUTOMATIC1111の<code>models</code>フォルダ（Stable-diffusion・Lora・VAE）をコピーせず、Forge側の設定で既存フォルダを参照させること。数十GBあるモデルを二重に持たずに済みます。SDXLを使いたい6〜8GB環境なら、方法1・2より先にForgeを試す価値があります。</p>
 
     <h3 id="sol4">方法4：VAEをFP16に変更する</h3>
     <p>VAE（Variational Autoencoder）はモデルの画像デコード部分で、デフォルトではFP32（単精度）で動作するものがあります。これをFP16（半精度）のVAEに変更することで、<strong>約1GBのVRAMを節約</strong>できます。</p>
@@ -404,6 +405,7 @@
     </div>
 
     <p>また、<strong>バッチサイズ（Batch size）は必ず1に設定</strong>してください。バッチサイズ2にするとVRAM使用量がおよそ2倍になります。複数画像が欲しい場合はバッチカウント（Batch count）を増やせば、1枚ずつ順番に生成されるためVRAM不足を回避できます。</p>
+    <p>大きな画像が欲しいときは、最初から1024x1024で出すより「512x512で構図を決める → 気に入った1枚だけHires.fixやExtrasタブのアップスケーラーで拡大」の2段階にすると、VRAMの山を小さく保てます。当たりが出るまでの試行回数が多い人ほど、この順番の方が時間も短く済みます。</p>
 
     <h3 id="sol6">方法6：モデルを軽量化する（Pruning・量子化）</h3>
     <p>モデルファイル自体を軽量化する方法もあります。</p>
@@ -452,7 +454,7 @@
 
     <p>Google Colabの無料プランでは、2024年以降GPUの割り当て制限が厳しくなっています。安定して使いたい場合はColab Pro（月約1,179円）の契約を推奨します。Tesla T4（VRAM 16GB）が割り当てられるため、SDXLも快適に動作します。</p>
 
-    <p>ただし、クラウド環境では<strong>毎回セットアップが必要</strong>（モデルのダウンロード等）というデメリットがあります。頻繁に使うなら、GPU増設やPC買い替えも長期的には検討する価値があります。</p>
+    <p>弱点は<strong>セッションが切れるたびにセットアップし直し</strong>になること。モデルのダウンロードだけで毎回数分かかるため、Googleドライブにモデルを置いてマウントする形にしておくと楽です。週に数回、短時間だけ使うならクラウド、毎日何十枚も生成するならGPUの買い替え、というのが判断の目安になります。</p>
 
     <!-- AdSense広告 -->
     <div style="margin:32px 0;text-align:center;">
@@ -627,7 +629,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">NVIDIAドライバの「システムメモリフォールバック」とは何ですか？</div>
-        <div class="faq-a">NVIDIAドライバ536.40以降に搭載された機能で、VRAMが不足するとシステムRAMを代わりに使用します。エラーは出なくなりますが、生成速度が10倍以上遅くなることがあります。Stable Diffusionでは無効化を推奨します。NVIDIAコントロールパネルの3D設定から「システムメモリフォールバックを許可」をオフにしてください。</div>
+        <div class="faq-a">NVIDIAドライバ536.40以降に搭載された機能で、VRAMが不足するとシステムRAMを代わりに使用します。エラーは出なくなりますが、生成速度が10倍以上遅くなることがあります。Stable Diffusionでは無効化を推奨します。NVIDIAコントロールパネルの「3D設定の管理」で「CUDA - システムメモリフォールバックポリシー」を「Prefer No Sysmem Fallback」に変更してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">VAEを変更するとVRAM使用量は減りますか？</div>
@@ -640,7 +642,7 @@
     </div>
 
     <h2 id="summary">まとめ</h2>
-    <p>Stable DiffusionのVRAM不足エラーは、<strong>適切な設定を行えばほとんどのケースで解決可能</strong>です。最後に、優先度の高い順に対策をまとめます。</p>
+    <p>上から順に1つずつ試し、効いたところで止めれば十分です。</p>
 
     <div class="summary-box">
       <h3>VRAM不足 解決チェックリスト（優先度順）</h3>
@@ -655,7 +657,7 @@
       </ol>
     </div>
 
-    <p>VRAM 4GBのGPUでもSD1.5モデルなら画像生成は可能です。ただし、SDXLやFlux.1を快適に使いたい場合は、<strong>RTX 3060 12GB</strong>（中古2〜3万円）への換装も視野に入れてください。設定変更でできることには限界があるため、長期的にAI画像生成を続けるならGPUへの投資が最もコスパの良い選択になります。</p>
+    <p>VRAM 4GBのGPUでもSD1.5モデルなら画像生成は可能です。ただし、SDXLやFlux.1を快適に使いたい場合は、<strong>RTX 3060 12GB</strong>（中古2〜3万円）への換装も視野に入れてください。設定で削れるのはあくまで「VRAMの使い方」まで。1024x1024のSDXLを日常的に回したくなった時点が、GPUを買い替えるタイミングです。</p>
 
     <!-- CTA: ConoHa AI Canvas 末尾 -->
     <div style="background:#f0fff4;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
