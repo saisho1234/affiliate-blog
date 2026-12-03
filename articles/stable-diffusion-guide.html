@@ -27,7 +27,7 @@
     "headline": "Stable Diffusion×Colab【2026年】使えない時の対処法",
     "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
     "datePublished": "2026-07-05",
-    "dateModified": "2026-11-16",
+    "dateModified": "2026-12-04",
     "author": {
       "@type": "Person",
       "name": "小田 健真",
@@ -40,31 +40,31 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google ColabでStable Diffusionは無料で使える？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年8月現在もGoogle Colabの無料プランでStable Diffusionを動かせます。無料枠ではNVIDIA T4 GPU（VRAM 15GB）が割り当てられ、SDXLクラスのモデルも動作します。ただし1日あたりの利用時間に制限があり、混雑時はGPUが割り当てられない場合もあります。安定して使いたい場合はColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）が選択肢になります。"}},
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google ColabでStable Diffusionは無料で使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）、ローカル環境を検討してください。"}},
     {"@type":"Question","name":"Google ColabでStable Diffusionが使えない場合の対処法は？","acceptedAnswer":{"@type":"Answer","text":"Colabで使えない原因は主に3つあります。(1) GPU割り当てエラー: 無料枠のGPUが混雑しているため、時間帯を変えて再試行するかColab Proにアップグレードしてください。(2) ノートブックのコードが古い: AUTOMATIC1111のバージョン更新でコードが動かなくなることがあります。GitHubで最新ノートブックを使ってください。(3) Googleのポリシー変更: 過去にSD関連のノートブック実行を制限した時期がありました。詳しくは「ColabでStable Diffusionが使えない問題と解決策」セクションをご覧ください。"}},
-    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月現在、Google Colabの無料プランでもStable Diffusion（AUTOMATIC1111・ComfyUI）は動作確認済みです。ただしGoogleはColabの利用ポリシーを随時変更しているため、将来的に制限が入る可能性はあります。無料枠での利用が不安定な場合はColab Pro、またはConoHa AI Canvasなど専用のクラウドサービスが安心です。"}},
+    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月の確認時点では無料プランでもAUTOMATIC1111・ComfyUIが起動しましたが、その後、無料版でのWebUI実行は制限の対象とされています。有料のColab Proなら利用できますが、最新の利用条件はGoogle公式の案内を確認してください。無料で続けたいならローカル環境、手間を減らしたいならConoHa AI Canvasなど専用のクラウドサービスが現実的です。"}},
     {"@type":"Question","name":"Stable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Stable Diffusion本体はオープンソースで完全無料です。ローカルにインストールすれば生成コストはかかりません。ただしローカル動作には高性能なGPU（NVIDIA VRAM 6GB以上推奨）が必要です。PCスペックが足りない場合はGoogle Colab（無料枠あり）やConoHa AI Canvasなどのクラウドサービスを利用する方法もあります。"}},
     {"@type":"Question","name":"ローカル環境に必要なPCスペックは？","acceptedAnswer":{"@type":"Answer","text":"最低限NVIDIA GPU（VRAM 4GB以上）・RAM 8GB・ストレージ20GB以上が必要です。快適に使うにはVRAM 8GB以上（RTX 3060以上）・RAM 16GB以上を推奨します。SDXLを使う場合はVRAM 8GB以上が必須です。Apple Silicon MacではMPS経由で動作しますが速度はNVIDIA GPUに劣ります。PCスペックが足りない場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスが代替手段になります。"}},
     {"@type":"Question","name":"Stable Diffusionで生成した画像は商用利用できる？","acceptedAnswer":{"@type":"Answer","text":"使用するモデルのライセンスによります。SD 1.5やSDXLの多くはCreativeML Open RAIL-Mライセンスで商用利用可能です。ただしモデルごとにライセンスが異なるため、Civitaiのモデルページやreadmeで必ず確認してください。SD 3系はStability AIのCommunity Licenseに従います。詳しくは商用利用ルールセクションをご覧ください。"}},
     {"@type":"Question","name":"MidjourneyとStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"Midjourneyはブラウザで手軽に使える有料サービス（月$10〜）で、初心者でも簡単に高品質画像を生成できます。Stable Diffusionは無料でオープンソースですが、高性能GPU（VRAM 8GB以上推奨）が必要で、セットアップにやや手間がかかります。一方でモデル・LoRA・拡張機能によるカスタマイズ性はStable Diffusionがかなり上です。詳しくはMidjourneyレビュー記事もご覧ください。"}},
-    {"@type":"Question","name":"DALL-E 3とStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語プロンプトの理解力が非常に高く、テキスト描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。手軽さならDALL-E 3、自由度ならStable Diffusionが優れています。"}},
+    {"@type":"Question","name":"DALL-E 3とStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならDALL-E 3、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。"}},
     {"@type":"Question","name":"日本語プロンプトは使える？","acceptedAnswer":{"@type":"Answer","text":"基本的には英語プロンプトが推奨されます。日本語でも動作しますが精度が下がることが多いです。DeepLやChatGPTで英語に翻訳してからプロンプトを入力すると品質が向上します。SD 3以降はプロンプト理解度が向上し、日本語の精度も改善されています。"}},
-    {"@type":"Question","name":"インストールは難しい？初心者でもできる？","acceptedAnswer":{"@type":"Answer","text":"AUTOMATIC1111を使えば比較的手順が整理されていますが、Pythonのインストールやコマンドライン操作が必要なため初心者にはハードルがあります。まずはGoogle Colabでノートブックのセルを実行するだけで試せるため、初心者にはColab経由が最初のステップとしておすすめです。"}},
-    {"@type":"Question","name":"2026年おすすめのモデルは？","acceptedAnswer":{"@type":"Answer","text":"汎用性・品質ならSDXL（Stable Diffusion XL）が2026年現在も主流でおすすめです。さらに高品質を求めるならSD 3.5 Mediumも選択肢に入ります。アニメ・イラスト系ならAnythingV5、リアル系ならRealisticVision、ファンタジー系ならDreamShaperが人気です。Civitaiで多数のモデルを無料でダウンロードできます。"}},
+    {"@type":"Question","name":"インストールは難しい？初心者でもできる？","acceptedAnswer":{"@type":"Answer","text":"AUTOMATIC1111を使えば比較的手順が整理されていますが、Pythonのインストールやコマンドライン操作が必要なため初心者にはハードルがあります。GPU付きのPCがない場合や、インストールでつまずきたくない場合は、ブラウザで使えるクラウドサービスやColab（無料版はWebUI実行が制限対象のため有料のProが確実）で生成の流れを掴んでから、ローカル環境に進むと挫折しにくくなります。"}},
+    {"@type":"Question","name":"2026年おすすめのモデルは？","acceptedAnswer":{"@type":"Answer","text":"汎用性・品質ならSDXL（Stable Diffusion XL）が2026年現在も主流です。さらに高品質を求めるならSD 3.5 Mediumも選択肢に入ります。アニメ・イラスト系ならAnythingV5、リアル系ならRealisticVision、ファンタジー系ならDreamShaperが人気です。Civitaiで多数のモデルを無料でダウンロードできます。"}},
     {"@type":"Question","name":"プロンプトの書き方のコツは？","acceptedAnswer":{"@type":"Answer","text":"基本構造は「被写体 + スタイル + 背景・環境 + 品質キーワード」です。品質を上げるには「masterpiece, best quality, ultra-detailed, 8k」などを末尾に追加します。重要な要素ほど前に配置し、ネガティブプロンプトで「lowres, bad anatomy, blurry」など不要な要素を除外するのがポイントです。詳しくはプロンプト完全ガイドセクションをご覧ください。"}},
     {"@type":"Question","name":"生成した画像の著作権はどうなる？","acceptedAnswer":{"@type":"Answer","text":"2026年現在、日本の著作権法ではAI生成画像の著作権の扱いが明確に定まっていません。一般的にはモデルのライセンスに従えば生成画像の利用は問題ないとされていますが、商用利用する場合はモデルのライセンス・利用規約を必ず確認してください。"}},
-    {"@type":"Question","name":"スマホでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"スマホへのローカルインストールは現実的ではありません。ただしGoogle ColabやConoHa AI Canvasなどのクラウド型サービスはブラウザで操作できるため、スマホからでも利用可能です。Colab無料プランはスマホのブラウザからでもアクセスできます。"}},
-    {"@type":"Question","name":"AUTOMATIC1111とComfyUIのどちらがおすすめ？","acceptedAnswer":{"@type":"Answer","text":"初心者にはAUTOMATIC1111がおすすめです。シンプルなフォーム形式のUIで直感的に操作できます。ComfyUIはノードベースで上級者向けですが、複雑なワークフロー自動化や高速生成が可能です。まずAUTOMATIC1111で基本を学び、慣れたらComfyUIに移行するのがスムーズです。"}},
-    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年8月現在もGoogle Colabの無料プランでStable Diffusionが動作することを確認しています。無料枠ではNVIDIA T4 GPU（VRAM 15GB）が使え、SDXL・SD 3.5 Mediumも動作します。ただし1日あたりの利用時間に上限があり、混雑時はGPUが割り当てられない場合があります。安定して毎日使いたい場合はColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。"}},
+    {"@type":"Question","name":"スマホでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"スマホへのローカルインストールは現実的ではありません。ただしGoogle ColabやConoHa AI Canvasなどのクラウド型サービスはブラウザで操作できるため、スマホからでも利用可能です。ColabのWebUIもスマホのブラウザで開けますが、設定項目が多く画面が窮屈なので、スマホではプロンプト入力と生成確認程度にとどめるのが現実的です。"}},
+    {"@type":"Question","name":"AUTOMATIC1111とComfyUIのどちらがおすすめ？","acceptedAnswer":{"@type":"Answer","text":"初心者にはAUTOMATIC1111が無難です。入力欄に値を入れるフォーム形式で、解説記事も多いからです。ComfyUIはノードをつなぐ形式で慣れが要りますが、複雑なワークフローの保存・再現や低VRAMでの動作に強みがあります。なおSD 3.5やFLUX.1を使いたい場合は、最初からComfyUIかForgeを選んでください。"}},
+    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。"}},
     {"@type":"Question","name":"Stable DiffusionをGoogle Colabで無料で使う方法は？","acceptedAnswer":{"@type":"Answer","text":"Google Colabにアクセスし、Googleアカウントでログイン → ランタイムを「T4 GPU」に設定 → AUTOMATIC1111のColabノートブックを開いて上から順にセルを実行するだけです。初回は5〜10分のセットアップ後、ブラウザ上でWebUIが操作できます。詳しい手順はGoogle Colabで使う方法セクションをご覧ください。Google Driveをマウントしてモデルを保存しておくと、次回セッション開始時も素早く再開できます。"}},
     {"@type":"Question","name":"Stable Diffusion Google Colabが使えない場合の代替手段は？","acceptedAnswer":{"@type":"Answer","text":"Colabが使えない場合の代替手段は主に3つです。(1) ConoHa AI Canvas（月550円〜）: 国内サービスで安定性が高く、ブラウザだけで商用利用OKの高品質画像生成が可能。(2) Colab Pro（月$9.99）: 無料枠より優先的にGPUが割り当てられ安定して利用できる。(3) ローカル環境構築: NVIDIA GPU（VRAM 8GB以上）があれば完全無料・無制限で利用可能。詳しくはColabで使えない問題と解決策をご覧ください。"}},
-    {"@type":"Question","name":"Stable DiffusionはMacで使えますか？","acceptedAnswer":{"@type":"Answer","text":"Apple Silicon搭載Mac（M1/M2/M3/M4）で動作しますが、NVIDIA GPU搭載PCと比べて3〜10倍遅くなります。PyTorch MPSバックエンドで動作するため、通常のWindows向けとはインストール手順が異なります。快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用を推奨します。詳しくはMacでStable Diffusionを使う場合の注意点をご覧ください。"}},
+    {"@type":"Question","name":"Stable DiffusionはMacで使えますか？","acceptedAnswer":{"@type":"Answer","text":"Apple Silicon搭載Mac（M1/M2/M3/M4）で動作しますが、NVIDIA GPU搭載PCと比べて大幅に遅くなります。PyTorch MPSバックエンドで動作するため、通常のWindows向けとはインストール手順が異なります。快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用を推奨します。詳しくはMacでStable Diffusionを使う場合の注意点をご覧ください。"}},
     {"@type":"Question","name":"img2imgとtxt2imgの違いは？","acceptedAnswer":{"@type":"Answer","text":"txt2imgはテキスト（プロンプト）のみで画像を生成します。img2imgは既存の画像+テキストを入力し、元画像をベースに新しい画像を生成します。スケッチからリアル画像を作りたい場合や、写真のスタイル変換をしたい場合に便利です。Denoising Strengthの値で元画像からの変化度合いを調整できます。詳しくはimg2imgの使い方セクションをご覧ください。"}},
     {"@type":"Question","name":"Stable Diffusionで生成した画像をSNSに投稿しても大丈夫？","acceptedAnswer":{"@type":"Answer","text":"使用するモデルのライセンスに依存します。標準のSD 1.5やSDXLはCreativeML Open RAIL-Mライセンスで、商用利用も可能です。ただし、一部のファインチューンモデルは非商用に限定されている場合があるため、利用前にCivitaiのモデルページ等でライセンスを確認してください。"}},
     {"@type":"Question","name":"ForgeとAutomatic1111（A1111）どちらを使うべき？","acceptedAnswer":{"@type":"Answer","text":"新規ユーザーにはForgeを推奨します。A1111をベースに高速化・省メモリ化されており、VRAM 6GB以下のGPUでも快適に動作します。UIはA1111とほぼ同じなので移行も簡単です。既にA1111に慣れている場合は無理に移行する必要はありません。"}},
     {"@type":"Question","name":"LoRAとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Low-Rank Adaptationの略で、少量のデータで特定のスタイルやキャラクターを学習させる技術です。ベースモデルに追加して使用し、アニメ調・写真調など特定の画風を再現できます。CivitAIなどで多数の無料LoRAが公開されています。プロンプト内で<lora:filename:0.8>のように記述して有効化します。"}},
-    {"@type":"Question","name":"Google ColabでStable Diffusionは使えなくなった？","acceptedAnswer":{"@type":"Answer","text":"いいえ、2026年9月現在もGoogle Colabの無料プランでStable Diffusionは利用可能です。過去にColabがSD関連ノートブックの実行を制限した時期がありましたが、現在は解除されています。ただしGoogleはポリシーを随時変更するため、無料枠でGPUが割り当てられない場合は時間帯を変えて再試行するか、Colab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービスを検討してください。"}},
-    {"@type":"Question","name":"Stable Diffusionを無料で使う方法は？","acceptedAnswer":{"@type":"Answer","text":"Stable Diffusionを無料で使う方法は主に2つあります。(1) Google Colab（無料プラン）: Googleアカウントがあればブラウザだけで利用可能。T4 GPUが無料で割り当てられ、SDXLやSD 3.5も動作します。(2) ローカル環境: NVIDIA GPU（VRAM 6GB以上推奨）搭載のPCがあれば、AUTOMATIC1111やComfyUIをインストールして完全無料・無制限で生成できます。初心者にはGoogle Colabから始めるのがおすすめです。"}},
+    {"@type":"Question","name":"Google ColabでStable Diffusionは使えなくなった？","acceptedAnswer":{"@type":"Answer","text":"無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。"}},
+    {"@type":"Question","name":"Stable Diffusionを無料で使う方法は？","acceptedAnswer":{"@type":"Answer","text":"無料で使う方法は主に2つです。(1) ローカル環境: NVIDIA GPU（VRAM 6GB以上推奨）搭載のPCがあれば、AUTOMATIC1111やComfyUIをインストールして無料・枚数無制限で生成できます。(2) Google Colab（無料プラン）: ブラウザだけで試せますが、無料版でのWebUI実行は制限の対象とされているため、短時間の動作確認向けです。GPU付きのPCがあるならローカル、なければ月額制のクラウドサービスが現実的です。"}},
     {"@type":"Question","name":"Google Colabで「バックエンドを割り当てられませんでした」と表示される場合の対処法は？","acceptedAnswer":{"@type":"Answer","text":"Google ColabでStable Diffusionを実行しようとして「バックエンドを割り当てられませんでした」が表示される場合、主にGPUリソースの不足が原因です。対処法は以下の通りです：①しばらく待ってから再実行する（数分〜1時間後、夜間や早朝は比較的空いています）②「ランタイム」→「ランタイムのタイプを変更」でGPUを再選択して接続し直す③ランタイムを一度切断して再接続する（「ランタイム」→「セッションを管理」→切断）④Colab Pro（月$9.99）にアップグレードして優先アクセスを取得する⑤ConoHa AI Canvasなど専用のクラウドGPUサービスに切り替える。無料枠のGPUは需要が高く割り当てに失敗することがあるため、時間帯を変えるだけで解決するケースも多いです。"}}]}
   </script>
 
@@ -170,7 +170,7 @@
 </div>
     <div class="article-meta">
       <span>2026年7月5日</span>
-      <span>最終更新: 2026年11月12日</span>
+      <span>最終更新: 2026年12月4日</span>
       <span>約20,000字</span>
     </div>
   </div>
@@ -220,7 +220,7 @@
   <!-- CTA: おすすめ環境（冒頭） -->
   <div style="background: #eff6ff; border: 2px solid #2563eb; border-radius: 14px; padding: 28px 24px; margin: 24px 0;">
     <h3 style="margin: 0 0 8px; font-size: 1.15rem; color: #1e40af;">Stable Diffusionを快適に使うためのおすすめ環境</h3>
-    <p style="color: #475569; font-size: 0.92rem; margin: 0 0 18px;">無料のGoogle Colabには利用制限があります。本格的に使うなら、以下のクラウド環境がおすすめです。</p>
+    <p style="color: #475569; font-size: 0.92rem; margin: 0 0 18px;">無料のGoogle Colabには利用制限があります。週に何度も生成するなら、最初からクラウド環境を選んだほうが接続切れで作業が止まりません。</p>
     <div style="display: grid; grid-template-columns: 1fr; gap: 14px;">
       <div style="background: #fff; border-radius: 10px; padding: 18px; border: 1px solid #e2e8f0;">
         <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
@@ -245,7 +245,7 @@
   <!-- CTA（冒頭） -->
   <div class="cta-block">
     <h3>月550円でGPU使い放題。PCなしでStable Diffusion品質を体験するならConoHa AI Canvas</h3>
-    <p><strong>月550円からGPU使い放題</strong>。高性能GPUの購入不要・ブラウザだけで動作・商用利用OK。ローカル環境を構築する手間もコストもゼロですぐに始められます。Google Colabの無料枠制限にイライラしている方に最適。</p>
+    <p><strong>月550円からGPU使い放題</strong>。高性能GPUの購入不要・ブラウザだけで動作・商用利用OK。Pythonのインストールやノートブックの実行は不要で、申し込み後すぐ生成画面に入れます。Colabの「GPUに接続できません」で毎回待たされている方向け。</p>
     <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-outline">今すぐGPU環境を試す →</a>
     <div class="cta-note">※ 初期費用0円・時間課金で無駄なし</div>
   </div>
@@ -257,10 +257,10 @@
 </div>
 
 <h3>【2026年8月25日更新】Google Colab Stable Diffusion 2026：無料で使う完全ガイド</h3>
-<p><strong>2026年8月25日現在、Google Colabの無料プランでStable Diffusionは動作します。</strong>本記事ではGoogle ColabでStable Diffusionを無料で使うインストール手順、おすすめモデルの選び方、使えない場合の対処法までを完全ガイドとしてまとめています。「google colab stable diffusion 2026」「google colab stable diffusion 無料」で検索している方に向けて最新情報をお届けします。</p>
+<p><strong>2026年8月25日の確認時点では、Google Colabの無料プランでもStable Diffusionは起動しました。</strong>ただし上の追記のとおり、その後は無料版でのWebUI実行が制限対象になっています。この記事では、Colabでの起動手順、モデルの選び方、動かないときの切り分け方、Colab以外の選択肢までを順に扱います。</p>
 <p>筆者はブログのアイキャッチ画像やSNS用ビジュアルの作成にStable Diffusionを約6ヶ月間使っています。Google Colabの無料枠で始めましたが、セッション切れが頻繁に発生し、途中から有料のColab Proに移行しました。</p>
-<p>最初はプロンプトの書き方に苦戦しましたが、ネガティブプロンプトの重要性を理解してからは品質が劇的に向上。特に「low quality, blurry, deformed」を必ず入れることで、安定したクオリティの画像が生成できるようになりました。</p>
-<p>Midjourneyと比較すると、Stable Diffusionは自由度が高い反面、セットアップのハードルが高いです。「手軽に綺麗な画像が欲しい」ならMidjourney、「細かくカスタマイズしたい」ならStable Diffusionがおすすめです。</p>
+<p>最初はプロンプトの書き方に苦戦しました。変わったのはネガティブプロンプト欄に「low quality, blurry, deformed」を毎回入れるようにしてから。指の崩れやぼやけた画像が明らかに減りました。</p>
+<p>Midjourneyとの違いは、自由度と引き換えにセットアップの手間があること。「設定なしで見栄えのいい画像が1枚欲しい」ならMidjourney、「同じキャラを何枚も描かせたい」「モデルやLoRAを差し替えたい」ならStable Diffusionです。</p>
 </div>
 
   <div class="article-toc">
@@ -269,7 +269,7 @@
       <li><a href="#what">Stable Diffusionとは？</a></li>
       <li><a href="#colab-trouble">2026年最新: Google ColabでStable Diffusionが使えない問題と解決策</a> <span class="section-new-badge">NEW</span></li>
       <li><a href="#colab">Google Colabで無料で使う方法（2026年8月版）</a></li>
-      <li><a href="#compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 徹底比較</a> <span class="section-new-badge">NEW</span></li>
+      <li><a href="#compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 どれを選ぶか</a> <span class="section-new-badge">NEW</span></li>
       <li><a href="#requirements">必要なスペック・環境</a></li>
       <li><a href="#install">ローカル環境のインストール方法</a></li>
       <li><a href="#howto">基本的な使い方・プロンプトの書き方</a></li>
@@ -281,9 +281,9 @@
       <li><a href="#latest2026">2026年最新モデル完全解説: SDXL Turbo・SD 3.5・FLUX.1・Google Colab対応状況</a> <span class="section-new-badge">NEW</span></li>
       <li><a href="#errors">よくあるエラーと解決策</a></li>
       <li><a href="#cloud">クラウドで使う方法</a></li>
-      <li><a href="#recommend">こんな人におすすめ</a></li>
-      <li><a href="#business-use">Stable Diffusionのビジネス活用5選</a> <span class="section-new-badge">NEW</span></li>
-      <li><a href="#faq">よくある質問（23問）</a></li>
+      <li><a href="#recommend">ローカル・Colab・クラウドの選び分け</a></li>
+      <li><a href="#business-use">仕事で使うなら：アイキャッチからプレゼン挿絵まで</a> <span class="section-new-badge">NEW</span></li>
+      <li><a href="#faq">よくある質問（26問）</a></li>
       <li><a href="#summary">まとめ</a></li>
     </ol>
   </div>
@@ -328,7 +328,7 @@
     </div>
     <p>Stable Diffusion（ステーブル・ディフュージョン）は、Stability AIが開発した<strong>オープンソースの画像生成AI</strong>です。2022年の公開以来、世界中のユーザーや開発者に利用されており、テキストから高品質な画像を生成できます。</p>
     <p>最大の特徴は<strong>完全無料でローカル環境（自分のPC）にインストールできる</strong>こと。MidjourneyやDALL-Eのような有料クラウドサービスと異なり、一度環境を構築すれば生成コストがかからず、画像枚数の制限もありません。</p>
-    <p>また、ソースコードが公開されているため、世界中の開発者がさまざまな派生モデル・拡張機能を開発しています。リアル系・アニメ系・イラスト系など多様なスタイルの画像を生成できるのが強みです。</p>
+    <p>ソースコードとモデルの重みが公開されているので、第三者が作った派生モデルや拡張機能が大量にあります。CivitaiやHugging Faceでモデルを差し替えるだけで、写真風・アニメ塗り・水彩風と画風を切り替えられます。</p>
     <ul>
       <li><strong>オープンソース</strong> -- 無料・商用利用可（モデルによる）</li>
       <li><strong>ローカル動作</strong> -- インターネット接続なしで利用可能</li>
@@ -349,7 +349,7 @@
         </div>
       </div>
     </div>
-    <p>「<strong>stable diffusion google colab 使えない</strong>」は非常に多い検索クエリです。2026年8月現在、Google ColabでStable Diffusionを使おうとして問題が発生するケースとその解決策を網羅的に解説します。</p>
+    <p>Colabで止まる原因は、ほぼ「GPUが割り当てられない」「途中で切断される」「メモリ不足」「ライブラリのバージョン不一致」の4つです。表示されたエラー文から、下のどれに当たるかを先に見分けてください。</p>
 
     <div class="warning-box">
       <strong>注意:</strong> Google Colabの仕様は頻繁に変更されます。この記事の情報は2026年8月25日時点のものです。最新の動作状況はGoogle公式ドキュメントで確認してください。
@@ -382,7 +382,7 @@
       <p><strong>原因:</strong> 2022〜2023年にかけて、GoogleがColab無料枠でのStable Diffusion実行を一時制限した時期がありました。リソース消費が大きいワークロードに対するポリシー変更が原因です。</p>
       <p><strong>解決策:</strong></p>
       <ul>
-        <li>2026年8月現在は利用可能だが、将来的に制限が入る可能性はある</li>
+        <li>2026年8月の確認時点では起動できたが、その後は無料版でのWebUI実行が制限対象とされている（冒頭の追記参照）</li>
         <li>制限が発生した場合の代替: <strong>ConoHa AI Canvas</strong>（月550円〜）、ローカル環境構築、Replicate API</li>
         <li>Colab Pro/Pro+ユーザーは制限対象外になるケースが多い</li>
       </ul>
@@ -399,7 +399,7 @@
           <tr><td>2023年前半</td><td>GPU利用上限の厳格化</td><td>連続利用時間が短縮</td></tr>
           <tr><td>2023年後半</td><td>T4 GPUの割り当て安定化</td><td>無料枠でのSD実行が再び安定</td></tr>
           <tr><td>2024年</td><td>SD 3対応・ランタイム改善</td><td>SDXL・SD 3がColab無料枠で動作可能に</td></tr>
-          <tr><td>2025年〜2026年</td><td>大きなポリシー変更なし</td><td>無料枠で引き続き利用可能（時間制限あり）</td></tr>
+          <tr><td>2025年〜2026年</td><td>無料版でのWebUI実行が制限対象に</td><td>警告・切断・利用制限の報告あり。短時間の試用にとどめる</td></tr>
         </tbody>
       </table>
     </div>
@@ -469,14 +469,14 @@
 </div>
 
 <h2 id="colab">【2026年最新】Google ColabでStable Diffusionを無料で使う方法（ステップバイステップ）</h2>
-    <p>高性能GPUを持っていなくても、<strong>Google Colaboratory（Colab）</strong>を使えばブラウザ上でStable Diffusionを<strong>完全無料</strong>で動かせます。「<strong>google colab stable diffusion 2026</strong>」で検索するユーザーが多いように、PCスペック不問で試せる最も手軽な方法です。2026年8月現在も無料プランで動作確認済みです。</p>
+    <p>GPU付きのPCがなくても、<strong>Google Colaboratory（Colab）</strong>ならブラウザ上でStable Diffusionを動かせます。手元のPCはノートでもChromebookでも構いません。ただし無料版は上の注意のとおり制限が厳しくなっているため、ここでは「Colab Proで使う」「無料版で短時間だけ試す」前提で手順を載せます。</p>
 
     <div class="success-box">
-      <strong>2026年8月時点の動作確認済み構成:</strong> Google Colab 無料プラン（T4 GPU） + AUTOMATIC1111 最新版 + SDXL / SD 3.5 Medium。無料でもSDXLクラスの高品質画像生成が可能です。
+      <strong>2026年8月時点の動作確認済み構成:</strong> Google Colab 無料プラン（T4 GPU） + AUTOMATIC1111 最新版 + SDXL / SD 3.5 Medium。この構成でSDXLの1024×1024生成まで通りました（その後の無料版の制限状況は冒頭の追記を参照）。
     </div>
 
     <h3>Google Colabとは？</h3>
-    <p>Googleが提供するクラウド型のJupyter Notebook環境です。無料プランでもNVIDIA T4 GPUが使えるため、Stable Diffusionを動かすのに十分なスペックを無料で利用できます。</p>
+    <p>Googleが提供するクラウド型のJupyter Notebook環境です。無料プランでもNVIDIA T4 GPU（VRAM約15GB）を割り当ててもらえることがあり、SDXLを動かすのに足りる容量です。ただし割り当ては混雑状況次第で、保証はありません。</p>
 
     <h3>2026年8月現在のGoogle Colab動作状況</h3>
     <div class="compare-table-wrap">
@@ -494,8 +494,8 @@
 
     <!-- Colab Pro 紹介セクション -->
     <div style="background: #fefce8; border: 2px solid #f59e0b; border-radius: 14px; padding: 24px; margin: 24px 0;">
-      <h3 style="margin: 0 0 12px; font-size: 1.1rem; color: #92400e;">無料版で制限に困っていませんか？Google Colab Proがおすすめ</h3>
-      <p style="font-size: 0.92rem; color: #78350f; margin: 0 0 16px;">Google Colabの無料プランは「GPUが割り当てられない」「セッションがすぐ切れる」などの制限があります。頻繁に使う方には<strong>Colab Pro</strong>へのアップグレードがおすすめです。</p>
+      <h3 style="margin: 0 0 12px; font-size: 1.1rem; color: #92400e;">無料版で止まるならColab Proへの切り替えを検討</h3>
+      <p style="font-size: 0.92rem; color: #78350f; margin: 0 0 16px;">無料プランでは「GPUが割り当てられない」「生成の途中で切れる」が起きやすく、WebUIの実行自体も制限対象です。週に何度も生成するなら<strong>Colab Pro</strong>にしたほうが待ち時間で消える時間が減ります。</p>
       <div style="overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; background: #fff; border-radius: 8px; overflow: hidden;">
           <thead>
@@ -511,12 +511,12 @@
             <tr><td style="padding: 10px 14px; border-bottom: 1px solid #f3f4f6;">GPU</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">T4のみ</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6; background: #fffbeb;"><strong>T4/V100/A100</strong></td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">A100優先</td></tr>
             <tr><td style="padding: 10px 14px; border-bottom: 1px solid #f3f4f6;">GPU割り当て優先度</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">低い</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6; background: #fffbeb;"><strong>高い</strong></td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">最高</td></tr>
             <tr><td style="padding: 10px 14px; border-bottom: 1px solid #f3f4f6;">セッション時間</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">数時間</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6; background: #fffbeb;"><strong>最大24時間</strong></td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">最大24時間</td></tr>
-            <tr><td style="padding: 10px 14px; border-bottom: 1px solid #f3f4f6;">SDXL動作</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">可能（不安定）</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6; background: #fffbeb;"><strong>快適</strong></td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">非常に快適</td></tr>
+            <tr><td style="padding: 10px 14px; border-bottom: 1px solid #f3f4f6;">SDXL動作</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">可能（不安定）</td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6; background: #fffbeb;"><strong>快適</strong></td><td style="padding: 10px 14px; text-align: center; border-bottom: 1px solid #f3f4f6;">高解像度も余裕あり</td></tr>
             <tr><td style="padding: 10px 14px;">おすすめ度</td><td style="padding: 10px 14px; text-align: center;">お試し向け</td><td style="padding: 10px 14px; text-align: center; background: #fffbeb;"><strong>コスパ最良</strong></td><td style="padding: 10px 14px; text-align: center;">ヘビーユーザー</td></tr>
           </tbody>
         </table>
       </div>
-      <p style="font-size: 0.88rem; color: #78350f; margin: 14px 0 0;"><strong>結論:</strong> 月$9.99（約1,500円）で「GPUが使えない」ストレスから解放されます。まずは無料プランで試し、制限に不満を感じたらColab Proの導入がおすすめです。さらに安定性を求めるなら<a href="/articles/conoha-ai-canvas-howto" style="color: #2563eb; font-weight: 700;">ConoHa AI Canvas（月550円〜）</a>も検討してください。</p>
+      <p style="font-size: 0.88rem; color: #78350f; margin: 14px 0 0;"><strong>結論:</strong> Colab Proは月$9.99（約1,500円）。ただし付与されるのはコンピューティングユニットで、A100など上位GPUを使うと早く減ります。SDXL程度ならT4のままで足ります。ノートブックの保守自体が面倒なら<a href="/articles/conoha-ai-canvas-howto" style="color: #2563eb; font-weight: 700;">ConoHa AI Canvas（月550円〜）</a>も検討してください。</p>
     </div>
 
     <h3>Google ColabでStable Diffusionを使う手順（ステップバイステップ）</h3>
@@ -566,7 +566,7 @@ drive.mount(<span class="string">'/content/drive'</span>)
     </div>
 
     <div class="success-box">
-      <strong>ポイント:</strong> 無料プランは利用時間に上限があり、セッションが切れると作業が消えます。モデルファイルはGoogle Driveに保存しておくと、次回セッション開始時にすぐ読み込めます。
+      <strong>セッション切れ対策:</strong> 無料プランは利用時間に上限があり、セッションが切れると生成画像も含めて消えます。出力先（outputsフォルダ）もDriveにしておくと安心です。モデルファイルはGoogle Driveに保存しておくと、次回セッション開始時にすぐ読み込めます。
     </div>
 
     <h3>Google Driveへのモデル保存（セッション切れ対策）</h3>
@@ -593,12 +593,12 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
     </div>
 
     <div class="warning-box">
-      <strong>注意:</strong> 長時間の作業や大量生成にはConoHa AI CanvasやColab Pro（月$9.99）が安定しておすすめです。無料枠は混雑時にGPUが割り当てられない場合があります。
+      <strong>注意:</strong> 公開ノートブックは作者が更新をやめると動かなくなります。1時間以上の作業や数十枚単位の生成をするなら、ConoHa AI CanvasかColab Pro（月$9.99）に移したほうが途中で止まりません。
     </div>
 
     <!-- ===== 4. SD vs Midjourney vs DALL-E 3 比較表 ===== -->
-    <h2 id="compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 徹底比較</h2>
-    <p>2026年現在、主要なAI画像生成ツール3つを徹底比較します。それぞれの特徴を理解して、自分の用途に最適なツールを選びましょう。</p>
+    <h2 id="compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 どれを選ぶか</h2>
+    <p>3つとも「文章から画像を作る」点は同じですが、お金のかかり方と手間のかかる場所が違います。SDは初期設定に時間がかかる代わりに生成は無料、MidjourneyとDALL-E 3は月額を払う代わりに設定がほぼ要りません。</p>
 
     <div class="compare-table-wrap">
       <table class="compare-table">
@@ -610,7 +610,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
           <tr><td><strong>環境構築</strong></td><td>必要（やや複雑）</td><td>不要（ブラウザのみ）</td><td>不要（ChatGPT内）</td></tr>
           <tr><td><strong>必要なPC</strong></td><td>高性能GPU推奨</td><td>不要</td><td>不要</td></tr>
           <tr><td><strong>画像品質</strong></td><td>◎（モデル次第で最高峰）</td><td>◎（安定して高品質）</td><td>○（テキスト描写が得意）</td></tr>
-          <tr><td><strong>カスタマイズ性</strong></td><td>◎ かなり最高</td><td>△ 限定的</td><td>△ 限定的</td></tr>
+          <tr><td><strong>カスタマイズ性</strong></td><td>◎ 最も高い</td><td>△ 限定的</td><td>△ 限定的</td></tr>
           <tr><td><strong>モデル選択</strong></td><td>◎ 数千種類（Civitai）</td><td>× 固定</td><td>× 固定</td></tr>
           <tr><td><strong>LoRA対応</strong></td><td>◎</td><td>×</td><td>×</td></tr>
           <tr><td><strong>日本語プロンプト</strong></td><td>△（英語推奨）</td><td>△（英語推奨）</td><td>◎（日本語対応良好）</td></tr>
@@ -624,7 +624,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
     </div>
 
     <div class="info-box">
-      <strong>結論:</strong> <strong>カスタマイズ性と自由度を重視</strong>するならStable Diffusion、<strong>手軽さと安定した品質</strong>を求めるならMidjourney、<strong>日本語で気軽に画像生成</strong>したいならDALL-E 3がおすすめです。詳しい比較は<a href="ai-image-generation">AI画像生成ツール比較記事</a>もご覧ください。
+      <strong>選び方:</strong> 同じキャラや画風で大量に作る・LoRAで学習させたいなら<strong>Stable Diffusion</strong>。設定なしで見栄えのいい1枚が欲しいなら<strong>Midjourney</strong>。すでにChatGPT Plusを払っていて、日本語で指示を出したい・画像内に文字を入れたいなら<strong>DALL-E 3</strong>で追加費用なしに済みます。詳しい比較は<a href="ai-image-generation">AI画像生成ツール比較記事</a>もご覧ください。
     </div>
 
     <!-- 関連ツール比較ボックス（内部リンク誘導） -->
@@ -636,7 +636,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
             <span style="background: #8b5cf6; color: #fff; font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">レビュー</span>
             <strong style="color: #1e293b; font-size: 1rem;">Midjourney</strong>
           </div>
-          <p style="margin: 0; font-size: 0.85rem; color: #64748b;">料金・使い方・プロンプト例・商用利用まで徹底レビュー。手軽さNo.1のAI画像生成ツール。</p>
+          <p style="margin: 0; font-size: 0.85rem; color: #64748b;">料金プラン・プロンプト例・商用利用の条件をレビュー。環境構築なしで高品質な画像が出せる。</p>
           <span style="display: inline-block; margin-top: 10px; color: #2563eb; font-weight: 700; font-size: 0.88rem;">Midjourneyレビューを読む →</span>
         </a>
         <a href="/articles/ai-image-generation" style="display: block; text-decoration: none; background: #fff; border-radius: 10px; padding: 18px; border: 1px solid #e2e8f0; transition: box-shadow 0.2s;">
@@ -652,7 +652,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
             <span style="background: #2563eb; color: #fff; font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">比較</span>
             <strong style="color: #1e293b; font-size: 1rem;">AI画像生成ツール比較</strong>
           </div>
-          <p style="margin: 0; font-size: 0.85rem; color: #64748b;">15ツールを徹底比較。用途別おすすめ・無料ツール・商用利用OKなサービスを網羅。</p>
+          <p style="margin: 0; font-size: 0.85rem; color: #64748b;">15ツールを料金・画質・商用利用で比較。用途別おすすめ・無料ツール・商用利用OKなサービスを網羅。</p>
           <span style="display: inline-block; margin-top: 10px; color: #2563eb; font-weight: 700; font-size: 0.88rem;">比較記事を読む →</span>
         </a>
       </div>
@@ -684,7 +684,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
 
     <!-- ===== 5. 必要なスペック ===== -->
     <h2 id="requirements">必要なスペック・環境</h2>
-    <p>Stable Diffusionをローカルで動かすには以下のスペックが必要です。Google Colabを使う場合はPCスペックは不問です。</p>
+    <p>ローカルで動かす場合、効いてくるのはほぼGPUのVRAM容量です。CPUやメモリが多少弱くても動きますが、VRAMが足りないと「CUDA out of memory」で止まります。Colabやクラウドを使うなら手元のPCスペックは関係ありません。</p>
     <div class="compare-table-wrap">
       <table class="compare-table">
         <thead>
@@ -699,7 +699,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
         </tbody>
       </table>
     </div>
-    <p><strong>AMD GPUやMac（Apple Silicon）</strong>でも動作しますが、CUDAが使えないため速度が遅くなる場合があります。MacはMPS（Metal Performance Shaders）経由での動作に対応しています。</p>
+    <p><strong>AMD GPUやMac（Apple Silicon）</strong>でも動きますが、CUDAが使えないぶん遅く、拡張機能の一部が対応していません。これからGPUを買うなら、情報が多いNVIDIAのVRAM 12GB以上のモデル（RTX 3060 12GB版など）を選ぶとSDXLまで困りません。</p>
     <p>GPUスペックが足りない場合や「インストールが面倒」と感じる方には、<a href="#cloud">クラウドでStable Diffusionを使えるサービス</a>が便利です。</p>
 
     <div class="social-proof-box">
@@ -715,7 +715,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
       <span class="step-number">1</span>
       <h4>前提ソフトウェアのインストール</h4>
       <ul>
-        <li><strong>Python 3.10.x</strong> -- python.orgからダウンロード。「Add Python to PATH」に必ずチェック。</li>
+        <li><strong>Python 3.10.x</strong> -- python.orgからダウンロード。インストーラー最初の画面で「Add Python to PATH」にチェック。3.11以降を入れると起動時に依存ライブラリのエラーが出やすいので、3.10系を選びます。</li>
         <li><strong>Git</strong> -- git-scm.comからダウンロードしてインストール。</li>
         <li><strong>NVIDIAドライバ</strong> -- GeForce Experienceまたは公式サイトから最新版を適用。</li>
       </ul>
@@ -732,7 +732,7 @@ cd stable-diffusion-webui</div>
     <div class="step-box">
       <span class="step-number">3</span>
       <h4>モデルファイルの配置</h4>
-      <p>Civitai（civitai.com）やHugging Faceからモデルファイル（.safetensors形式）をダウンロードし、<code>models/Stable-diffusion/</code> フォルダに配置します。初心者には<strong>SDXL Base</strong>がおすすめです。</p>
+      <p>Civitai（civitai.com）やHugging Faceからモデルファイル（.safetensors形式）をダウンロードし、<code>models/Stable-diffusion/</code> フォルダに配置します。迷ったら汎用の<strong>SDXL Base</strong>から。ファイルは1つ6GB前後あるので、ストレージの空きを先に確認してください。.ckpt形式は悪意あるコードを含められるため、配布元が不明なものは避けます。</p>
     </div>
 
     <div class="step-box">
@@ -747,7 +747,7 @@ cd stable-diffusion-webui</div>
 
     <!-- ===== 7. 基本的な使い方 ===== -->
     <h2 id="howto">基本的な使い方・プロンプトの書き方</h2>
-    <p>WebUIが開いたら、テキストボックスにプロンプト（生成したい画像の説明文）を入力して「Generate」ボタンを押すだけです。</p>
+    <p>WebUIが開いたら、上段の「Prompt」欄に描きたいもの、下段の「Negative prompt」欄に出したくないものを英語で入れ、右の「Generate」を押します。最初はSteps・CFGなどの数値は触らず、プロンプトだけ変えて結果の違いを見るほうが早く慣れます。</p>
 <figure style="margin:24px 0;text-align:center;"><img src="../images/infographics/stable-diffusion-guide-1.svg" alt="Stable Diffusionのプロンプト基本構造・書き方のコツと主要パラメータ（Sampling Steps・CFG Scale・Seed・Sampling Method）の早見図" width="800" height="716" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.08);"></figure>
 
     <h3>プロンプトの基本構造</h3>
@@ -771,8 +771,9 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <li><strong>Sampling Steps</strong> -- 生成ステップ数。20〜30が品質と速度のバランスが良い。</li>
       <li><strong>CFG Scale</strong> -- プロンプトへの忠実度。7〜12が一般的。高いほどプロンプト通りになるが不自然になりやすい。</li>
       <li><strong>Seed</strong> -- 乱数シード。同じシードと設定で同じ画像を再現できる。</li>
-      <li><strong>Sampling Method</strong> -- DPM++ 2M Karras・Euler aが汎用的でおすすめ。</li>
+      <li><strong>Sampling Method</strong> -- 迷ったらDPM++ 2M Karras。Euler aはステップ数を変えるたびに絵が変わるので、試し生成向き。</li>
     </ul>
+    <p>気に入った1枚が出たら、その画像のSeed値を固定してプロンプトの一部だけ変えると、構図を保ったまま服や背景だけを差し替えられます。</p>
 
     <!-- CTA（中間） -->
     <div class="cta-block">
@@ -803,7 +804,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <h2 id="prompt-guide">プロンプト完全ガイド: 日本語→英語変換のコツとプロンプト例10個</h2>
 
     <h3>日本語から英語プロンプトに変換するコツ</h3>
-    <p>Stable Diffusionは英語プロンプトが基本です。日本語で思い浮かべたイメージを効果的に英語に変換するテクニックを紹介します。</p>
+    <p>日本語をそのまま翻訳しても、SDが学習した単語とずれていると効きません。「きれい」「いい感じ」のような曖昧な言葉を、見た目の要素に分解してから英語にするのがコツです。</p>
 
     <div class="info-box">
       <strong>変換のポイント:</strong>
@@ -857,7 +858,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="prompt-card">
       <div class="prompt-label">7. 和風イラスト</div>
       <div class="prompt-text">traditional japanese ukiyo-e style, mount fuji, cherry blossoms, crane birds, woodblock print aesthetic, detailed linework</div>
-      <div class="prompt-desc">浮世絵風の富士山と桜。和テイストのデザインに最適。</div>
+      <div class="prompt-desc">浮世絵風の富士山と桜。年賀状や和食店のメニュー挿絵向き。</div>
     </div>
 
     <div class="prompt-card">
@@ -885,12 +886,12 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <!-- ===== 8.5 img2img / inpainting ===== -->
     <h2 id="img2img">img2img（画像から画像生成）の使い方</h2>
-    <p>txt2img（テキストから画像生成）に加えて、<strong>img2img</strong>は既存の画像をベースに新しい画像を生成する機能です。スケッチからリアルな画像を作ったり、写真のスタイルを変換したり、色味を変更する際に非常に便利です。</p>
+    <p>txt2img（テキストから画像生成）に加えて、<strong>img2img</strong>は既存の画像をベースに新しい画像を生成する機能です。構図は自分で決めたいがプロンプトだけでは思い通りにならない、というときに使います。手描きのラフでも、人物の配置や画面の分割はそのまま引き継がれます。</p>
 
     <h3>img2imgの使い方 3ステップ</h3>
     <ol>
       <li><strong>画像をアップロード</strong> -- WebUIの「img2img」タブを開き、ベースとなる画像をドラッグ&ドロップします。</li>
-      <li><strong>プロンプトを入力</strong> -- 生成したい画像のイメージをテキストで指示します。元画像の雰囲気を活かしつつ変更したい部分を記述しましょう。</li>
+      <li><strong>プロンプトを入力</strong> -- 生成したい画像のイメージをテキストで指示します。元画像に写っているものも書いておかないと、別物に置き換わりやすくなります。</li>
       <li><strong>Denoising Strengthを調整</strong> -- この値が生成結果を大きく左右します。値が低いほど元画像に近く、高いほど大きく変化します。</li>
     </ol>
 
@@ -917,18 +918,18 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </ul>
 
     <h3>inpainting（部分修正）でピンポイント編集</h3>
-    <p><strong>inpainting</strong>は画像の一部だけをマスク（選択）して、その部分だけを再生成する機能です。背景だけを変更したい、人物の服装だけを変えたい、不要なオブジェクトを消したい場合に非常に便利です。</p>
+    <p><strong>inpainting</strong>は画像の一部だけをマスク（選択）して、その部分だけを再生成する機能です。全体はよくできたのに手の指だけおかしい、という1枚を捨てずに直せます。</p>
     <ul>
       <li><strong>使い方</strong>: WebUIの「img2img」→「Inpaint」タブを開き、修正したい部分をブラシで塗りつぶし（マスク）してからプロンプトを入力</li>
-      <li><strong>マスクのコツ</strong>: 修正したい範囲より少し広めにマスクすると自然な仕上がりになります。境界がギザギザにならないよう、ブラシサイズを調整しましょう</li>
+      <li><strong>マスクのコツ</strong>: 修正したい範囲より少し広めにマスクすると自然な仕上がりになります。境界が不自然なときは「Mask blur」の値を上げると馴染みます</li>
       <li><strong>Inpaint area</strong>: 「Only masked」を選ぶとマスク部分だけを高解像度で再生成でき、品質が向上します</li>
       <li><strong>活用例</strong>: 顔だけ修正、背景の差し替え、不要な文字やオブジェクトの除去、服装の変更</li>
     </ul>
 
     <h3>Stable Diffusion WebUIを日本語化する方法【3ステップ】</h3>
-    <p>AUTOMATIC1111 WebUIは初期設定では英語ですが、簡単に日本語化できます。</p>
+    <p>AUTOMATIC1111 WebUIは初期設定では英語です。日本語化には先に言語パックの拡張機能が必要で、ここを飛ばすと設定画面に「ja_JP」が出てきません。</p>
     <ol>
-      <li><strong>STEP1</strong>: Settings（設定）タブ → 左メニューから「User interface」を開く</li>
+      <li><strong>STEP1</strong>: Extensionsタブ →「Available」→「Load from」を押し、一覧から「ja_JP Localization」をInstall。その後Settings（設定）タブ → 左メニューから「User interface」を開く</li>
       <li><strong>STEP2</strong>: 「Localization」の項目で「ja_JP」を選択する</li>
       <li><strong>STEP3</strong>: ページ上部の「Apply settings」をクリック → 「Reload UI」で再読み込みして完了</li>
     </ol>
@@ -939,27 +940,27 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <h3>MacでStable Diffusionを使う場合の注意点</h3>
     <p>Apple Silicon（M1/M2/M3/M4）搭載のMacでもStable Diffusionは動作しますが、以下の点に注意が必要です。</p>
     <ul>
-      <li><strong>速度はNVIDIA GPUの3〜10倍遅い</strong> -- Apple SiliconはPyTorch MPSバックエンドで動作しますが、CUDA対応のNVIDIA GPUと比べて大幅に遅くなります</li>
-      <li><strong>ローカルよりクラウドGPUの利用を推奨</strong> -- 快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用がおすすめです</li>
+      <li><strong>速度はNVIDIA GPUよりかなり遅い</strong> -- Apple SiliconはPyTorch MPSバックエンドで動作しますが、CUDA対応のNVIDIA GPUと比べて大幅に遅くなります</li>
+      <li><strong>ローカルよりクラウドGPUの利用を推奨</strong> -- 数枚試すだけならMacで十分。SDXLで何十枚も回すなら、Colab ProやConoHa AI Canvasに任せたほうが待ち時間が短く済みます</li>
       <li><strong>インストール手順が異なる</strong> -- Mac用のインストールではPyTorch MPSバックエンドの設定が必要で、通常のWindows向け手順とは異なります。AUTOMATIC1111の公式WikiにMac用の手順が記載されています</li>
       <li><strong>一部の拡張機能が非対応</strong> -- CUDA専用の拡張機能はMacでは動作しない場合があります</li>
     </ul>
 
     <!-- ===== 9. おすすめモデル・拡張機能 ===== -->
     <h2 id="models">おすすめモデル・拡張機能（SDXL・SD 3最新版）</h2>
-    <p>Stable Diffusionの強みのひとつが、用途に合わせてモデルを切り替えられること。Civitaiで多数のモデルを無料でダウンロードできます。</p>
+    <p>同じプロンプトでも、モデルを変えると絵柄がまるごと変わります。まずベースモデルを1つ決め、足りない部分を派生モデルやLoRAで補うのが基本の組み立て方です。</p>
 
     <h3>おすすめベースモデル</h3>
     <div class="tools-grid">
       <div class="tool-card">
         <h3>SDXL（Stable Diffusion XL）</h3>
-        <p>Stability AI公式の最新世代モデル。高解像度・高品質で汎用性が高い。リアル・イラスト両方に対応。2026年現在も最も広く使われているモデル。</p>
+        <p>Stability AI公式のモデル。1024×1024で生成でき、リアルもイラストもこなす。対応するLoRAや派生モデルが最も多く、困ったときに検索で答えが見つかりやすい。</p>
         <p><strong>推奨用途:</strong> 汎用・高品質な画像全般</p>
         <p><strong>VRAM:</strong> 8GB以上推奨</p>
       </div>
       <div class="tool-card">
         <h3>SD 3.5 Medium / Large</h3>
-        <p>Stability AIの最新モデル。テキスト描写精度が大幅に向上し、複雑なプロンプトも正確に反映。Hugging Faceからダウンロード可能。</p>
+        <p>Stability AIの新しい世代。「左に赤い傘、右に青い傘」のような位置指定や、画像内の短い英単語がSDXLより通りやすい。Hugging Faceで利用規約に同意するとダウンロードできる。</p>
         <p><strong>推奨用途:</strong> テキスト含む画像・高精度生成</p>
         <p><strong>VRAM:</strong> Medium 6〜8GB / Large 12GB以上</p>
       </div>
@@ -971,7 +972,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="tool-card">
         <h3>RealisticVision</h3>
-        <p>フォトリアルな人物・風景を生成するモデル。写真と見間違えるほどのリアルな画像が生成可能。</p>
+        <p>フォトリアルな人物・風景向けのモデル。肌の質感やレンズのボケが出やすい。実在の人物に似せた画像は肖像権の問題になるので注意。</p>
         <p><strong>推奨用途:</strong> リアル系・人物写真風</p>
         <p><strong>VRAM:</strong> 4GB以上</p>
       </div>
@@ -1000,11 +1001,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </div>
 
     <h3>LoRAとは？</h3>
-    <p>LoRA（Low-Rank Adaptation）は、ベースモデルに追加で読み込む小さな追加学習ファイルです。特定のキャラクター・スタイル・概念を少ないデータで再現できます。CivitaiでLoRAファイル（.safetensors）をダウンロードし、<code>models/Lora/</code> フォルダに配置して使います。プロンプト内で <code>&lt;lora:filename:0.8&gt;</code> のように記述して有効化します。</p>
+    <p>LoRA（Low-Rank Adaptation）は、ベースモデルに追加で読み込む小さな追加学習ファイルです。特定のキャラクター・スタイル・概念を少ないデータで再現できます。CivitaiでLoRAファイル（.safetensors）をダウンロードし、<code>models/Lora/</code> フォルダに配置して使います。プロンプト内で <code>&lt;lora:filename:0.8&gt;</code> のように記述して有効化します。末尾の数字は効き具合で、1.0にすると絵が崩れやすいため0.6〜0.8から試します。SD 1.5用のLoRAはSDXLでは使えないので、Civitaiの「Base Model」表記を確認してからダウンロードしてください。</p>
 
     <!-- ===== 10. AUTOMATIC1111 vs ComfyUI ===== -->
     <h2 id="ui">AUTOMATIC1111 vs ComfyUI</h2>
-    <p>Stable DiffusionのWebUIは主に2種類が主流です。自分のスタイルに合う方を選びましょう。</p>
+    <p>どちらも無料で、同じモデルファイルを使えます。違うのは操作画面。A1111は入力欄に値を入れる形式、ComfyUIは処理の箱を線でつなぐ形式です。</p>
     <div class="compare-table-wrap">
       <table class="compare-table">
         <thead>
@@ -1014,7 +1015,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
           <tr><td>難易度</td><td>初心者向け</td><td>中〜上級者向け</td></tr>
           <tr><td>UI</td><td>シンプルなフォーム形式</td><td>ノードベースのワークフロー</td></tr>
           <tr><td>拡張機能</td><td>豊富（Extensions）</td><td>豊富（Custom Nodes）</td></tr>
-          <tr><td>生成速度</td><td>標準</td><td>やや高速（最適化しやすい）</td></tr>
+          <tr><td>生成速度</td><td>標準</td><td>やや高速（不要な処理を省きやすい）</td></tr>
           <tr><td>VRAM効率</td><td>標準</td><td>優れている（低VRAMでも動作しやすい）</td></tr>
           <tr><td>ワークフロー共有</td><td>設定ファイル</td><td>JSONで完全再現可能</td></tr>
           <tr><td>学習コスト</td><td>低い</td><td>高い（ノード設計が必要）</td></tr>
@@ -1022,11 +1023,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         </tbody>
       </table>
     </div>
-    <p>初めてStable Diffusionを使う方は<strong>AUTOMATIC1111からスタートする</strong>のがおすすめです。慣れてきたらComfyUIに移行するユーザーも多くいます。</p>
+    <p>初めてなら<strong>AUTOMATIC1111</strong>から。解説記事が多く、詰まっても検索で解決しやすいからです。ただしSD 3.5やFLUX.1を使いたい場合はA1111の対応が遅れているため、最初からComfyUI（またはA1111と同じ画面のForge）を選んだほうが遠回りになりません。</p>
 
     <!-- ===== 11. 商用利用ルール ===== -->
     <h2 id="commercial">生成画像の商用利用ルール</h2>
-    <p>Stable Diffusionで生成した画像を仕事や商品に使いたい方が増えています。商用利用にあたって知っておくべきルールをまとめました。</p>
+    <p>商用OKかどうかは「Stable Diffusionだから」ではなく、使ったモデルとLoRAそれぞれのライセンスで決まります。ブログのアイキャッチ程度でも収益化しているなら商用扱いと考えてください。</p>
 
     <h3>モデルごとのライセンス確認が必須</h3>
     <div class="compare-table-wrap">
@@ -1035,7 +1036,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
           <tr><th>モデル / ライセンス</th><th>商用利用</th><th>注意点</th></tr>
         </thead>
         <tbody>
-          <tr class="compare-highlight-green"><td>SD 1.5 / SDXL（CreativeML Open RAIL-M）</td><td>可能</td><td>違法・有害なコンテンツ生成は禁止</td></tr>
+          <tr class="compare-highlight-green"><td>SD 1.5（CreativeML Open RAIL-M）/ SDXL（Open RAIL++-M）</td><td>可能</td><td>違法・有害なコンテンツ生成は禁止</td></tr>
           <tr class="compare-highlight-green"><td>RealisticVision等（派生モデル）</td><td>多くは可能</td><td>Civitaiのモデルページで個別確認が必要</td></tr>
           <tr class="compare-highlight-orange"><td>SD 3系（Stability AI Community License）</td><td>条件付き</td><td>年間売上$100万未満は無料。超える場合はEnterprise契約が必要</td></tr>
           <tr><td>一部のCivitaiモデル</td><td>不可の場合あり</td><td>「NonCommercial」表記のモデルは商用利用禁止</td></tr>
@@ -1064,17 +1065,16 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="info-box">
       <strong>2026年8月 最新まとめ:</strong>
       <ul style="margin-top:8px;">
-        <li><strong>SDXL</strong> — 2026年も最多LoRA・派生モデル数で最も安定した定番。Google Colab無料枠で動作可。</li>
-        <li><strong>SD 3.5 Medium</strong> — テキスト描写精度が大幅向上。Colab T4 GPU（無料）で動作確認済み。</li>
-        <li><strong>SDXL Turbo</strong> — 1〜4ステップで超高速生成。プロンプト試行錯誤に最適。</li>
+        <li><strong>SDXL</strong> — LoRA・派生モデルの数が最多の定番。T4 GPUで動作（2026年8月確認）。</li>
+        <li><strong>SD 3.5 Medium</strong> — 画像内の文字や位置指定がSDXLより通りやすい。T4 GPUで動作（2026年8月確認）。</li>
+        <li><strong>SDXL Turbo</strong> — 1〜4ステップで生成。構図やプロンプトの当たりをつける用途向き。</li>
         <li><strong>FLUX.1 schnell</strong> — Apache 2.0で商用利用OK。ComfyUIで利用可能。</li>
       </ul>
     </div>
 
-    <p>Stable Diffusionは進化が速く、2026年現在もさまざまな新モデル・サービスが登場しています。最新の状況を把握しておきましょう。</p>
 
     <h3>Stable Diffusion XL（SDXL）-- 2026年も現役の定番モデル</h3>
-    <p>SDXLはStability AIが2023年にリリースした大型モデルで、2026年現在も主流モデルとして広く使われています。1024x1024の高解像度出力が標準で、従来のSD 1.5と比べてかなり高品質な画像を生成できます。派生モデルやLoRAの蓄積がかなり多く、Civitaiでの対応素材数では他モデルを大きく引き離しています。</p>
+    <p>SDXLはStability AIが2023年にリリースした大型モデルで、2026年現在も主流モデルとして広く使われています。1024x1024の高解像度出力が標準で、SD 1.5より細部の描き込みや手の破綻が改善しています。Civitaiで「SDXL 1.0」で絞り込むと対応モデル・LoRAが一覧できます。</p>
     <ul>
       <li>解像度: デフォルト1024x1024（SD 1.5は512x512）</li>
       <li>VRAM要件: 8GB以上推奨（6GBでも動作する場合あり）</li>
@@ -1083,20 +1083,21 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </ul>
 
     <h3>SDXL Turbo -- 超高速リアルタイム生成</h3>
-    <p>SDXL TurboはStability AIが開発した高速版SDXLモデルです。Adversarial Diffusion Distillation（ADD）技術により、わずか<strong>1〜4ステップで画像を生成</strong>できます。通常のSDXLが20〜30ステップ必要なのに対し、劇的に高速化されています。</p>
+    <p>SDXL TurboはStability AIが開発した高速版SDXLモデルです。Adversarial Diffusion Distillation（ADD）技術により、わずか<strong>1〜4ステップで画像を生成</strong>できます。通常のSDXLが20〜30ステップ必要なのに対し、ステップ数が1桁で済みます。その代わり細部の描き込みは通常版に劣るので、仕上げには使いません。</p>
     <ul>
-      <li><strong>生成速度:</strong> 1〜4ステップで画像生成完了（通常の5〜10倍高速）</li>
+      <li><strong>生成速度:</strong> 1〜4ステップで画像生成完了</li>
       <li><strong>リアルタイムプレビュー:</strong> プロンプト入力中にリアルタイムで画像が変化するインタラクティブ生成が可能</li>
       <li><strong>解像度:</strong> 512x512が基本（高解像度はアップスケーラーと組み合わせ）</li>
-      <li><strong>VRAM:</strong> 6GB以上で動作。Google Colab無料枠でも快適に動作</li>
-      <li><strong>用途:</strong> アイデア出し・ラフ生成・プロンプトの試行錯誤に最適</li>
+      <li><strong>VRAM:</strong> 6GB以上で動作。T4 GPUでも軽快</li>
+      <li><strong>用途:</strong> アイデア出し・ラフ生成。良い構図が出たら通常のSDXLで描き直す使い方が向く</li>
+      <li><strong>ライセンス:</strong> 商用利用にはStability AIの条件確認が必要</li>
     </ul>
     <div class="info-box">
       <strong>使い方:</strong> ComfyUIまたはAUTOMATIC1111でSDXL Turboモデルを読み込み、Sampling Stepsを1〜4、CFG Scaleを1〜2に設定します。ネガティブプロンプトは不要（効果がほぼないため）。Hugging FaceやCivitaiからモデルファイルをダウンロードできます。
     </div>
 
     <h3>Stable Diffusion 3.5 -- 次世代の高精度モデル</h3>
-    <p>Stability AIが2024年にリリースしたSD 3の改良版です。2026年8月現在はSD 3.5 Medium・SD 3.5 Large・SD 3.5 Large Turboの3バリアントが公開されており、Hugging FaceからダウンロードしてAUTOMATIC1111やComfyUIで利用できます。</p>
+    <p>Stability AIが2024年にリリースしたSD 3の改良版です。2026年8月現在はSD 3.5 Medium・SD 3.5 Large・SD 3.5 Large Turboの3バリアントが公開されており、Hugging Faceからダウンロードできます。動かすならComfyUIかForgeが確実で、AUTOMATIC1111は対応が限定的です。</p>
     <div class="compare-table-wrap">
       <table class="compare-table">
         <thead>
@@ -1112,12 +1113,12 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <ul>
       <li>テキストのプロンプト理解度がSDXLより大幅に高い</li>
       <li>LoRA・ControlNetにも対応済み</li>
-      <li>SD 3.5 MediumはGoogle Colabの無料枠（T4 GPU）でも動作確認済み</li>
+      <li>SD 3.5 MediumはT4 GPU（VRAM約15GB）で動作（2026年8月確認）</li>
       <li>ライセンス: Stability AI Community License（年間売上$100万未満は無料）</li>
     </ul>
 
     <h3>FLUX.1 -- Black Forest Labs発の注目モデル</h3>
-    <p>FLUX.1はStability AIの元メンバーが設立したBlack Forest Labsが2024年に公開したオープンソースモデルです。SDXLやSD 3.5と並ぶ選択肢として2026年に注目を集めています。</p>
+    <p>FLUX.1はStability AIの元メンバーが設立したBlack Forest Labsが2024年に公開したオープンソースモデルです。手や文字の描写が安定しており、SDXLで指が崩れて困っている人の乗り換え先になっています。ただしバリアントごとにライセンスが違うので、商用で使うならschnellを選びます。</p>
     <ul>
       <li><strong>FLUX.1 [schnell]:</strong> 高速版。1〜4ステップで生成可能。Apache 2.0ライセンスで完全に商用利用可能</li>
       <li><strong>FLUX.1 [dev]:</strong> 開発者向け高品質版。非商用ライセンス</li>
@@ -1144,11 +1145,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </div>
 
     <div class="info-box">
-      <strong>2026年の初心者向けおすすめ:</strong> まずは<strong>SDXL</strong>で始めるのが最も安全です。派生モデル・LoRA・チュートリアルが最も豊富で、トラブル時の情報も見つかりやすいためです。高速生成を試したい場合はSDXL Turbo、最新の高品質を求めるならSD 3.5 Mediumを検討してください。
+      <strong>初心者はどれから？</strong> まずは<strong>SDXL</strong>で始めるのが無難です。派生モデル・LoRA・チュートリアルが最も豊富で、トラブル時の情報も見つかりやすいためです。高速生成を試したい場合はSDXL Turbo、最新の高品質を求めるならSD 3.5 Mediumを検討してください。
     </div>
 
     <h3>Google Colab vs ローカル vs ConoHa AI Canvas 3択比較</h3>
-    <p>Stable Diffusionをどの環境で動かすべきかは、予算・PCスペック・使い方で異なります。以下の比較表で最適な環境を選びましょう。</p>
+    <p>目安は「使う頻度」と「手元のGPU」。月に数回試すだけならColab、VRAM 8GB以上のNVIDIA GPUがあるならローカル、GPUがなく毎週使うならConoHa AI Canvasです。</p>
     <div class="compare-table-wrap">
       <table class="compare-table">
         <thead>
@@ -1180,7 +1181,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         <tbody>
           <tr><td>Stable Diffusion Online（stablediffusionweb.com）</td><td>あり（制限あり）</td><td>ブラウザだけで即利用・SD 2.1ベース</td></tr>
           <tr><td>Hugging Face Spaces</td><td>あり（低速）</td><td>多数のモデルをブラウザで無料試用</td></tr>
-          <tr><td>Google Colab（無料プラン）</td><td>あり（時間制限）</td><td>T4 GPU・AUTOMATIC1111を動かせる</td></tr>
+          <tr><td>Google Colab（無料プラン）</td><td>あり（時間制限）</td><td>T4 GPU。WebUI実行は制限対象のため短時間の試用向け</td></tr>
           <tr><td>ConoHa AI Canvas</td><td>無料お試しあり</td><td>月550円〜・安定・商用利用OK（国内サービス）</td></tr>
         </tbody>
       </table>
@@ -1188,7 +1189,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <!-- ===== 13. よくあるエラー ===== -->
     <h2 id="errors">よくあるエラーと解決策</h2>
-    <p>Stable Diffusionのセットアップ・使用中によく発生するエラーとその対処法をまとめました。初心者がつまずきやすいポイントを中心に解説します。</p>
+    <p>エラーが出たら、コンソール（黒い画面）の最後の数行を見てください。下の見出しと同じ文字列があれば、その対処から試します。</p>
 
     <div class="error-box">
       <div class="error-box-header">
@@ -1260,7 +1261,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         <p><strong>解決策:</strong></p>
         <ul>
           <li>モデルはGoogle Driveに保存してセッション再開時にマウントして読み込む</li>
-          <li>定期的にセルを実行してアイドル状態を防ぐ</li>
+          <li>生成中はブラウザのタブを閉じない・PCをスリープさせない（自動クリックのスクリプトで切断を回避する方法は規約違反とみなされる恐れがあるので使わない）</li>
           <li>長時間作業にはColab Pro（$9.99/月）またはConoHa AI Canvasが安定</li>
         </ul>
       </div>
@@ -1283,15 +1284,15 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <!-- ===== 14. クラウドで使う方法 ===== -->
     <h2 id="cloud">クラウドで使う方法</h2>
-    <p>「PCスペックが足りない」「インストールが面倒」という方は、クラウドでStable Diffusionを使う方法があります。</p>
+    <p>クラウドを選ぶときに見るのは「料金が月額か時間課金か」「使えなくなったときに日本語で問い合わせできるか」の2点です。</p>
 
-    <h3>ConoHa AI Canvas（国内ユーザーに最適）</h3>
-    <p>GMOインターネットが提供するクラウド型AI画像生成サービス。ブラウザだけでStable Diffusion品質の画像を生成でき、LoRA・img2imgにも対応しています。月550円〜の低コストで商用利用も可能です。</p>
+    <h3>ConoHa AI Canvas（日本語で完結させたい人向け）</h3>
+    <p>GMOインターネットグループが提供するクラウド型の画像生成サービス。ブラウザだけでStable Diffusionの画像を生成でき、LoRA・img2imgにも対応しています。</p>
     <ul>
-      <li>インストール・設定が完全不要</li>
-      <li>高性能クラウドGPUで高速生成</li>
-      <li>VRAM不足を気にせず高解像度出力が可能</li>
-      <li>日本語サポートあり・国内サービスなので安心</li>
+      <li>Python・Gitのインストールやノートブックの保守が要らない</li>
+      <li>手元のPCのVRAMに関係なくSDXLを動かせる</li>
+      <li>管理画面・サポートが日本語、支払いも円建て</li>
+      <li>注意: 時間課金のプランは起動したままにすると料金が積み上がるため、使い終わったら停止する</li>
     </ul>
 
     <div style="background:#f5f3ff;border-radius:12px;padding:20px 24px;margin:28px 0;border-left:4px solid #7c3aed;">
@@ -1309,17 +1310,17 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <p>GoogleのクラウドJupyter環境。無料プランでもGPUが使えますが、利用制限があります。AUTOMATIC1111をColabで動かすノートブックが公開されており、無料で試す入口として利用できます。ただし無料枠は不安定なため、継続利用には有料プランが必要です。詳しくは<a href="#colab">Google Colabで無料で使う方法</a>セクションを参照してください。</p>
 
     <h3>Replicate / Modal</h3>
-    <p>APIベースのクラウドGPUサービス。Stable Diffusionを従量課金で利用できます。開発者・エンジニア向けですが、ちょっと試したい場合にも使えます。</p>
+    <p>APIベースのクラウドGPUサービス。生成1回ごとの従量課金です。画面操作ではなくコードから呼び出す前提なので、自作アプリやスクリプトに画像生成を組み込みたい開発者向けです。</p>
 
     <div class="cta-block-orange" style="margin: 32px 0;">
       <h3>Google Colabに疲れた方へ — ConoHa AI Canvasなら接続切れ・枠切れなし。月550円〜で安定生成</h3>
-      <p>「またセッション切れた」「無料枠が使い切れない」そんなストレスをゼロに。ConoHa AI Canvasはブラウザだけで安定してAI画像生成できるクラウドサービス。GPUなし・インストール不要・商用利用OK・日本語サポートあり。無料プランで今すぐ試せます。</p>
+      <p>「生成の途中でまた切れた」「GPUの割り当て待ち」が続くなら。ConoHa AI Canvasはブラウザだけで安定してAI画像生成できるクラウドサービス。GPUなし・インストール不要・商用利用OK・日本語サポートあり。無料プランで今すぐ試せます。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse">今すぐGPU環境を試す →</a>
       <div class="cta-note">※ 初期費用0円・時間課金で無駄なし</div>
     </div>
 
     <!-- ===== 15. こんな人におすすめ ===== -->
-    <h2 id="recommend">こんな人におすすめ</h2>
+    <h2 id="recommend">ローカル・Colab・クラウドの選び分け</h2>
     <div class="tools-grid">
       <div class="tool-card">
         <h3>Stable Diffusion（ローカル）がおすすめ</h3>
@@ -1335,7 +1336,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         <h3>Google Colab経由がおすすめ</h3>
         <ul>
           <li>高性能GPUを持っていないが無料で試したい</li>
-          <li>まずは手軽にStable Diffusionを体験したい</li>
+          <li>本格導入の前に、生成の流れを一度触ってみたい</li>
           <li>ローカル環境を汚したくない</li>
           <li>時間制限があっても構わない</li>
         </ul>
@@ -1346,7 +1347,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
           <li>GPUが非力・MacやノートPCを使っている</li>
           <li>インストール作業をしたくない</li>
           <li>スマホやタブレットからも使いたい</li>
-          <li>安定した環境で手軽にStable Diffusion品質を体験したい</li>
+          <li>ノートブックの更新やエラー対応に時間を取られたくない</li>
           <li>月550円〜の低コストで商用利用したい</li>
         </ul>
       </div>
@@ -1358,22 +1359,22 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </div>
 
     <!-- ===== ビジネス活用セクション ===== -->
-    <h2 id="business-use">Stable Diffusionのビジネス活用5選</h2>
-    <p>Stable Diffusionは個人の趣味だけでなく、<strong>ビジネスシーンでも活用が広がっています</strong>。無料で商用利用可能なモデルを使えば、外注コストを大幅に削減できます。</p>
+    <h2 id="business-use">仕事で使うなら：アイキャッチからプレゼン挿絵まで</h2>
+    <p>仕事で使う場合も、商用利用OKのモデルを選ぶことが前提です。向いているのは「写真素材を探すより作ったほうが早い」場面で、ロゴや商品写真そのものの代わりにはなりません。</p>
 <figure style="margin:24px 0;text-align:center;"><img src="../images/infographics/stable-diffusion-guide-2.svg" alt="Stable Diffusionのビジネス活用5選（アイキャッチ・SNS画像・広告バナー・商品イメージ・プレゼン挿絵）の図解" width="800" height="786" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.08);"></figure>
 
     <div class="tools-grid">
       <div class="tool-card">
         <h3>1. ブログ・メディアのアイキャッチ画像作成</h3>
-        <p>記事のテーマに合わせたオリジナルのアイキャッチ画像を無料で量産できます。フリー素材サイトでは見つからない独自のビジュアルで、他サイトとの差別化が可能です。</p>
+        <p>フリー素材は他サイトと画像がかぶりがちですが、生成なら記事ごとに別の1枚を用意できます。横長のアイキャッチは幅1216×高さ832など横長の解像度を指定して生成すると、トリミングで構図が崩れません。</p>
       </div>
       <div class="tool-card">
         <h3>2. SNS投稿用のオリジナル画像</h3>
-        <p>Instagram・X（Twitter）・TikTokなどのSNS投稿に使うオリジナル画像を生成。統一感のあるブランドイメージを低コストで構築できます。</p>
+        <p>Instagram・X（Twitter）・TikTokなどのSNS投稿に使うオリジナル画像を生成。同じSeed・同じLoRAを使い回すと、投稿ごとの絵柄を揃えられます。</p>
       </div>
       <div class="tool-card">
         <h3>3. 広告バナー・クリエイティブのプロトタイプ</h3>
-        <p>広告バナーやLPのビジュアル案を複数パターン素早く生成し、A/Bテストの素材作成を効率化。デザイナーへの発注前のイメージ共有にも有効です。</p>
+        <p>広告バナーやLPのビジュアル案を複数パターン素早く生成し、デザイナーに「こういう雰囲気で」と伝えるたたき台にすると、修正の往復が減ります。バナー内の文字は崩れやすいので、文字入れはCanvaやMiriCanvasで後から行います。</p>
       </div>
       <div class="tool-card">
         <h3>4. 商品イメージ・コンセプト画像の作成</h3>
@@ -1381,7 +1382,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="tool-card">
         <h3>5. プレゼン資料の挿絵</h3>
-        <p>プレゼン資料やレポートに使うイラスト・図解を生成。フリー素材では表現しきれないオリジナルのビジュアルで資料の説得力が向上します。</p>
+        <p>プレゼン資料やレポートに使うイラスト・図解を生成。スライドのトーンに合わせて「flat illustration, simple, white background」などを付けると、資料に馴染む挿絵になります。</p>
       </div>
     </div>
 
@@ -1390,11 +1391,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </p>
 
     <!-- ===== 16. よくある質問 ===== -->
-    <h2 id="faq">よくある質問（23問）</h2>
+    <h2 id="faq">よくある質問（26問）</h2>
     <div class="faq-list">
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionは無料で使える？</div>
-        <div class="faq-a">はい、2026年8月現在もGoogle Colabの無料プランでStable Diffusionを動かせます。無料枠ではNVIDIA T4 GPU（VRAM 15GB）が割り当てられ、SDXLクラスのモデルも動作します。ただし1日あたりの利用時間に制限があり、混雑時はGPUが割り当てられない場合もあります。安定して使いたい場合はColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）が選択肢になります。</div>
+        <div class="faq-a">2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）、ローカル環境を検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionが使えない場合の対処法は？</div>
@@ -1402,7 +1403,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">2026年もGoogle ColabでStable Diffusionは使える？</div>
-        <div class="faq-a">2026年8月現在、Google Colabの無料プランでもStable Diffusion（AUTOMATIC1111・ComfyUI）は動作確認済みです。ただしGoogleはColabの利用ポリシーを随時変更しているため、将来的に制限が入る可能性はあります。無料枠での利用が不安定な場合はColab Pro、またはConoHa AI Canvasなど専用のクラウドサービスが安心です。</div>
+        <div class="faq-a">2026年8月の確認時点では無料プランでもAUTOMATIC1111・ComfyUIが起動しましたが、その後、無料版でのWebUI実行は制限の対象とされています。有料のColab Proなら利用できますが、最新の利用条件はGoogle公式の案内を確認してください。無料で続けたいならローカル環境、手間を減らしたいならConoHa AI Canvasなど専用のクラウドサービスが現実的です。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable Diffusionは無料で使えますか？</div>
@@ -1422,7 +1423,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">DALL-E 3とStable Diffusionの違いは？</div>
-        <div class="faq-a">DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語プロンプトの理解力が非常に高く、テキスト描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。手軽さならDALL-E 3、自由度ならStable Diffusionが優れています。</div>
+        <div class="faq-a">DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならDALL-E 3、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">日本語プロンプトは使える？</div>
@@ -1430,11 +1431,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">インストールは難しい？初心者でもできる？</div>
-        <div class="faq-a">AUTOMATIC1111を使えば比較的手順が整理されていますが、Pythonのインストールやコマンドライン操作が必要なため初心者にはハードルがあります。まずはGoogle Colabでノートブックのセルを実行するだけで試せるため、初心者にはColab経由が最初のステップとしておすすめです。</div>
+        <div class="faq-a">AUTOMATIC1111を使えば比較的手順が整理されていますが、Pythonのインストールやコマンドライン操作が必要なため初心者にはハードルがあります。GPU付きのPCがない場合や、インストールでつまずきたくない場合は、ブラウザで使えるクラウドサービスやColab（無料版はWebUI実行が制限対象のため有料のProが確実）で生成の流れを掴んでから、ローカル環境に進むと挫折しにくくなります。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">2026年おすすめのモデルは？</div>
-        <div class="faq-a">汎用性・品質ならSDXL（Stable Diffusion XL）が2026年現在も主流でおすすめです。さらに高品質を求めるならSD 3.5 Mediumも選択肢に入ります。アニメ・イラスト系ならAnythingV5、リアル系ならRealisticVision、ファンタジー系ならDreamShaperが人気です。Civitaiで多数のモデルを無料でダウンロードできます。</div>
+        <div class="faq-a">汎用性・品質ならSDXL（Stable Diffusion XL）が2026年現在も主流です。さらに高品質を求めるならSD 3.5 Mediumも選択肢に入ります。アニメ・イラスト系ならAnythingV5、リアル系ならRealisticVision、ファンタジー系ならDreamShaperが人気です。Civitaiで多数のモデルを無料でダウンロードできます。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">プロンプトの書き方のコツは？</div>
@@ -1446,15 +1447,15 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">スマホでStable Diffusionは使える？</div>
-        <div class="faq-a">スマホへのローカルインストールは現実的ではありません。ただしGoogle ColabやConoHa AI Canvasなどのクラウド型サービスはブラウザで操作できるため、スマホからでも利用可能です。Colab無料プランはスマホのブラウザからでもアクセスできます。</div>
+        <div class="faq-a">スマホへのローカルインストールは現実的ではありません。ただしGoogle ColabやConoHa AI Canvasなどのクラウド型サービスはブラウザで操作できるため、スマホからでも利用可能です。ColabのWebUIもスマホのブラウザで開けますが、設定項目が多く画面が窮屈なので、スマホではプロンプト入力と生成確認程度にとどめるのが現実的です。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">AUTOMATIC1111とComfyUIのどちらがおすすめ？</div>
-        <div class="faq-a">初心者にはAUTOMATIC1111がおすすめです。シンプルなフォーム形式のUIで直感的に操作できます。ComfyUIはノードベースで上級者向けですが、複雑なワークフロー自動化や高速生成が可能です。まずAUTOMATIC1111で基本を学び、慣れたらComfyUIに移行するのがスムーズです。</div>
+        <div class="faq-a">初心者にはAUTOMATIC1111が無難です。入力欄に値を入れるフォーム形式で、解説記事も多いからです。ComfyUIはノードをつなぐ形式で慣れが要りますが、複雑なワークフローの保存・再現や低VRAMでの動作に強みがあります。なおSD 3.5やFLUX.1を使いたい場合は、最初からComfyUIかForgeを選んでください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">2026年もGoogle ColabでStable Diffusionは無料で使えますか？</div>
-        <div class="faq-a">はい、2026年8月現在もGoogle Colabの無料プランでStable Diffusionが動作することを確認しています。無料枠ではNVIDIA T4 GPU（VRAM 15GB）が使え、SDXL・SD 3.5 Mediumも動作します。ただし1日あたりの利用時間に上限があり、混雑時はGPUが割り当てられない場合があります。安定して毎日使いたい場合はColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。</div>
+        <div class="faq-a">2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable DiffusionをGoogle Colabで無料で使う方法は？</div>
@@ -1466,7 +1467,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable DiffusionはMacで使えますか？</div>
-        <div class="faq-a">Apple Silicon搭載Mac（M1/M2/M3/M4）で動作しますが、NVIDIA GPU搭載PCと比べて3〜10倍遅くなります。PyTorch MPSバックエンドで動作するため、通常のWindows向けとはインストール手順が異なります。快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用を推奨します。詳しくは<a href="#img2img">MacでStable Diffusionを使う場合の注意点</a>をご覧ください。</div>
+        <div class="faq-a">Apple Silicon搭載Mac（M1/M2/M3/M4）で動作しますが、NVIDIA GPU搭載PCと比べて大幅に遅くなります。PyTorch MPSバックエンドで動作するため、通常のWindows向けとはインストール手順が異なります。快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用を推奨します。詳しくは<a href="#img2img">MacでStable Diffusionを使う場合の注意点</a>をご覧ください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">img2imgとtxt2imgの違いは？</div>
@@ -1486,11 +1487,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionは使えなくなった？</div>
-        <div class="faq-a">いいえ、2026年9月現在もGoogle Colabの無料プランでStable Diffusionは利用可能です。過去にColabがSD関連ノートブックの実行を制限した時期がありましたが、現在は解除されています。ただしGoogleはポリシーを随時変更するため、無料枠でGPUが割り当てられない場合は時間帯を変えて再試行するか、Colab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービスを検討してください。</div>
+        <div class="faq-a">無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable Diffusionを無料で使う方法は？</div>
-        <div class="faq-a">Stable Diffusionを無料で使う方法は主に2つあります。(1) Google Colab（無料プラン）: Googleアカウントがあればブラウザだけで利用可能。T4 GPUが無料で割り当てられ、SDXLやSD 3.5も動作します。(2) ローカル環境: NVIDIA GPU（VRAM 6GB以上推奨）搭載のPCがあれば、AUTOMATIC1111やComfyUIをインストールして完全無料・無制限で生成できます。初心者にはGoogle Colabから始めるのがおすすめです。</div>
+        <div class="faq-a">無料で使う方法は主に2つです。(1) ローカル環境: NVIDIA GPU（VRAM 6GB以上推奨）搭載のPCがあれば、AUTOMATIC1111やComfyUIをインストールして無料・枚数無制限で生成できます。(2) Google Colab（無料プラン）: ブラウザだけで試せますが、無料版でのWebUI実行は制限の対象とされているため、短時間の動作確認向けです。GPU付きのPCがあるならローカル、なければ月額制のクラウドサービスが現実的です。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Google Colabで「バックエンドを割り当てられませんでした」と表示される場合の対処法は？</div>
@@ -1515,7 +1516,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">Stable Diffusionって結局、パソコンが古いと無理ですか？</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
-      <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">古いPCでもGoogle Colabを使えば問題ありません！ブラウザさえあれば無料のGPUを借りて動かせるので、自分のPC性能は関係なし。ローカル環境にこだわらなければ今日からでも始められますよ。</div></div>
+      <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">ローカルで動かすのは厳しいですが、クラウドなら大丈夫です。ColabやConoHa AI Canvasは生成をクラウド側のGPUがやるので、手元のPCはブラウザが動けば足ります。ただColabの無料版はWebUIの実行が制限対象になったので、続けるなら有料プランか専用サービスを選んでください。</div></div>
       <img src="/images/author-avatar.png" alt="筆者" class="chat-avatar" width="52" height="52" loading="lazy">
     </div>
     <div class="chat-box">
@@ -1523,26 +1524,26 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">生成した画像って商用利用できるんですか？SNSや仕事に使いたいんですが。</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
-      <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">基本的にStable Diffusionで生成した画像は商用利用OKです。ただし使用したモデルのライセンスを必ず確認してください。Civitaiからダウンロードしたモデルは商用禁止のものもあります。公式モデル（SDXL等）はCreativeML OpenRAILライセンスで商用利用可。</div></div>
+      <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">基本的にStable Diffusionで生成した画像は商用利用OKです。ただし使用したモデルのライセンスを必ず確認してください。Civitaiからダウンロードしたモデルは商用禁止のものもあります。公式のSD 1.5・SDXLはOpenRAIL系ライセンスで商用利用可。SD 3.5は年間売上$100万未満なら無料で使えます。</div></div>
       <img src="/images/author-avatar.png" alt="筆者" class="chat-avatar" width="52" height="52" loading="lazy">
     </div>
 
     <!-- ===== 17. まとめ ===== -->
     <h2 id="summary">まとめ</h2>
-    <p>Stable Diffusionは、無料・高カスタマイズ性・無制限生成という唯一無二のメリットを持つ画像生成AIです。<strong>Google Colabを使えばPCスペックに関係なく無料で始められる</strong>のが最大の魅力です。</p>
+    <p>Stable Diffusionは、モデルとLoRAを差し替えて絵柄を作り込める画像生成AIです。どこで動かすかは手元のGPUで決まります。</p>
     <ul>
-      <li><strong>完全無料でローカル動作</strong> -- コストゼロで無制限生成</li>
-      <li><strong>Google Colabで手軽にスタート</strong> -- 高性能GPU不要・ブラウザだけで動作</li>
-      <li><strong>モデル・LoRAで無限にカスタマイズ</strong> -- Civitaiで豊富な素材</li>
-      <li><strong>AUTOMATIC1111で初心者も始めやすい</strong> -- GUIで直感操作</li>
-      <li><strong>Colabが使えない場合もConoHa AI Canvasで代替可能</strong> -- ブラウザだけでStable Diffusion品質</li>
+      <li><strong>NVIDIA GPU（VRAM 8GB以上）がある</strong> -- ローカルにAUTOMATIC1111かForgeを入れる。電気代以外は無料で枚数無制限</li>
+      <li><strong>GPUがなく、ときどき試すだけ</strong> -- Colab。ただし無料版はWebUI実行が制限対象なので、続けるならColab Pro</li>
+      <li><strong>GPUがなく、毎週使う・設定に時間をかけたくない</strong> -- ConoHa AI Canvasなどのクラウドサービス</li>
+      <li><strong>SD 3.5・FLUX.1を使いたい</strong> -- ComfyUIかForgeを選ぶ</li>
+      <li><strong>仕事で使う</strong> -- モデルとLoRAの両方のライセンスを確認してから</li>
     </ul>
-    <p>まずはGoogle Colabで無料体験し、本格的に使いたくなったらローカル環境の構築やConoHa AI Canvasの導入を検討するのがスムーズなステップです。Stable Diffusion以外にも無料で使えるAIツールは多数あります。<a href="../articles/free-ai-tools">無料AIツールおすすめ20選まとめ</a>で翻訳・文章作成・検索など用途別に比較しているので、あわせてチェックしてみてください。</p>
+    <p>最初の1枚はSDXL＋ネガティブプロンプト「lowres, bad anatomy, blurry」から始めると、失敗作が減ります。Stable Diffusion以外にも無料で使えるAIツールは多数あります。<a href="../articles/free-ai-tools">無料AIツールおすすめ20選まとめ</a>で翻訳・文章作成・検索など用途別に比較しているので、あわせてチェックしてみてください。</p>
 
     <!-- XP-PEN CTA -->
     <div style="background:#fff1f2;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
       <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】XP-PEN ペンタブレット｜AI画像生成×デジタルイラストに最適</p>
-      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">Stable Diffusionで生成した画像をさらに仕上げるにはペンタブレットが必須。XP-PENはコスパのよいペンタブで、プロのデジタルアーティストにも愛用されています。AI生成画像の修正・加筆・コラージュに最適。</p>
+      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">Stable Diffusionで生成した画像をさらに仕上げるにはペンタブレットが必須。生成画像の指の崩れや髪の毛先など、inpaintingで直しきれない細部をペンで描き足すときに使います。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4BAITO+6ZUDO2+4RLS+5YJRM" rel="nofollow noopener" target="_blank" style="display:inline-block;background:#dc2626;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">AI生成画像を仕上げる・XP-PENを試す →</a>
       <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BAITO+6ZUDO2+4RLS+5YJRM" alt="">
       <p style="font-size:0.8em;color:#888;margin-top:8px;">※広告を含みます</p>
@@ -1561,7 +1562,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <!-- CTA（末尾） -->
     <div style="background:#fff7ed;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
       <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】ConoHa AI Canvas｜Stable Diffusionをブラウザで使う</p>
-      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">インストール不要・GPU不要。月額550円〜でStable Diffusion品質の画像生成が使えます。Google Colabのセッション切れ・無料枠制限なし。商用利用OK・日本語サポートあり。</p>
+      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">インストール不要・GPU不要。月額550円〜でStable Diffusion品質の画像生成が使えます。ノートブックの保守やセッション切れの心配がなく、商用利用OK・日本語サポートあり。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank"
          style="display:inline-block;background:#f97316;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">
         今すぐ無料トライアルを始める →
