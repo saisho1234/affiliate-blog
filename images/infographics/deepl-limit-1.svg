@@ -11,7 +11,7 @@
 <rect x="28" y="268" width="744" height="146" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
 <circle cx="75" cy="341" r="28" fill="#2563eb"/>
 <text x="75" y="351" text-anchor="middle" fill="white" font-size="28" font-weight="bold">2</text>
-<text x="122" y="320" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳の月3ファイル上限</text>
+<text x="122" y="320" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳の月1ファイル上限</text>
 <text x="122" y="354" fill="#475569" font-size="24">翌月のリセットを待つ／</text>
 <text x="122" y="388" fill="#475569" font-size="24">テキストをコピペして翻訳（ファイル枠を消費しない）</text>
 <rect x="28" y="428" width="744" height="146" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>

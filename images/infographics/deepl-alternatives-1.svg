@@ -10,7 +10,7 @@
 <rect x="28" y="234" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
 <circle cx="75" cy="290" r="28" fill="#2563eb"/>
 <text x="75" y="300" text-anchor="middle" fill="white" font-size="28" font-weight="bold">2</text>
-<text x="122" y="286" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳が月3回</text>
+<text x="122" y="286" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳が月1件</text>
 <text x="122" y="320" fill="#475569" font-size="24">頻繁に翻訳する業務では月半ばで枠を使い切る</text>
 <rect x="28" y="360" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
 <circle cx="75" cy="416" r="28" fill="#2563eb"/>
@@ -26,6 +26,6 @@
 <circle cx="75" cy="668" r="28" fill="#2563eb"/>
 <text x="75" y="678" text-anchor="middle" fill="white" font-size="28" font-weight="bold">5</text>
 <text x="122" y="664" fill="#1e293b" font-size="28" font-weight="bold">料金が高い</text>
-<text x="122" y="698" fill="#475569" font-size="24">Starter 月1,056円〜（年払い時の目安）</text>
+<text x="122" y="698" fill="#475569" font-size="24">Individual 月1,150円〜（年払い時の目安）</text>
 <text x="400" y="762" text-anchor="middle" fill="#94a3b8" font-size="24">AI navi (ai-navi.app)｜記事本文の内容をもとに作成</text>
 </svg>

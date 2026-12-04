@@ -5,7 +5,7 @@
 <rect x="28" y="108" width="744" height="112" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
 <circle cx="75" cy="164" r="28" fill="#2563eb"/>
 <text x="75" y="174" text-anchor="middle" fill="white" font-size="28" font-weight="bold">1</text>
-<text x="122" y="160" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳（月3件）</text>
+<text x="122" y="160" fill="#1e293b" font-size="28" font-weight="bold">ファイル翻訳（月1件）</text>
 <text x="122" y="194" fill="#475569" font-size="24">毎月1日にリセット。月の途中では回復しない</text>
 <rect x="28" y="234" width="744" height="150" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>
 <circle cx="75" cy="309" r="28" fill="#2563eb"/>
