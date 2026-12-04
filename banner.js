@@ -81,6 +81,14 @@
       px: 'https://www15.a8.net/0.gif?a8mat=4BGUE3+YJ5V6+46SW+5YJRM',
       color: '#e11d48',
       label: '無料体験を見る →'
+    },
+    {
+      name: 'ヤラク翻訳',
+      desc: 'DeepLとは別枠で月5万字まで無料｜登録だけで使える翻訳ツール',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIINN+3ZHHKI+5O74+5YJRM',
+      px: 'https://www19.a8.net/0.gif?a8mat=4BIINN+3ZHHKI+5O74+5YJRM',
+      color: '#16a34a',
+      label: '無料登録する →'
     }
   ];
 
@@ -98,13 +106,10 @@
   else if (path.includes('vpn-comparison')) idx = 6; // スイカVPN
   else if (path.includes('vpn') || path.includes('security') || path.includes('privacy') || path.includes('ablenet')) idx = 5;
   else if (path.includes('chatgpt-freelance') || path.includes('ai-side-job')) idx = 7; // Karigo
-  // DeepL・翻訳・英会話系: Nottaは有料契約のみ報酬で11月4,000imp/成果0。無料体験で報酬のクラウティへ(2026-11-28)
-  else if (path.includes('deepl') || path.includes('translate') || path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) {
-    idx = 8;
-    if (path.includes('deepl') || path.includes('translate')) {
-      programs[8] = Object.assign({}, programs[8], { desc: '翻訳に頼らず話せる英語へ｜オンライン英会話の無料体験あり' });
-    }
-  }
+  // DeepL・翻訳系: DeepL無料枠の上限に当たった読者向けに、無料登録で報酬(250円)のヤラク翻訳へ(2026-12-04 提携承認)
+  else if (path.includes('deepl') || path.includes('translate')) idx = 9;
+  // 英会話系: 無料体験で報酬のクラウティ(2026-11-28)
+  else if (path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) idx = 8;
   else if (path.includes('design') || path.includes('canva') || path.includes('miri') || path.includes('gamma') || path.includes('free-ai')) idx = 0;
   else if (path.includes('writing') || path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity')) idx = 1;
   else idx = 0; // デフォルト: MiriCanvas
