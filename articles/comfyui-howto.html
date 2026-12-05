@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ComfyUIの使い方【2026年】導入から画像生成まで初心者向け | AI navi</title>
+ <meta name="description" content="ComfyUIの使い方を初心者向けに解説。Windowsへの導入方法、Colab・クラウドで使う方法、ノード画面の見方、最初の画像生成、ワークフロー保存、ComfyUI Manager、よくあるエラーの対処までまとめました。">
+ <meta property="og:title" content="ComfyUIの使い方【2026年】導入から画像生成まで初心者向け">
+ <meta property="og:description" content="ComfyUIの使い方を初心者向けに解説。Windowsへの導入方法、Colab・クラウドで使う方法、ノード画面の見方、最初の画像生成、ワークフロー保存、ComfyUI Manager、よくあるエラーの対処までまとめました。">
+ <meta property="og:url" content="https://ai-navi.app/articles/comfyui-howto">
+ <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="ComfyUIの使い方【2026年】導入から画像生成まで初心者向け">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/comfyui-howto">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ComfyUIの使い方【2026年】導入から画像生成まで初心者向け",
+    "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
+    "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
+  }
+</script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"画像生成AI","item":"https://ai-navi.app/articles/stable-diffusion-guide"},{"@type":"ListItem","position":3,"name":"ComfyUIの使い方","item":"https://ai-navi.app/articles/comfyui-howto"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ComfyUIは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"ComfyUI本体はオープンソースで、自分のPCやサーバーで動かす分には無料です。ただし快適に動かすにはGPU付きのPCが必要です。PCを用意しない場合は、Comfy CloudやConoHa AI Canvasなどの有料クラウドサービスを使う方法があります。"}},
+ {"@type":"Question","name":"ComfyUIとAUTOMATIC1111はどちらが初心者向けですか？","acceptedAnswer":{"@type":"Answer","text":"最初の1枚を作るまでの分かりやすさはAUTOMATIC1111のほうが上です。ComfyUIはノードをつなぐ画面に慣れが必要ですが、処理の流れが目に見えるので、ワークフローを読み込んで使う分には初心者でも扱えます。"}},
+ {"@type":"Question","name":"GPUがないPCでもComfyUIは動きますか？","acceptedAnswer":{"@type":"Answer","text":"公式ドキュメントでは--cpuオプションでCPUだけでも動かせると案内されていますが、生成はかなり遅くなります。GPUのないPCなら、ブラウザで使えるクラウドサービスを選ぶほうが現実的です。"}},
+ {"@type":"Question","name":"ComfyUIはMacでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"公式ドキュメントではApple Silicon（Mシリーズ）のMacに対応しています。インストーラー形式のComfy DesktopもWindowsとmacOSに対応しています。"}},
+ {"@type":"Question","name":"他の人が作ったワークフローはどうやって使いますか？","acceptedAnswer":{"@type":"Answer","text":"ComfyUIで生成した画像やワークフローのJSONファイルをキャンバスにドラッグ＆ドロップすると、ワークフローが読み込まれます。足りないカスタムノードはComfyUI Managerで、足りないモデルは個別にダウンロードして補います。"}}
+ ]}
+ </script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/stable-diffusion-guide">画像生成AI</a> &gt; ComfyUIの使い方
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>ComfyUIの使い方【2026年】導入から画像生成まで初心者向け</h1>
+
+ <div class="article-meta">
+ <span>2026年12月5日</span>
+ <span>約7,000字</span>
+ </div>
+ <p style="font-size:0.85em;color:#666;margin:8px 0 0;">【PR】※広告を含みます</p>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="article-hero-img">
+ <img width="640" height="427" src="../images/photos/coding.jpg" alt="ComfyUIで画像生成のワークフローを組むイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
+ </div>
+
+ <!-- 忍者AdMax 記事内広告 300x250 -->
+ <div style="text-align:center;margin:20px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <ul>
+ <li>ComfyUIは、画像生成の処理を<strong>「ノード」というブロックをつないで組み立てる</strong>無料のツール</li>
+ <li>Windowsなら<strong>Comfy Desktop（インストーラー）</strong>か<strong>ポータブル版（解凍して起動）</strong>で導入するのが手早い</li>
+ <li>最初はゼロから組まず、<strong>用意されたワークフローを読み込んで動かす</strong>のが近道</li>
+ <li>GPU付きPCがないなら、<strong>ブラウザで使えるクラウドサービス</strong>を選ぶほうが現実的</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#what">ComfyUIとは</a></li>
+ <li><a href="#install">導入方法は3通り</a></li>
+ <li><a href="#screen">画面の見方（ノードとワークフロー）</a></li>
+ <li><a href="#first">最初の1枚を生成する手順</a></li>
+ <li><a href="#workflow">ワークフローの読み込みと保存</a></li>
+ <li><a href="#manager">カスタムノードとComfyUI Manager</a></li>
+ <li><a href="#a1111">AUTOMATIC1111との違い</a></li>
+ <li><a href="#error">よくあるエラーと対処</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
+
+ <h2 id="what">ComfyUIとは</h2>
+ <p>ComfyUIは、Stable Diffusionなどの画像生成モデルを動かすためのオープンソースのツールです。モデルの読み込み、プロンプトの入力、画像の生成、保存といった処理を、それぞれ「ノード」と呼ばれる箱で表し、線でつないで1つの流れ（ワークフロー）を作ります。</p>
+ <p>ボタンや入力欄が並ぶ一般的な画面と違い、処理の順番がそのまま図になっているのが特徴です。最初はとっつきにくく見えますが、「どこで何をしているか」が目で追えるので、うまくいかないときに原因を探しやすいという利点があります。</p>
+ <p>開発元の公式サイト（comfy.org）では、自分のPCやサーバーで無料で動かせることが案内されています。対応OSは公式ドキュメント上、Windows・Linux・macOS（Apple Silicon）です。</p>
+ <p>Stable Diffusionそのものの仕組みやモデルの種類については、<a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド</a>で解説しています。この記事ではComfyUIの操作に絞って説明します。</p>
+
+ <h2 id="install">導入方法は3通り</h2>
+ <p>ComfyUIを使う方法は、大きく分けて「自分のPCに入れる」「Google Colabで動かす」「クラウドサービスを使う」の3つです。</p>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">方法</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">費用</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">手間</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている人</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ローカル（Windows/Mac）</td><td style="padding:10px;border:1px solid #e2e8f0;">無料（GPU付きPCが必要）</td><td style="padding:10px;border:1px solid #e2e8f0;">中</td><td style="padding:10px;border:1px solid #e2e8f0;">ゲーミングPCなどを持っている人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Google Colab</td><td style="padding:10px;border:1px solid #e2e8f0;">無料〜有料プラン</td><td style="padding:10px;border:1px solid #e2e8f0;">中〜高</td><td style="padding:10px;border:1px solid #e2e8f0;">ノートブックの操作に慣れている人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">クラウドサービス</td><td style="padding:10px;border:1px solid #e2e8f0;">月額制・従量制</td><td style="padding:10px;border:1px solid #e2e8f0;">低</td><td style="padding:10px;border:1px solid #e2e8f0;">PCのスペックに自信がない人</td></tr>
+ </table>
+
+ <h3>方法1. Windowsにインストールする</h3>
+ <p>Windowsでは、公式に次の2つの入れ方が用意されています。</p>
+ <p><strong>Comfy Desktop（おすすめ）</strong>：公式がいちばんに推しているインストーラー形式です。WindowsとmacOSに対応しており、ダウンロードしたインストーラーを実行するだけで導入できます。ComfyUI Manager（後述）も最初から入っています。</p>
+ <p><strong>ポータブル版</strong>：圧縮ファイルを解凍して、中のバッチファイルを起動するだけで使える形式です。Pythonが同梱されているので、別途インストールする必要がありません。手順は次のとおりです。</p>
+ <ol>
+ <li>GitHubの公式リポジトリから、自分のGPUに合ったパッケージをダウンロードする（NVIDIA用・AMD用・Intel用などに分かれています）</li>
+ <li>7-Zipで解凍する（拡張子が.7zのため、Windows標準機能では開けない場合があります）</li>
+ <li>NVIDIA製GPUなら<code>run_nvidia_gpu.bat</code>をダブルクリックする</li>
+ <li>自動でブラウザが開かない場合は、<code>http://127.0.0.1:8188</code> にアクセスする</li>
+ </ol>
+ <p>起動中に出る黒いコマンド画面は閉じないでください。閉じるとComfyUIも止まります。更新したいときは、解凍したフォルダ内の<code>update</code>フォルダにある<code>update_comfyui_stable.bat</code>（安定版に更新）を実行します。</p>
+ <p>PythonやPyTorchのバージョンを自分で管理したい人向けに手動インストールの方法もありますが、初心者はDesktopかポータブル版で十分です。どのGPUで快適に動くか、必要なVRAMはどのくらいかは使うモデルによって大きく変わります。VRAMが少ないPCで動かしたい場合は<a href="../articles/stable-diffusion-vram">Stable DiffusionのVRAM不足対策</a>も参考にしてください。</p>
+
+ <h3>方法2. Google Colabで動かす</h3>
+ <p>GPU付きPCがない場合、Google ColabでComfyUIを動かす方法もあります。ただ、配布されているColab用ノートブックの多くは有志が作ったもので、公式リポジトリでの提供状況は確認できませんでした（利用する場合は配布元を必ず確認してください）。</p>
+ <p>また、無料版のColabでは画像生成WebUIのような使い方が制限の対象になっており、途中で切断されたり、GPUが割り当てられなかったりすることがあります。「バックエンドを割り当てられませんでした」と表示された場合は、<a href="../articles/colab-backend-error">Colabのバックエンドエラーの原因と対処法</a>を見てください。毎回セットアップし直す手間もあるため、長く使うならローカルかクラウドサービスのほうが楽です。</p>
+
+ <h3>方法3. クラウドサービスで使う</h3>
+ <p>インストールせずにブラウザだけで使う方法です。開発元が提供する<strong>Comfy Cloud</strong>は、公式サイトで「インストール不要で、クラウドGPU上のワークフローをブラウザで実行できる」と案内されています。</p>
+ <p>国内サービスでは、GMOインターネットグループの<strong>ConoHa AI Canvas</strong>がComfyUIに対応しています。公式サイトでは「AUTOMATIC1111とComfyUIが利用できる」と案内されており、2025年3月から提供されています。日本語のサポートと円建ての請求で使えるのが利点です。</p>
+
+ <div class="cta-block-orange">
+ <div class="recommend-badge">PCを用意せずComfyUIを使いたい人向け</div>
+ <h3>ComfyUIをブラウザで使える「ConoHa AI Canvas」</h3>
+ <p>【PR】※広告を含みます。GPU付きPCや環境構築は不要で、ブラウザからComfyUIとAUTOMATIC1111を選んで使えます。エントリープランは月額1,100円（WebUI利用10時間込み）、超過分は6.6円/分です。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse btn-lg">【GPU不要】ブラウザだけでAI画像生成を始める →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※ 本リンクはアフィリエイトリンクです</div>
+ </div>
+ <p>登録からWebUIの起動までの流れは<a href="../articles/conoha-ai-canvas-howto">ConoHa AI Canvasの使い方</a>にまとめています。</p>
+
+ <h2 id="screen">画面の見方（ノードとワークフロー）</h2>
+ <p>ComfyUIを開くと、方眼紙のような広い背景（キャンバス）に、いくつもの箱が線でつながった画面が出てきます。この箱がノード、つながり全体がワークフローです。</p>
+ <h3>ノード</h3>
+ <p>ノードは1つの処理を担当する部品です。左側に入力、右側に出力の端子があり、出力を別のノードの入力につなぐことで処理が流れていきます。端子には「MODEL」「CLIP」「VAE」「LATENT」「IMAGE」などの種類があり、同じ種類どうしでないとつながりません。色分けもされているので、色を目印にすると迷いにくくなります。</p>
+ <h3>ワークフロー</h3>
+ <p>ノードをつないだ全体の流れのことです。ワークフローはファイルとして保存でき、他の人が作ったものを読み込んで使うこともできます。ComfyUIの使い方を覚えるというのは、半分くらいは「ワークフローの扱い方を覚える」ことだと考えてよいでしょう。</p>
+ <h3>基本の操作</h3>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">やりたいこと</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">操作（Windows）</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ノードを追加する</td><td style="padding:10px;border:1px solid #e2e8f0;">キャンバスの空いている場所をダブルクリックして検索</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">画像を生成する</td><td style="padding:10px;border:1px solid #e2e8f0;">Runボタン、またはCtrl + Enter</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ワークフローを保存する</td><td style="padding:10px;border:1px solid #e2e8f0;">Ctrl + S</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ワークフローを開く</td><td style="padding:10px;border:1px solid #e2e8f0;">Ctrl + O</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">全体を画面に収める</td><td style="padding:10px;border:1px solid #e2e8f0;">.（ピリオド）キー</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ノードを一時的に無効にする</td><td style="padding:10px;border:1px solid #e2e8f0;">Ctrl + B（バイパス）</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">選んだノードを削除する</td><td style="padding:10px;border:1px solid #e2e8f0;">Delete または Backspace</td></tr>
+ </table>
+ <p>Macでは Ctrl の代わりに Cmd を使います。画面の表示は更新で変わることがあるため、ボタンの位置が違う場合は公式ドキュメントのショートカット一覧を確認してください。なお公式ドキュメントでは、ブラウザはGoogle Chromeの新しいバージョンが推奨されています。</p>
+
+ <h2 id="first">最初の1枚を生成する手順</h2>
+ <p>公式ドキュメントのチュートリアルに沿って、もっとも基本的なテキストから画像を作る流れを説明します。</p>
+ <h3>手順1. モデルを用意する</h3>
+ <p>画像生成にはモデル（チェックポイント）が必要です。公式チュートリアルでは、Hugging Faceで配布されているStable Diffusion 1.5系のモデル（<code>v1-5-pruned-emaonly-fp16.safetensors</code>）を例にしています。ダウンロードしたファイルを、ポータブル版なら<code>ComfyUI\models\checkpoints</code>フォルダに入れます。ComfyUIを開いたままなら、<code>R</code>キーで読み込み直せます。</p>
+ <p>モデルにはそれぞれライセンスがあり、商用利用できるかどうかも異なります。使う前に配布ページで確認してください。</p>
+
+ <h3>手順2. ノードを並べてつなぐ</h3>
+ <p>テキストから画像を作る基本形は、次の6種類・7個のノードでできています。</p>
+ <ol>
+ <li><strong>Load Checkpoint</strong>：モデルを読み込む。MODEL・CLIP・VAEの3つを出力する</li>
+ <li><strong>CLIP Text Encode (Prompt)</strong>：2つ置き、1つにポジティブプロンプト（描いてほしい内容）、もう1つにネガティブプロンプト（避けたい内容）を入力する</li>
+ <li><strong>Empty Latent Image</strong>：画像サイズを決める。SD1.5系なら幅・高さとも512から始める</li>
+ <li><strong>KSampler</strong>：実際にノイズから画像を作る中心のノード。モデル、2つのプロンプト、Empty Latent Imageをつなぐ</li>
+ <li><strong>VAE Decode</strong>：KSamplerの結果を、目に見える画像に変換する</li>
+ <li><strong>Save Image</strong>：画像を表示して保存する</li>
+ </ol>
+ <p>新しいバージョンではテンプレートとして基本のワークフローが用意されていることも多いので、自分で並べる前にテンプレートを探してみると早いです。</p>
+
+ <h3>手順3. 実行して保存先を確認する</h3>
+ <p>Runボタン（またはCtrl + Enter）で生成が始まります。完成した画像はSave Imageノードに表示され、ポータブル版や手動インストールなら<code>ComfyUI/output</code>フォルダに<code>ComfyUI_00001_.png</code>のような名前で保存されます。</p>
+ <p>思った絵にならないときは、まずプロンプトを書き換え、次にKSamplerの設定（ステップ数やCFGなど）を少しずつ変えてみてください。一度に複数の値を変えると、何が効いたのかわからなくなります。</p>
+
+ <h2 id="workflow">ワークフローの読み込みと保存</h2>
+ <p>ComfyUIの便利なところは、ワークフローを丸ごと保存・共有できる点です。</p>
+ <h3>保存する</h3>
+ <p>Ctrl + Sでワークフローを保存できます。ワークフローはJSON形式のファイルとして扱われ、メニューから書き出してバックアップしておくこともできます。</p>
+ <h3>読み込む</h3>
+ <p>ComfyUIで作った画像には、それを生成したワークフローの情報が埋め込まれています。その画像をキャンバスにドラッグ＆ドロップするだけで、シード値も含めて同じワークフローが復元されます。公式ドキュメントによれば、画像だけでなく動画・音声・3Dファイルでも同様です。JSONファイルも同じようにドラッグ＆ドロップかCtrl + Oで開けます。</p>
+ <p>ネットで配布されているワークフローを使う場合は、ほぼ必ず「足りないモデル」と「足りないカスタムノード」が出てきます。モデルは読み込み時に表示される案内（View details）からダウンロードできることがあり、表示されない場合はファイル名を頼りに配布元から入手して、指定のフォルダに入れます。カスタムノードは次のComfyUI Managerで補います。</p>
+
+ <h2 id="manager">カスタムノードとComfyUI Manager</h2>
+ <p>ComfyUIには最初から入っている標準ノードのほかに、有志が作った「カスタムノード」があります。高画質化、顔の修正、動画生成など、標準にない機能を足せるのが魅力です。</p>
+ <p>カスタムノードの導入や更新に使うのが<strong>ComfyUI Manager</strong>です。主な機能は次のとおりです。</p>
+ <ul>
+ <li>カスタムノードの検索・インストール・更新</li>
+ <li>読み込んだワークフローで<strong>足りないノードを検出してまとめて入れる</strong>機能</li>
+ </ul>
+ <h3>有効にする方法</h3>
+ <p><strong>Comfy Desktop</strong>では最初から有効になっているので、追加の作業は不要です。<strong>ポータブル版</strong>では、公式ドキュメントによると次の2段階が必要です。</p>
+ <ol>
+ <li>ポータブル版のフォルダで <code>.\python_embeded\python.exe -m pip install -r ComfyUI\manager_requirements.txt</code> を実行して必要なものを入れる</li>
+ <li>起動オプションに <code>--enable-manager</code> を付けてComfyUIを起動する</li>
+ </ol>
+ <p>入れ方は時期によって変わってきているため、うまくいかない場合は公式ドキュメントの最新の手順を確認してください。</p>
+ <h3>カスタムノードを入れるときの注意</h3>
+ <p>カスタムノードは第三者が作ったプログラムで、PC上で実行されます。むやみに入れず、利用者が多く更新が続いているものを選ぶのが安全です。ComfyUI Managerにはインストールできるノードの範囲を決めるセキュリティレベルの設定があり、公式は「Standard」を推奨しています。また、ノードを入れすぎると起動が遅くなったり、更新時に動かなくなったりする原因にもなります。</p>
+
+ <h2 id="a1111">AUTOMATIC1111との違い</h2>
+ <p>Stable Diffusionを動かすツールとして、ComfyUIと並んでよく名前が挙がるのがAUTOMATIC1111（Stable Diffusion WebUI）です。両者の違いをまとめると次のようになります。</p>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">項目</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">ComfyUI</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">AUTOMATIC1111</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">画面</td><td style="padding:10px;border:1px solid #e2e8f0;">ノードを線でつなぐ</td><td style="padding:10px;border:1px solid #e2e8f0;">タブと入力欄が並ぶフォーム型</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">最初の1枚までの分かりやすさ</td><td style="padding:10px;border:1px solid #e2e8f0;">慣れが必要</td><td style="padding:10px;border:1px solid #e2e8f0;">入力して生成ボタンを押すだけ</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">処理の自由度</td><td style="padding:10px;border:1px solid #e2e8f0;">高い（処理を自由に組み替えられる）</td><td style="padding:10px;border:1px solid #e2e8f0;">拡張機能で追加</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">設定の共有・再現</td><td style="padding:10px;border:1px solid #e2e8f0;">画像やJSONでワークフローごと共有できる</td><td style="padding:10px;border:1px solid #e2e8f0;">生成設定の情報を画像から読み取れる</td></tr>
+ </table>
+ <p>「とにかく1枚作ってみたい」ならAUTOMATIC1111のほうが迷いません。一方、「配布されているワークフローをそのまま使いたい」「新しいモデルや動画生成も試したい」という人にはComfyUIが向いています。ConoHa AI Canvasのように両方を選べるサービスなら、最初はAUTOMATIC1111で慣れて、あとからComfyUIに移るという進め方もできます。</p>
+
+ <h2 id="error">よくあるエラーと対処</h2>
+ <h3>「Required input missing」と出る</h3>
+ <p>どこかのノードの入力がつながっていないときに出ます。メッセージに表示された入力名を確認し、該当するノードに線をつないでから再実行してください。全体が見えないときは.（ピリオド）キーで画面に収めると探しやすくなります。</p>
+ <h3>モデルが選べない・見つからない</h3>
+ <p>Load Checkpointでモデルが選べない場合、ファイルを置いたフォルダが違うことがほとんどです。チェックポイントは<code>models/checkpoints</code>、VAEは<code>models/vae</code>、LoRAは<code>models/loras</code>に入れます。置いたあとは<code>R</code>キーかブラウザの再読み込みで反映させます。</p>
+ <h3>読み込んだワークフローで「ノードが見つからない」と出る</h3>
+ <p>そのワークフローが使っているカスタムノードが入っていない状態です。ComfyUI Managerの「足りないノードを入れる」機能でまとめて入れ、ComfyUIを再起動してください。</p>
+ <h3>メモリ不足（out of memory）で止まる</h3>
+ <p>GPUのVRAMが足りないときに出ます。まずは画像サイズを小さくする、一度に生成する枚数（batch_size）を1にする、軽いモデルに変えるといった対処を試してください。原因と対策の詳細は<a href="../articles/stable-diffusion-vram">VRAM不足の対処法</a>で解説しています。</p>
+ <h3>GPUがないのに起動したい</h3>
+ <p>公式ドキュメントでは、<code>--cpu</code>オプション（ポータブル版なら<code>advanced</code>フォルダの<code>run_cpu.bat</code>）でCPUだけで動かせると案内されています。ただし生成はかなり遅くなるため、試しに動かす程度と考えてください。</p>
+ <h3>更新したら動かなくなった</h3>
+ <p>ComfyUI本体やカスタムノードの更新で、組み合わせが合わなくなることがあります。ポータブル版では最新の開発版ではなく<code>update_comfyui_stable.bat</code>で安定版に更新するのが無難です。手動インストールの場合、公式ドキュメントではPython 3.12〜3.14が推奨されているので、バージョンも確認してください。</p>
+
+ <p>エラー対応に時間を取られるのが嫌なら、環境の管理をサービス側に任せる方法もあります。</p>
+ <div class="cta-block-orange">
+ <div class="recommend-badge">環境構築で詰まった人向け</div>
+ <h3>インストール不要でComfyUIを使う「ConoHa AI Canvas」</h3>
+ <p>【PR】※広告を含みます。ブラウザからComfyUIが使える国内サービス。エントリープランは月額1,100円で10時間分のWebUI利用込み、生成枚数の制限はありません。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse btn-lg">ConoHa AI Canvasの料金を見る →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※ 本リンクはアフィリエイトリンクです</div>
+ </div>
+ <p>料金はWebUIを起動している時間で数えられるので、使わないときは停止するのを忘れないでください。料金の詳細は公式サイトで最新情報を確認してください。</p>
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. ComfyUIは無料で使えますか？</div><div class="faq-a">ComfyUI本体はオープンソースで、自分のPCやサーバーで動かす分には無料です。快適に動かすにはGPU付きのPCが必要で、PCを用意しない場合はComfy CloudやConoHa AI Canvasなどの有料サービスを使います。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. AUTOMATIC1111とどちらが初心者向けですか？</div><div class="faq-a">最初の1枚までの分かりやすさはAUTOMATIC1111が上です。ComfyUIは慣れが必要ですが、ワークフローを読み込んで使う分には初心者でも扱えます。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. GPUがないPCでも動きますか？</div><div class="faq-a">--cpuオプションでCPUだけでも動かせますが、生成はかなり遅くなります。GPUのないPCなら、ブラウザで使えるクラウドサービスのほうが現実的です。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Macでも使えますか？</div><div class="faq-a">公式ドキュメントではApple Silicon（Mシリーズ）のMacに対応しています。Comfy DesktopもmacOS版があります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 他の人が作ったワークフローはどうやって使いますか？</div><div class="faq-a">ComfyUIで生成された画像やJSONファイルをキャンバスにドラッグ＆ドロップすると読み込めます。足りないカスタムノードはComfyUI Managerで、足りないモデルは個別にダウンロードして補います。</div></div>
+
+ <div style="margin:32px 0;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:0.88em;">
+ <p style="margin:0 0 8px;"><strong>参考にした公式情報</strong>（2026年12月5日時点で確認）</p>
+ <ul style="margin:0;padding-left:20px;">
+ <li><a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="nofollow noopener">ComfyUI 公式GitHubリポジトリ</a></li>
+ <li><a href="https://www.comfy.org/" target="_blank" rel="nofollow noopener">Comfy 公式サイト（comfy.org）</a></li>
+ <li><a href="https://docs.comfy.org/installation/system_requirements" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：システム要件</a></li>
+ <li><a href="https://docs.comfy.org/installation/comfyui_portable_windows" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：Windowsポータブル版</a></li>
+ <li><a href="https://docs.comfy.org/get_started/first_generation" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：最初の画像生成</a></li>
+ <li><a href="https://docs.comfy.org/interface/shortcuts" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：ショートカット</a></li>
+ <li><a href="https://docs.comfy.org/manager/install" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：ComfyUI Managerの導入</a></li>
+ <li><a href="https://ai.conoha.jp/canvas/" target="_blank" rel="nofollow noopener">ConoHa AI Canvas 公式サイト</a></li>
+ <li><a href="https://internet.gmo/en/news/article/16/" target="_blank" rel="nofollow noopener">GMOインターネット：ConoHa AI CanvasのComfyUI提供開始のお知らせ</a></li>
+ </ul>
+ </div>
+
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド（ローカル・Colab・クラウド）</a></li>
+ <li><a href="../articles/stable-diffusion-vram">Stable DiffusionのVRAM不足対策</a></li>
+ <li><a href="../articles/colab-backend-error">Colab「バックエンドを割り当てられませんでした」の対処法</a></li>
+ <li><a href="../articles/conoha-ai-canvas-howto">ConoHa AI Canvasの使い方</a></li>
+ </ul>
+ </div>
+
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/stable-diffusion-guide">Stable Diffusion</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

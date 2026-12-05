@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み | AI navi</title>
+ <meta name="description" content="Google Colabの料金を公式ページで確認して整理。Colab Pro月1,179円・Pro+月5,767円・従量課金の違い、コンピューティングユニットの仕組み、無料版の制限、GPUの選び方、解約方法まで解説。">
+ <meta property="og:title" content="Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み">
+ <meta property="og:description" content="Google Colabの料金を公式ページで確認して整理。Colab Pro月1,179円・Pro+月5,767円・従量課金の違い、コンピューティングユニットの仕組み、無料版の制限、GPUの選び方、解約方法まで解説。">
+ <meta property="og:url" content="https://ai-navi.app/articles/colab-pro-pricing">
+ <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み">
+ <meta name="twitter:description" content="Google Colabの料金を公式ページで確認して整理。Colab Pro月1,179円・Pro+月5,767円・従量課金の違い、コンピューティングユニットの仕組み、無料版の制限、GPUの選び方、解約方法まで解説。">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/colab-pro-pricing">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み",
+    "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
+    "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
+  }
+</script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"画像生成AI","item":"https://ai-navi.app/articles/stable-diffusion-guide"},{"@type":"ListItem","position":3,"name":"Google Colab Proの料金","item":"https://ai-navi.app/articles/colab-pro-pricing"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"Colab Proの料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"2026年12月時点の公式料金ページでは、Colab Proが月額1,179円、Colab Pro+が月額5,767円と表示されています。Pay As You Goは100コンピューティングユニットが1,179円、500ユニットが5,767円です。料金は改定されることがあるため、申し込み前に公式ページを確認してください。"}},
+ {"@type":"Question","name":"コンピューティングユニットに有効期限はありますか？","acceptedAnswer":{"@type":"Answer","text":"あります。公式FAQによると、コンピューティングユニットの有効期限は90日間です。購入・付与されたユニットは、法律で定められた場合を除き払い戻しや譲渡はできません。"}},
+ {"@type":"Question","name":"ユニットを使い切るとどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"ユニットがゼロになっても、料金を払っていないユーザーと同じ範囲でColabは使い続けられます。ただしGPUなどの割り当ては無料版と同じく大きく制限されます。必要ならPay As You Goで追加購入できます。"}},
+ {"@type":"Question","name":"Colab Proはいつでも解約できますか？","acceptedAnswer":{"@type":"Answer","text":"できます。Googleお支払いセンターの「サブスクリプションとサービス」から解約します。解約後も、最後の支払いから1か月間はColab Proの特典を使えます。"}},
+ {"@type":"Question","name":"Stable Diffusionを動かすためにColab Proを契約するべきですか？","acceptedAnswer":{"@type":"Answer","text":"ノートブックを自分で書き換えて使いたいならColab Proも選択肢です。WebUIで画像を作ることだけが目的なら、ユニットの残量管理や環境構築が不要な、ブラウザで使える画像生成サービスのほうが手間は少なくなります。"}}
+ ]}
+ </script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/stable-diffusion-guide">画像生成AI</a> &gt; Google Colab Proの料金
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み</h1>
+
+ <div class="article-meta">
+ <span>2026年12月5日</span>
+ <span>約6,000字</span>
+ </div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。記事内のリンクからサービスに申し込むと、当サイトに報酬が発生する場合があります。</div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="article-hero-img">
+ <img width="640" height="427" src="../images/photos/coding.jpg" alt="Google Colabの有料プランを比較するイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
+ </div>
+
+ <!-- 忍者AdMax 記事内広告 300x250 -->
+ <div style="text-align:center;margin:20px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <ul>
+ <li>2026年12月時点の公式料金は<strong>Colab Pro 月1,179円</strong>、<strong>Colab Pro+ 月5,767円</strong>。従量課金（Pay As You Go）は<strong>100ユニット1,179円・500ユニット5,767円</strong></li>
+ <li>有料プランの中身は「GPUを使うための<strong>コンピューティングユニット</strong>」。強いGPUほど速く減り、<strong>有効期限は90日</strong></li>
+ <li>まず試すなら、月額の縛りがない<strong>Pay As You Go</strong>か、1か月だけ<strong>Colab Pro</strong>で十分</li>
+ <li>Pro+が必要なのは、ブラウザを閉じても動かし続けたい（バックグラウンド実行）人や、毎月大量にGPUを使う人</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#plans">Google Colabの料金プラン一覧</a></li>
+ <li><a href="#units">コンピューティングユニットの仕組み</a></li>
+ <li><a href="#free-limit">無料版の制限</a></li>
+ <li><a href="#gpu">GPU（T4・L4・A100など）の選び方</a></li>
+ <li><a href="#who">Proにすべき人・不要な人</a></li>
+ <li><a href="#sd">Stable Diffusion目的の人の選択肢</a></li>
+ <li><a href="#cancel">解約・ダウングレードの方法</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
+
+ <h2 id="plans">Google Colabの料金プラン一覧</h2>
+ <p>Colabには無料版のほか、ユニットを買い切る<strong>Pay As You Go</strong>、月額制の<strong>Colab Pro</strong>と<strong>Colab Pro+</strong>、法人向けの<strong>Colab Enterprise</strong>があります。以下は<a href="https://colab.research.google.com/signup" target="_blank" rel="nofollow noopener">Colab公式の料金ページ</a>とFAQを2026年12月5日に確認した内容です（日本向け表示・円建て）。</p>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">プラン</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">料金</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">ユニット</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">主な違い</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;"><strong>無料版</strong></td><td style="padding:10px;border:1px solid #e2e8f0;">0円</td><td style="padding:10px;border:1px solid #e2e8f0;">なし</td><td style="padding:10px;border:1px solid #e2e8f0;">GPUの利用は大きく制限。ノートブックの実行は最長12時間</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;"><strong>Pay As You Go</strong></td><td style="padding:10px;border:1px solid #e2e8f0;">100ユニット 1,179円<br>500ユニット 5,767円</td><td style="padding:10px;border:1px solid #e2e8f0;">購入した分</td><td style="padding:10px;border:1px solid #e2e8f0;">月額なし。使った分だけ。より速いGPUを選べる</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;"><strong>Colab Pro</strong></td><td style="padding:10px;border:1px solid #e2e8f0;">月1,179円</td><td style="padding:10px;border:1px solid #e2e8f0;">毎月100</td><td style="padding:10px;border:1px solid #e2e8f0;">より速いGPU、より多くのメモリ、ターミナル、Geminiの割り当て拡張</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;"><strong>Colab Pro+</strong></td><td style="padding:10px;border:1px solid #e2e8f0;">月5,767円</td><td style="padding:10px;border:1px solid #e2e8f0;">毎月500（※）</td><td style="padding:10px;border:1px solid #e2e8f0;">Proの内容に加え、プレミアムGPUへの優先アップグレード、最大24時間のバックグラウンド実行</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;"><strong>Colab Enterprise</strong></td><td style="padding:10px;border:1px solid #e2e8f0;">Google Cloudの従量課金</td><td style="padding:10px;border:1px solid #e2e8f0;">ー</td><td style="padding:10px;border:1px solid #e2e8f0;">Google Cloudの製品。BigQueryやVertex AIと連携、Colab側の利用上限なしで使いたい組織向け</td></tr>
+ </table>
+ <p style="font-size:0.88em;color:#64748b;">※料金は公式ページの表示額。税の扱いは申し込み画面で確認してください。料金・ユニット数は改定されることがあります。Enterpriseの料金はGoogle Cloudの料金体系で決まるため、本記事では金額を載せていません。</p>
+
+ <p>表を見ると気づくとおり、Colab Proの月額とPay As You Goの100ユニットは同じ1,179円、Pro+と500ユニットも同じ5,767円です。<strong>Pro+の付与数が500ユニットなら、ユニットの量だけで見れば月額プランと買い切りは同じ値段</strong>です。差は「ユニット以外に付いてくるもの」と「毎月自動で払うかどうか」にあります。</p>
+ <ul>
+ <li><strong>Pay As You Go</strong>：使いたいときだけ買う。毎月の課金はない</li>
+ <li><strong>Colab Pro</strong>：毎月100ユニットが自動で付与。ハイメモリのマシンやターミナルが使える</li>
+ <li><strong>Colab Pro+</strong>：毎月500ユニット（※公式ページの表記から読み取った値。Proの「100ユニット/月」と違いPro+単体の付与数ははっきり書かれていないため、申込画面で確認してください）。ブラウザを閉じても最大24時間実行し続けるバックグラウンド実行が付く</li>
+ </ul>
+ <p>なお、Googleの「Google AIプラン」にもColabのコンピューティング特典が含まれるようになっています。すでにGoogle AIプランを契約している人がColab Proを申し込もうとすると、公式ページに「重複請求を避けるためColab Proの解約をおすすめします」という趣旨の案内が出ます。申し込む前に、自分のGoogleアカウントで契約中のプランを確認しておくと無駄な二重払いを避けられます。</p>
+
+ <h2 id="units">コンピューティングユニットの仕組み</h2>
+ <p>有料プランを理解するうえでいちばん大事なのがコンピューティングユニットです。公式FAQの説明をまとめると、次のようになります。</p>
+ <ul>
+ <li>ユニットを使うと、高性能なGoogle CloudのVM上でノートブックを実行できる</li>
+ <li>どれだけ使えるかは、VMの構成と、<strong>GPUやTPUなどのアクセラレータを使うかどうか</strong>で変わる</li>
+ <li><strong>有効期限は90日間</strong>。払い戻しや譲渡はできない（法律で定められた場合を除く）</li>
+ <li>残量は<strong>リソースモニター</strong>で確認できる。少なくなるとColabが通知してくれる</li>
+ <li>ゼロになっても、無料ユーザーと同じ範囲でColabは使える</li>
+ </ul>
+
+ <h3>何時間使えるかは「選んだGPU次第」</h3>
+ <p>よく聞かれるのが「100ユニットで何時間GPUを使えるのか」ですが、Googleはこれを一覧で公表していません。消費ペースはGPUの種類やハイメモリ設定などで変わり、時期によっても変動します。ネット上に「T4なら○時間」といった数字が出回っていますが、古い情報も混じっているため、そのまま当てにするのは危険です。</p>
+ <p>現実的なのは、<strong>自分の使い方で実際に測る</strong>方法です。</p>
+ <ol>
+ <li>ランタイムを接続する前に、リソースモニターでユニット残量をメモする</li>
+ <li>いつもの処理を1時間ほど動かす</li>
+ <li>残量の減り方を見て、「1時間あたり何ユニット減るか」を出す</li>
+ <li>100ユニット（Pro）や500ユニット（Pro+）を、その数字で割って月の利用可能時間を見積もる</li>
+ </ol>
+ <p>考え方としては、<strong>高性能なGPUほど1時間あたりの消費が大きく、CPUだけならほとんど減らない</strong>と覚えておけば判断を間違えにくいです。A100のような上位GPUで長時間回すと、100ユニットは想像より早くなくなります。</p>
+
+ <h3>ユニットを無駄にしないコツ</h3>
+ <ul>
+ <li><strong>作業が終わったらランタイムを切断する</strong>：接続したままにすると、何もしていなくても消費が続く</li>
+ <li><strong>コードの修正やデータ準備はCPUで</strong>：GPUが必要な処理だけGPUランタイムで実行する</li>
+ <li><strong>90日以内に使い切れる量だけ買う</strong>：500ユニットを買っても使い切れなければ失効する</li>
+ <li><strong>結果はGoogleドライブに保存</strong>：切断されたときに最初からやり直す無駄を防ぐ</li>
+ </ul>
+ <p>公式FAQでも「作業が終わったらタブを閉じるかランタイムから切断し、不要なGPUを使わないように」と案内されています。</p>
+
+ <h2 id="free-limit">無料版の制限</h2>
+ <p>無料版でもPythonの学習や軽い機械学習なら十分に使えます。ただし、GPUについては公式に「大幅に制限されている」と書かれています。公式FAQで確認できる主な制限は次のとおりです。</p>
+ <ul>
+ <li><strong>GPUの利用上限が有料版よりはるかに低い</strong>。上限の具体的な数値は非公開で、時期によって変わる</li>
+ <li><strong>ノートブックの実行は最長12時間</strong>（混雑状況や利用状況によってはもっと短い）</li>
+ <li><strong>放置するとタイムアウト</strong>する。ブラウザを閉じると実行は止まると考える</li>
+ <li><strong>メモリは標準構成</strong>。ハイメモリのマシンは有料ユーザー向け</li>
+ <li>ユニットを持たないセッションでは、SSHやリモートデスクトップ、<strong>ノートブックを介さずWeb UIを主に操作する使い方</strong>などが制限の対象</li>
+ </ul>
+ <p>最後の項目は、Stable Diffusion WebUIのような画像生成UIをColab上で動かす使い方に関係します。無料版で画像生成を回していて警告や切断が続く場合は、この制限に当たっている可能性があります。GPUが割り当てられないエラーそのものの対処法は<a href="../articles/colab-backend-error">Colab「バックエンドを割り当てられませんでした」の原因と対処法</a>にまとめているので、そちらを見てください。</p>
+
+ <h2 id="gpu">GPU（T4・L4・A100など）の選び方</h2>
+ <p>GPUはメニューの「ランタイム」→「ランタイムのタイプを変更」で選びます。公式FAQでは、選べるGPUの種類は「時間とともに変わる」とされており、具体的なラインナップは公表されていません。執筆時点の選択画面では、T4、L4、A100といったGPUが並ぶのが一般的ですが、表示される選択肢はアカウントの状態や時期によって違います。</p>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">GPU</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">位置づけ</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている用途</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">T4</td><td style="padding:10px;border:1px solid #e2e8f0;">標準的なGPU。無料版で割り当てられることが多い</td><td style="padding:10px;border:1px solid #e2e8f0;">学習用のコード、小〜中規模モデルの推論、画像生成のお試し</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">L4</td><td style="padding:10px;border:1px solid #e2e8f0;">T4より新しい世代。主にユニットを使うときに選べる上位GPU</td><td style="padding:10px;border:1px solid #e2e8f0;">T4では待ち時間が長い推論や画像生成、ほどほどのファインチューニング</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">A100など上位GPU</td><td style="padding:10px;border:1px solid #e2e8f0;">最上位クラス。ユニットの消費も大きい</td><td style="padding:10px;border:1px solid #e2e8f0;">大きなモデルの学習、VRAMを大量に使う処理</td></tr>
+ </table>
+ <p style="font-size:0.88em;color:#64748b;">※1時間あたりのユニット消費量は公式に一覧化されておらず、変動します。上の表は用途の目安です。</p>
+
+ <p>選び方の基本は「<strong>まずT4で動くか試し、遅い・メモリが足りないときだけ上げる</strong>」です。いきなりA100を選ぶと、処理自体は速くてもユニットが一気に減ります。逆に、T4でVRAM不足のエラーが出る処理を何度も繰り返すのもユニットの無駄です。</p>
+ <p>画像生成でVRAMがどれくらい必要かは、モデルや解像度で大きく変わります。目安は<a href="../articles/stable-diffusion-vram">Stable DiffusionのVRAM不足の解決法</a>で整理しているので、GPU選びの参考にしてください。</p>
+
+ <h2 id="who">Proにすべき人・不要な人</h2>
+ <h3>Colab Proにする価値がある人</h3>
+ <ul>
+ <li>無料版のGPU上限に毎週のようにぶつかり、作業が止まっている</li>
+ <li>機械学習の授業や研究で、決まった期間だけGPUを安定して使いたい</li>
+ <li>ハイメモリのマシンやターミナルを使いたい</li>
+ <li>月に数十時間程度、T4〜L4クラスでモデルを動かす</li>
+ </ul>
+
+ <h3>Colab Pro+を検討する人</h3>
+ <ul>
+ <li>何時間もかかる学習を、ブラウザを閉じた状態で回し続けたい</li>
+ <li>上位GPUを長時間使い、毎月100ユニットでは明らかに足りない</li>
+ </ul>
+ <p>Pro+は月5,767円とProの約5倍です。ユニット量だけが目的なら、Proに加えて足りない月だけPay As You Goで買い足すほうが安く済む場合もあります。決め手になるのはバックグラウンド実行が必要かどうかです。</p>
+
+ <h3>有料プランが不要な人</h3>
+ <ul>
+ <li>Pythonの勉強やデータ分析が中心で、GPUをほとんど使わない</li>
+ <li>GPUを使うのは月に数回だけ（この場合はPay As You Goで十分）</li>
+ <li>NVIDIA製GPUを積んだPCを持っていて、ローカルで動かせる</li>
+ <li>やりたいことが「WebUIで画像を作る」だけ（次の章を参照）</li>
+ </ul>
+ <p>迷ったら、まずPay As You Goで100ユニットを買い、自分の使い方で何時間持つかを測ってから月額プランを考えるのが堅実です。</p>
+
+ <h2 id="sd">Stable Diffusion目的の人の選択肢</h2>
+ <p>Colab Proを調べている人の中には、Stable Diffusionで画像を作るためにGPU環境を探している人も少なくありません。Colabで画像生成をすること自体はできますが、ノートブックの準備、モデルのダウンロード、ユニット残量の管理、セッションが切れたときのやり直しといった手間がかかります。Colab上での具体的な手順は<a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド</a>で解説しています。</p>
+ <p>コードを書き換えて試すのが目的ならColabは便利ですが、<strong>WebUIで画像を作ることだけが目的</strong>なら、最初からStable Diffusion用に用意されたクラウドサービスを使うほうが早いです。その一つがGMOが運営する<strong>ConoHa AI Canvas</strong>で、ブラウザからStable Diffusion WebUIを起動して使えます。</p>
+
+ <div class="cta-block-orange">
+ <div class="recommend-badge">【PR】Colabの設定が面倒な人向け</div>
+ <h3>GPUなし・環境構築なしでStable Diffusionを使いたいなら</h3>
+ <p>月額1,100円で生成枚数無制限。高性能PCがなくてもブラウザだけでプロ級のAI画像が作れます。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse btn-lg">【月額1,100円〜】ConoHa AI Canvasを試す →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※広告を含みます（本リンクはアフィリエイトリンクです）</div>
+ </div>
+
+ <p>ConoHa AI Canvasの料金は「月額基本料金＋WebUI利用料金」の合算で、エントリープランは月額1,100円に10時間分のWebUI利用時間が含まれます。超過分は1分あたり6.6円です。数え方が「生成している時間」ではなく「WebUIを起動している時間」なので、使わないときは停止するのが前提になります。ColabとConoHa AI Canvasのどちらが合うかは、次のように考えると分かりやすいです。</p>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">比べるポイント</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">Colab Pro</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">ConoHa AI Canvas</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">料金</td><td style="padding:10px;border:1px solid #e2e8f0;">月1,179円（100ユニット）</td><td style="padding:10px;border:1px solid #e2e8f0;">月1,100円〜（エントリーはWebUI 10時間込み）</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">使える時間の数え方</td><td style="padding:10px;border:1px solid #e2e8f0;">GPUの種類でユニットの減り方が変わる</td><td style="padding:10px;border:1px solid #e2e8f0;">WebUIの起動時間</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">準備</td><td style="padding:10px;border:1px solid #e2e8f0;">ノートブックとモデルを自分で用意</td><td style="padding:10px;border:1px solid #e2e8f0;">ログインしてWebUIを起動</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">向いている人</td><td style="padding:10px;border:1px solid #e2e8f0;">Pythonで自由に処理を書きたい人</td><td style="padding:10px;border:1px solid #e2e8f0;">画像生成だけしたい人</td></tr>
+ </table>
+ <p>ConoHa AI Canvasのプランごとの違いは<a href="../articles/conoha-ai-canvas-pricing">ConoHa AI Canvasの料金プラン比較</a>で詳しく解説しています。</p>
+
+ <h2 id="cancel">解約・ダウングレードの方法</h2>
+ <p>Colab ProとPro+の解約は、Colabの画面ではなく<strong>Googleお支払いセンター</strong>で行います。公式の案内に沿った手順は次のとおりです。</p>
+ <ol>
+ <li>契約しているGoogleアカウントでログインしているか確認する（別アカウントだと契約が表示されない）</li>
+ <li>Googleお支払いセンターを開き、「サブスクリプションとサービス」を選ぶ</li>
+ <li>Colab Pro（またはPro+）の項目を開き、解約の手続きをする</li>
+ </ol>
+ <p>解約しても、<strong>最後の支払いから1か月間は特典を使えます</strong>。月の途中で解約してもすぐ使えなくなるわけではありません。ただし、付与・購入済みのユニットは払い戻されません。</p>
+ <p>Pro+からProに下げたい場合、公式FAQでは「Pro+の定期購入をキャンセルしてから、Proを定期購入する」のが唯一の方法とされています。また、Proを解約した月は、最後の支払いから1か月間Pro+に登録し直せないという案内もあります。プランを切り替えるときはタイミングに気をつけてください。</p>
+ <p>会社や学校のGoogle Workspaceアカウントで契約している場合は、自分では変更できません。Workspaceの管理者に連絡する必要があります。</p>
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. Colab Proの料金はいくらですか？</div><div class="faq-a">2026年12月時点の公式料金ページでは、Colab Proが月額1,179円、Pro+が月額5,767円です。Pay As You Goは100ユニット1,179円、500ユニット5,767円です。改定されることがあるので、申し込み前に公式ページを確認してください。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. コンピューティングユニットに有効期限はありますか？</div><div class="faq-a">あります。有効期限は90日間で、払い戻しや譲渡はできません（法律で定められた場合を除く）。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. ユニットを使い切るとどうなりますか？</div><div class="faq-a">無料ユーザーと同じ範囲でColabを使い続けられます。GPUの割り当ては無料版と同じく制限されるので、必要ならPay As You Goで買い足します。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Colab Proはいつでも解約できますか？</div><div class="faq-a">Googleお支払いセンターの「サブスクリプションとサービス」からいつでも解約できます。最後の支払いから1か月間は特典を使えます。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Stable Diffusionのために契約するべきですか？</div><div class="faq-a">ノートブックを自分でいじりたいならColab Proも選択肢です。WebUIで画像を作るだけなら、ConoHa AI Canvasのようなブラウザで使えるサービスのほうが準備の手間がかかりません。</div></div>
+
+ <div style="margin:32px 0;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:0.9em;">
+ <p style="margin:0 0 8px;"><strong>参考にした公式ページ（2026年12月5日確認）</strong></p>
+ <ul style="margin:0;">
+ <li><a href="https://colab.research.google.com/signup" target="_blank" rel="nofollow noopener">Colab 有料サービスの料金（Google Colab）</a></li>
+ <li><a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="nofollow noopener">Google Colab よくある質問（Google Research）</a></li>
+ </ul>
+ </div>
+
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="../articles/colab-backend-error">Colab「バックエンドを割り当てられませんでした」の原因と対処法</a></li>
+ <li><a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド（ローカル・Colab・クラウド）</a></li>
+ <li><a href="../articles/stable-diffusion-vram">Stable Diffusion VRAM不足の解決法</a></li>
+ <li><a href="../articles/conoha-ai-canvas-pricing">ConoHa AI Canvasの料金プラン比較</a></li>
+ </ul>
+ </div>
+
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/stable-diffusion-guide">Stable Diffusion</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

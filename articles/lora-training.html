@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点 | AI navi</title>
+ <meta name="description" content="Stable DiffusionのLoRAの作り方を入門者向けに解説。ローカルGPU・Colab・クラウドの環境選び、kohya_ssでの学習手順、画像枚数とタグ付け、学習率など設定の意味、過学習の見分け方、著作権の注意点まで。">
+ <meta property="og:title" content="LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点">
+ <meta property="og:description" content="Stable DiffusionのLoRAの作り方を入門者向けに解説。ローカルGPU・Colab・クラウドの環境選び、kohya_ssでの学習手順、画像枚数とタグ付け、学習率など設定の意味、過学習の見分け方、著作権の注意点まで。">
+ <meta property="og:url" content="https://ai-navi.app/articles/lora-training">
+ <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/lora-training">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点",
+    "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
+    "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
+  }
+</script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"画像生成AI","item":"https://ai-navi.app/articles/stable-diffusion-guide"},{"@type":"ListItem","position":3,"name":"LoRAの作り方","item":"https://ai-navi.app/articles/lora-training"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"LoRA学習に必要なVRAMはどのくらいですか？","acceptedAnswer":{"@type":"Answer","text":"sd-scriptsやkohya_ssの公式ページには最低VRAMの明記がありません。ベースモデル（SD1.5かSDXLか）、解像度、バッチサイズ、省メモリ設定で大きく変わります。VRAMが足りない場合は、勾配チェックポイントや混合精度、AdamW8bitなどの省メモリ設定を使う方法があります。"}},
+ {"@type":"Question","name":"学習用の画像は何枚あればいいですか？","acceptedAnswer":{"@type":"Answer","text":"決まった枚数はありません。ConoHa AI Canvasの公式ガイドでは、高品質な学習の場合20〜50枚程度が推奨されています。枚数よりも、角度・表情・背景にばらつきがあり、画質がそろっていることのほうが結果に影響します。"}},
+ {"@type":"Question","name":"無料のGoogle ColabでLoRA学習はできますか？","acceptedAnswer":{"@type":"Answer","text":"ノートブック上でsd-scriptsを実行する形なら動かせる場合がありますが、無料版はGPUの利用上限が非公開で、実行時間も最大12時間です。また無料版ではノートブックを経由せずWeb UIを主に操作する使い方が制限対象になっているため、kohya_ssのGUIを無料版で動かすのはおすすめしません。"}},
+ {"@type":"Question","name":"好きなイラストレーターの絵でLoRAを作ってもいいですか？","acceptedAnswer":{"@type":"Answer","text":"文化庁の「AIと著作権に関する考え方について」では、特定のクリエイターの少量の作品から、その創作的表現を出力させる目的で追加的な学習を行う場合は、著作権法30条の4が適用されない可能性があると整理されています。本人の許可がない作品での学習や、生成物の公開・販売は避けるのが無難です。"}},
+ {"@type":"Question","name":"作ったLoRAはどこに置けば使えますか？","acceptedAnswer":{"@type":"Answer","text":"AUTOMATIC1111系のWebUIではmodels/Loraフォルダに置き、プロンプトに<lora:ファイル名:強度>と書いて呼び出します。ComfyUIではmodels/lorasフォルダに置き、LoRAを読み込むノードを使います。学習に使ったのと同じ系統のベースモデルと組み合わせてください。"}}
+ ]}
+ </script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/stable-diffusion-guide">画像生成AI</a> &gt; LoRAの作り方
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点</h1>
+
+ <div class="article-meta">
+ <span>2026年12月5日</span>
+ <span>約9,000字</span>
+ </div>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="article-hero-img">
+ <img width="640" height="427" src="../images/photos/developer.jpg" alt="PCで画像生成AIの学習設定をするイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
+ </div>
+
+ <!-- 忍者AdMax 記事内広告 300x250 -->
+ <div style="text-align:center;margin:20px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <ul>
+ <li>LoRAは、ベースモデルに<strong>小さな追加データを学習させて</strong>特定のキャラや画風を出しやすくする仕組み。作業の中心は「画像集め」と「タグ付け」</li>
+ <li>学習ツールは<strong>kohya-ss/sd-scripts</strong>（コマンド）か、そのGUI版の<strong>kohya_ss</strong>が定番</li>
+ <li>環境は<strong>NVIDIA GPU付きPC</strong>、<strong>Google Colab</strong>、<strong>クラウドサービス</strong>の3択。無料版ColabはGPU上限とWeb UI制限があり、安定しない</li>
+ <li>学習率やエポック数に万能の正解はない。<strong>途中経過を保存して見比べる</strong>のが失敗しないコツ</li>
+ <li>他人の作品や実在の人物を無断で学習させるのは、著作権・肖像権の面でリスクが高い</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#what">LoRAとは何か</a></li>
+ <li><a href="#flow">LoRA作成の全体の流れ</a></li>
+ <li><a href="#env">学習環境の選び方（ローカル・Colab・クラウド）</a></li>
+ <li><a href="#tools">学習ツール：sd-scriptsとkohya_ss</a></li>
+ <li><a href="#dataset">学習用画像の準備とタグ付け</a></li>
+ <li><a href="#settings">主な設定項目の意味</a></li>
+ <li><a href="#steps">kohya_ssで学習する手順</a></li>
+ <li><a href="#use">作ったLoRAの使い方</a></li>
+ <li><a href="#trouble">よくある失敗と見直しポイント</a></li>
+ <li><a href="#rights">著作権・肖像権・規約の注意</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ <li><a href="#refs">参考にした公式情報</a></li>
+ </ol>
+ </div>
+
+ <h2 id="what">LoRAとは何か</h2>
+ <p>LoRA（Low-Rank Adaptation）は、Stable Diffusionなどの学習済みモデル（ベースモデル）を丸ごと作り直すのではなく、<strong>小さな層を追加してその部分だけを学習させる</strong>手法です。元のモデルには手を加えないので、出来上がるファイルはベースモデルよりずっと小さく、使うときだけ読み込めます。</p>
+ <p>LoRAでできることの例は次のとおりです。</p>
+ <ul>
+ <li>自分で描いたオリジナルキャラクターを、毎回同じ見た目で出す</li>
+ <li>自分の作品の画風やタッチに寄せる</li>
+ <li>商品・マスコットなど、特定の物体の形を覚えさせる</li>
+ <li>ブランドのビジュアルの雰囲気をそろえる</li>
+ </ul>
+ <p>Checkpoint（ベースモデル）を一から学習させるのに比べると、必要な画像も計算量もずっと少なく済みます。そのため個人でも作れる、というのがLoRAが広まった理由です。Stable Diffusion自体の導入方法は<a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド</a>を先に読んでおくとスムーズです。</p>
+
+ <h2 id="flow">LoRA作成の全体の流れ</h2>
+ <p>やることを先に並べておきます。設定画面の項目は多いですが、流れ自体はシンプルです。</p>
+ <ol>
+ <li><strong>目的を決める</strong>：キャラを覚えさせたいのか、画風なのか、物体なのか</li>
+ <li><strong>学習環境を用意する</strong>：GPU付きPC、Colab、クラウドのどれか</li>
+ <li><strong>学習ツールを入れる</strong>：sd-scriptsかkohya_ss</li>
+ <li><strong>画像を集めて整える</strong>：枚数をそろえ、トリミングや不要な画像の除外をする</li>
+ <li><strong>キャプション（タグ）を付ける</strong>：画像ごとに説明文のテキストファイルを作る</li>
+ <li><strong>設定を決めて学習する</strong>：ベースモデル、学習率、エポック数など</li>
+ <li><strong>途中経過を見比べて採用するファイルを選ぶ</strong></li>
+ <li><strong>WebUIなどで読み込んで使う</strong></li>
+ </ol>
+ <p>手間がかかるのは4と5です。ここを丁寧にやるかどうかで、設定をいじるより大きな差が出ます。</p>
+
+ <h2 id="env">学習環境の選び方（ローカル・Colab・クラウド）</h2>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">環境</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">良いところ</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">気をつける点</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ローカル（NVIDIA GPU付きPC）</td><td style="padding:10px;border:1px solid #e2e8f0;">時間制限なし。何度でも試せる</td><td style="padding:10px;border:1px solid #e2e8f0;">GPUの購入費。Python環境の構築が必要</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Google Colab</td><td style="padding:10px;border:1px solid #e2e8f0;">PCの性能に関係なく始められる</td><td style="padding:10px;border:1px solid #e2e8f0;">無料版はGPU上限が非公開・最大12時間。Web UI主体の利用は制限対象</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">クラウドサービス</td><td style="padding:10px;border:1px solid #e2e8f0;">学習環境が用意済みのものもある</td><td style="padding:10px;border:1px solid #e2e8f0;">月額や時間課金がかかる</td></tr>
+ </table>
+
+ <h3>ローカルPCで学習する</h3>
+ <p>sd-scriptsはWindowsとLinux（WSL2を含む）向けの手順が公式に書かれていて、NVIDIA製GPUとCUDA環境を前提にしています。README上ではPython 3.10系が推奨、PyTorchは2.6.0以降が必要とされています（2026年12月時点）。</p>
+ <p>必要なVRAMについて、sd-scriptsとkohya_ssの公式ページには「最低何GB」という明記がありません。ベースモデルがSD1.5かSDXLか、学習解像度、バッチサイズ、省メモリ設定の有無で大きく変わるためです。一般にSDXLの学習はSD1.5より多くのメモリを使います。生成の段階でVRAM不足が出ている環境なら、学習はさらに厳しいと考えてください。VRAM不足の対処は<a href="../articles/stable-diffusion-vram">Stable DiffusionのVRAM不足の解決法</a>にまとめています。</p>
+ <p>これからGPUを買う場合は、学習用途ではVRAM容量を重視して選ぶ人が多いです。価格と容量のバランスで候補に挙がりやすいのが16GB版のRTX 4060 Tiです。</p>
+ <p style="margin:12px 0;"><span style="font-size:0.8em;background:#f1f5f9;border-radius:4px;padding:2px 6px;margin-right:6px;">【PR】</span><a href="https://af.moshimo.com/af/c/click?a_id=5791251&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DRTX%2B4060%2BTi%2B16GB" rel="nofollow noopener sponsored" target="_blank">AmazonでRTX 4060 Ti 16GBの価格を見る</a></p>
+
+ <h3>Google Colabで学習する</h3>
+ <p>手元にGPUがなくても始められるのがColabです。ただし、Colabの公式FAQには次のような条件があります。</p>
+ <ul>
+ <li>GPUの利用上限は公開されておらず、時期や使い方で変わる</li>
+ <li>無料版のノートブックの実行時間は最大12時間（空き状況や利用状況によってはもっと短い）</li>
+ <li>無料版（またはコンピューティングユニット残高がない有料版）では、<strong>ノートブックを経由せずにWeb UIを主に操作する使い方</strong>が制限対象で、予告なく停止されることがある</li>
+ </ul>
+ <p>kohya_ssのGUIをColabで立ち上げる使い方は、この「Web UIを主に操作する」に当たりやすいので、無料版では向いていません。ノートブックのセルからsd-scriptsのコマンドを実行する形なら動かせる場合がありますが、学習の途中でGPUの上限に達して止まることもあります。出力先はGoogleドライブにしておき、エポックごとにファイルを保存しておくと途中で切れても無駄になりません。GPUが割り当てられないときの対処は<a href="../articles/colab-backend-error">Colab「バックエンドを割り当てられませんでした」の対処法</a>を参照してください。</p>
+ <p>なお、kohya_ssのREADMEで紹介されているColab用ノートブックは、作者本人ではなく第三者が管理しているものです。</p>
+
+ <h3>クラウドサービスで学習する</h3>
+ <p>GPUを買わず、Colabの制限も避けたいなら、学習環境が最初から入っているクラウドサービスが選択肢になります。たとえばConoHa AI Canvasは、公式サイトでLoRA学習を機能として案内しており、ブラウザからKohya SSのWebUIを使えます。ただし<strong>LoRA学習はスタンダード/アドバンスプラン限定</strong>で、エントリープランでは使えません（2026年12月時点の公式表示）。</p>
+ <p>公式ガイドによると、学習したLoRAの出力先を<code>/data/models/Lora</code>に設定すれば、同じ環境のStable Diffusion WebUIからそのまま読み込めます。学習から画像生成までを1つのサービスで完結できるのが利点です。WebUIの起動方法や料金プランの詳細は<a href="../articles/conoha-ai-canvas-howto">ConoHa AI Canvasの使い方</a>で解説しています。</p>
+
+ <div class="cta-block-orange">
+ <div class="recommend-badge">【PR】GPUを持っていない人向け</div>
+ <h3>ブラウザでLoRA学習から画像生成まで「ConoHa AI Canvas」</h3>
+ <p>ブラウザだけでStable Diffusion WebUIが使えるGMOのサービス。スタンダード/アドバンスプランではKohya SSによるLoRA学習にも対応しています。料金プランは公式サイトで確認できます。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse btn-lg">ConoHa AI Canvasの料金を見る →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※広告を含みます。本リンクはアフィリエイトリンクです</div>
+ </div>
+
+ <h2 id="tools">学習ツール：sd-scriptsとkohya_ss</h2>
+ <h3>kohya-ss/sd-scripts</h3>
+ <p>LoRA学習で最も広く使われているのが、kohya-ss氏が公開している<strong>sd-scripts</strong>です。LoRA学習のほか、DreamBooth・ファインチューニング、Textual Inversion、モデル変換、画像のタグ付け、LoRAのマージなどのスクリプトがまとまっています。対応モデルはSD1.x/2.x、SDXL、SD3/SD3.5、FLUX.1などです。</p>
+ <p>操作はすべてコマンドラインで、LoRA学習には<code>train_network.py</code>を使います。導入の流れは、リポジトリを取得→Pythonの仮想環境を作る→PyTorchを入れる→<code>requirements.txt</code>で依存パッケージを入れる→<code>accelerate config</code>で実行設定、という順番です。PyTorchは<code>requirements.txt</code>に含まれていないので、別に入れる必要があります。</p>
+
+ <h3>bmaltais/kohya_ss（GUI版）</h3>
+ <p>コマンドに慣れていない人向けなのが<strong>kohya_ss</strong>です。sd-scriptsをGradio製の画面から操作できるようにしたもので、画面で設定した内容をsd-scripts用のコマンドに変換して実行します。LoRAのほか、LoHa・LoKr、DreamBooth、ファインチューニングなどにも対応し、WD14 taggerによる自動タグ付けの機能も入っています。</p>
+ <p>インストールはWindows・Linux向けにuvとpipの2通りの手順があり、公式は先にuvを試し、うまくいかなければpipを使うよう案内しています。Docker版も用意されています。</p>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">ツール</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">操作方法</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている人</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">sd-scripts</td><td style="padding:10px;border:1px solid #e2e8f0;">コマンドライン＋設定ファイル</td><td style="padding:10px;border:1px solid #e2e8f0;">Pythonに慣れている人、Colabで動かしたい人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">kohya_ss</td><td style="padding:10px;border:1px solid #e2e8f0;">ブラウザのGUI</td><td style="padding:10px;border:1px solid #e2e8f0;">初めて学習する人、ローカルPCで使う人</td></tr>
+ </table>
+
+ <h2 id="dataset">学習用画像の準備とタグ付け</h2>
+ <h3>枚数の考え方</h3>
+ <p>「何枚必要か」に公式の決まりはありません。参考になる数字として、ConoHa AI Canvasの公式ガイドでは<strong>高品質な学習の場合20〜50枚程度</strong>が推奨されています。</p>
+ <p>枚数より大事なのは中身です。</p>
+ <ul>
+ <li><strong>ばらつきを持たせる</strong>：同じ角度・同じ表情ばかりだと、その構図しか出なくなる。正面・横・上半身・全身などを混ぜる</li>
+ <li><strong>画質をそろえる</strong>：ぼやけた画像、極端に小さい画像、圧縮ノイズの強い画像は外す</li>
+ <li><strong>余計なものを減らす</strong>：覚えさせたい対象以外が大きく写っている画像はトリミングする</li>
+ <li><strong>似た画像を入れすぎない</strong>：連写のようなほぼ同じ画像が多いと、その画像に引っ張られやすい</li>
+ </ul>
+
+ <h3>キャプション（タグ）を付ける</h3>
+ <p>画像ごとに、同じファイル名のテキストファイル（例：<code>001.png</code>なら<code>001.txt</code>）を作り、その画像の説明を書きます。イラスト系のモデルでは<code>1girl, short hair, smile, outdoors</code>のようにカンマ区切りのタグで書くのが一般的です。</p>
+ <p>手作業で全部書くのは大変なので、kohya_ssのユーティリティにある自動タグ付け（WD14 tagger）で下書きを作り、あとから手直しする流れが一般的です。ConoHa AI Canvasの公式ガイドでは、タグ付けのしきい値として0.35（Threshold）と0.85（キャラクターしきい値）が推奨値として挙げられています。</p>
+ <p>タグ付けで押さえておきたい考え方は次の2つです。</p>
+ <ul>
+ <li><strong>トリガーワードを決める</strong>：<code>mychara</code>のような、既存の単語と重ならない語を全キャプションの先頭に入れておくと、使うときにその語で呼び出しやすくなる</li>
+ <li><strong>覚えさせたい特徴はタグから外す、変えたい要素はタグに書く</strong>：たとえば髪色を毎回固定したいなら髪色のタグを消してトリガーワードに覚えさせる。服装を変えたいなら服装のタグは残しておく。タグに書いた要素は「プロンプトで変えられる部分」として扱われやすくなる</li>
+ </ul>
+ <p>タグを大量に付けすぎると、何を覚えさせたいのかがぼやけることがあります。最初は少なめにして、結果を見ながら調整するほうが原因を追いやすいです。</p>
+
+ <h3>フォルダの構成</h3>
+ <p>kohya_ssでは、画像フォルダの名前を<code>10_mychara</code>のように「繰り返し回数_名前」にする方式がよく使われます（ConoHa AI Canvasの公式ガイドの例も<code>10_image</code>です）。学習設定の「画像フォルダ」には、このフォルダそのものではなく<strong>1つ上の親フォルダ</strong>を指定する点に注意してください。</p>
+ <p>一方、sd-scriptsで設定ファイル（TOML）を使う場合は、フォルダ名で繰り返し回数は決まらず、<code>num_repeats</code>で明示的に指定します。</p>
+
+ <h2 id="settings">主な設定項目の意味</h2>
+ <p>設定項目の「おすすめ値」はベースモデル、画像の枚数、目的によって変わるため、ここでは意味だけを説明します。最初はツールの初期値やプリセットで1回回し、結果を見て1項目ずつ変えるのが確実です。</p>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">項目</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">意味</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ベースモデル</td><td style="padding:10px;border:1px solid #e2e8f0;">LoRAを乗せる土台のモデル。SD1.5で学習したLoRAはSD1.5系、SDXLで学習したものはSDXL系で使う</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">network_dim（ランク）</td><td style="padding:10px;border:1px solid #e2e8f0;">LoRAの表現力の大きさ。大きいほど細かく覚えられるが、ファイルサイズと計算量が増える。公式ドキュメントでは4〜128程度がよく使われると説明</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">network_alpha</td><td style="padding:10px;border:1px solid #e2e8f0;">学習の効き具合（実質的な学習率）を調整する値。dimとの組み合わせで効果が変わる</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">学習率（learning_rate）</td><td style="padding:10px;border:1px solid #e2e8f0;">1回の更新でどれだけ大きく変えるか。高すぎると崩れやすく、低すぎると覚えない</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">unet_lr / text_encoder_lr</td><td style="padding:10px;border:1px solid #e2e8f0;">画像側（U-Net）と文字側（テキストエンコーダー）で学習率を分ける設定。公式ではテキストエンコーダー側を小さめにすることが推奨されている</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">繰り返し回数（num_repeats）</td><td style="padding:10px;border:1px solid #e2e8f0;">1エポックの中で同じ画像を何回使うか</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">エポック数 / ステップ数</td><td style="padding:10px;border:1px solid #e2e8f0;">学習全体の長さ。エポック数を指定した場合はステップ数より優先される</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">バッチサイズ</td><td style="padding:10px;border:1px solid #e2e8f0;">一度に処理する画像の枚数。大きいほど速いがVRAMを多く使う</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">解像度 / バケット</td><td style="padding:10px;border:1px solid #e2e8f0;">学習する画像サイズ。バケットを使うと縦長・横長の画像を比率ごとにまとめて扱える</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">オプティマイザ</td><td style="padding:10px;border:1px solid #e2e8f0;">学習の進め方のアルゴリズム。AdamW8bitはメモリ効率がよく広く使われている</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">mixed_precision</td><td style="padding:10px;border:1px solid #e2e8f0;">fp16やbf16を指定すると、対応GPUでは速度が上がりメモリ使用量が減る</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">gradient_checkpointing</td><td style="padding:10px;border:1px solid #e2e8f0;">メモリ使用量を大きく減らす代わりに、学習が少し遅くなる</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">save_every_n_epochs</td><td style="padding:10px;border:1px solid #e2e8f0;">何エポックごとに途中のLoRAを保存するか。指定しないと最後の1つしか残らない</td></tr>
+ </table>
+ <p>学習の長さは、おおよそ「画像枚数 × 繰り返し回数 × エポック数 ÷ バッチサイズ」のステップ数になります。たとえば画像20枚・繰り返し10回・5エポック・バッチサイズ2なら、約500ステップです。枚数を増やしたら繰り返し回数を減らすなど、全体の量で考えると調整しやすくなります。</p>
+ <p>なお、保存形式は<code>safetensors</code>が推奨（初期値）です。<code>ckpt</code>形式より安全に読み込めるので、特に理由がなければ変える必要はありません。</p>
+
+ <h2 id="steps">kohya_ssで学習する手順</h2>
+ <p>GUI版のkohya_ssを例に、大まかな操作の順番を紹介します。画面の項目名はバージョンや日本語化の有無で変わることがあります。</p>
+ <ol>
+ <li><strong>kohya_ssを起動する</strong>：ローカルなら起動スクリプトを実行してブラウザで開く。ConoHa AI CanvasならKohya SSのWebUIを起動する</li>
+ <li><strong>画像をアップロード・配置する</strong>：<code>10_mychara</code>のようなフォルダに画像を入れる</li>
+ <li><strong>タグ付けする</strong>：ユーティリティのキャプション機能（WD14 taggerなど）で、画像フォルダそのものを指定して実行。できたテキストファイルを手直しし、トリガーワードを加える</li>
+ <li><strong>LoRAタブで設定する</strong>：ベースモデル、画像フォルダ（親フォルダ）、出力先、出力ファイル名を指定</li>
+ <li><strong>学習パラメータを決める</strong>：最初はプリセットや初期値のまま。途中保存（save_every_n_epochs）とサンプル画像の生成だけは設定しておく</li>
+ <li><strong>学習を開始する</strong>：ConoHa AI Canvasの公式ガイドでは、設定によって30分程度から数時間かかるとされている</li>
+ <li><strong>途中のLoRAを見比べる</strong>：同じプロンプト・同じシードで各エポックのファイルを試し、いちばん自然なものを選ぶ</li>
+ </ol>
+ <p>途中保存を見比べる工程は省略しないでください。最後のエポックが一番良いとは限らず、少し手前のほうがバランスが良いことはよくあります。</p>
+
+ <h2 id="use">作ったLoRAの使い方</h2>
+ <h3>AUTOMATIC1111系のWebUI（Forge含む）</h3>
+ <p>出来上がった<code>.safetensors</code>ファイルを<code>models/Lora</code>フォルダに入れ、プロンプトに<code>&lt;lora:ファイル名:0.8&gt;</code>のように書きます。最後の数字が適用の強さです。学習時に決めたトリガーワードも一緒にプロンプトへ入れてください。</p>
+ <h3>ComfyUI</h3>
+ <p><code>models/loras</code>フォルダに入れ、LoRAを読み込むノード（LoraLoader）をCheckpointの読み込みノードの後ろにつなぎます。</p>
+ <p>どちらの場合も、<strong>学習に使ったのと同じ系統のベースモデル</strong>と組み合わせるのが前提です。SD1.5用のLoRAをSDXLのモデルで使っても、正しく効きません。強さは1.0から始めて、絵が崩れるなら0.6〜0.8あたりまで下げて様子を見ます。</p>
+ <p>ConoHa AI Canvasで学習した場合は、出力先を<code>/data/models/Lora</code>にしておけば、そのまま同じ環境のWebUIで使えます。他の環境で作ったLoRAをアップロードする手順は<a href="../articles/conoha-ai-canvas-howto">ConoHa AI Canvasの使い方</a>のLoRA導入の章にあります。</p>
+
+ <h2 id="trouble">よくある失敗と見直しポイント</h2>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">症状</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">考えられる原因</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">見直す点</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">いつも同じポーズ・構図・背景になる</td><td style="padding:10px;border:1px solid #e2e8f0;">過学習、画像の偏り</td><td style="padding:10px;border:1px solid #e2e8f0;">手前のエポックを使う、適用強度を下げる、画像のばらつきを増やす</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">色が濃すぎる、線が崩れる、ノイズっぽい</td><td style="padding:10px;border:1px solid #e2e8f0;">学習が強すぎる</td><td style="padding:10px;border:1px solid #e2e8f0;">学習率やステップ数を下げる</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ほとんど効いていない</td><td style="padding:10px;border:1px solid #e2e8f0;">学習不足、トリガーワードの入れ忘れ</td><td style="padding:10px;border:1px solid #e2e8f0;">ステップ数を増やす、プロンプトにトリガーワードを入れる</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">服や背景を変えようとしても変わらない</td><td style="padding:10px;border:1px solid #e2e8f0;">その要素がタグに書かれていない</td><td style="padding:10px;border:1px solid #e2e8f0;">変えたい要素をキャプションに追加して学習し直す</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">学習画像の透かし・文字が出てくる</td><td style="padding:10px;border:1px solid #e2e8f0;">素材に透かしや文字が入っていた</td><td style="padding:10px;border:1px solid #e2e8f0;">該当画像を除外するかトリミングする</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">学習中にメモリ不足で止まる</td><td style="padding:10px;border:1px solid #e2e8f0;">VRAM不足</td><td style="padding:10px;border:1px solid #e2e8f0;">バッチサイズを下げる、gradient_checkpointing・混合精度・AdamW8bitを使う</td></tr>
+ </table>
+ <p>なかでも多いのが過学習です。学習画像をそのまま再現するような絵ばかり出るのは、うまく覚えたのではなく、覚えすぎた状態です。プロンプトを変えても絵が変わらないなら、まず手前のエポックのファイルに切り替えてみてください。</p>
+
+ <h2 id="rights">著作権・肖像権・規約の注意</h2>
+ <p>LoRAは少ない画像で特定の絵柄や人物に寄せられるぶん、権利の問題が起きやすい技術です。ここは作る前に必ず確認してください。</p>
+
+ <h3>他人のイラストを学習させる場合</h3>
+ <p>文化庁が公表している「AIと著作権に関する考え方について」（文化審議会著作権分科会法制度小委員会、令和6年3月15日）では、AI学習のための著作物の利用は原則として著作権法30条の4の対象としつつ、次のように整理しています。</p>
+ <ul>
+ <li>学習データに含まれる作品の<strong>創作的表現の全部または一部を出力させることを目的とした追加的な学習</strong>を行う場合は、「享受目的」が併存すると考えられ、30条の4は適用されない</li>
+ <li>いわゆる「作風」がアイデアにとどまるなら、作風が似ていること自体は著作権侵害にはならない</li>
+ <li>ただし特定のクリエイターの少量の作品群は、作風にとどまらず創作的表現が共通している場合もあり、それを意図的に出力させる目的で学習させれば享受目的が併存すると考えられる</li>
+ <li>生成物にその作品群の創作的表現が直接感じ取れる場合、生成・利用は著作権侵害に当たり得る</li>
+ </ul>
+ <p>この文書自体に法的拘束力はなく、個別のケースは最終的に裁判所が判断します。それでも、<strong>特定の作家の絵を集めてその作家風のLoRAを作り、公開や販売をする</strong>のは、法的にもクリエイターとの関係でもリスクが大きい行為です。学習に使うのは、自分で描いた・撮影した画像、権利者から許可を得た画像、利用条件で学習が認められている素材にとどめるのが安全です。</p>
+
+ <h3>実在の人物を学習させる場合</h3>
+ <p>実在の人物の写真で学習させると、本人の許可がない限り、肖像権やパブリシティ権の侵害、名誉毀損につながるおそれがあります。著作権とは別の問題なので、「写真を自分で撮った」場合でも安心はできません。Google Colabの公式FAQでも、ディープフェイクの作成はすべてのランタイムで禁止されている行為として挙げられています。</p>
+
+ <h3>ベースモデルとサービスの規約</h3>
+ <p>LoRAを作るときに使うベースモデルにはそれぞれライセンスがあり、生成物や派生モデルの扱いが定められています。LoRAを配布・販売したい場合や、生成画像を商用で使いたい場合は、ベースモデルのライセンスと、学習に使ったサービスの利用規約を確認してください。商用利用の考え方は<a href="../articles/ai-image-commercial-use">AI画像生成の商用利用OK・NG一覧</a>で整理しています。</p>
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. LoRA学習に必要なVRAMはどのくらいですか？</div><div class="faq-a">sd-scriptsやkohya_ssの公式ページには最低VRAMの明記がありません。ベースモデル（SD1.5かSDXLか）、解像度、バッチサイズ、省メモリ設定で大きく変わります。足りない場合は、gradient_checkpointing、混合精度、AdamW8bitなどの省メモリ設定を使う方法があります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 学習用の画像は何枚あればいいですか？</div><div class="faq-a">決まった枚数はありません。ConoHa AI Canvasの公式ガイドでは、高品質な学習の場合20〜50枚程度が推奨されています。枚数よりも、角度・表情・背景のばらつきと画質のそろい具合のほうが結果に影響します。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 無料のGoogle ColabでLoRA学習はできますか？</div><div class="faq-a">ノートブックのセルからsd-scriptsを実行する形なら動かせる場合がありますが、無料版はGPUの上限が非公開で、実行時間も最大12時間です。Web UIを主に操作する使い方は無料版で制限対象なので、kohya_ssのGUIを無料版で動かすのはおすすめしません。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 好きなイラストレーターの絵でLoRAを作ってもいいですか？</div><div class="faq-a">文化庁の「AIと著作権に関する考え方について」では、特定のクリエイターの少量の作品から、その創作的表現を出力させる目的で追加的な学習を行う場合、著作権法30条の4が適用されない可能性があると整理されています。本人の許可がない作品での学習や、生成物の公開・販売は避けるのが無難です。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 作ったLoRAはどこに置けば使えますか？</div><div class="faq-a">AUTOMATIC1111系のWebUIでは<code>models/Lora</code>に置き、プロンプトに<code>&lt;lora:ファイル名:強度&gt;</code>と書いて呼び出します。ComfyUIでは<code>models/loras</code>に置いてLoRAの読み込みノードを使います。学習に使ったのと同じ系統のベースモデルと組み合わせてください。</div></div>
+
+ <h2 id="refs">参考にした公式情報</h2>
+ <ul>
+ <li><a href="https://github.com/kohya-ss/sd-scripts" target="_blank" rel="nofollow noopener">kohya-ss/sd-scripts（GitHub）</a></li>
+ <li><a href="https://github.com/kohya-ss/sd-scripts/blob/main/docs/train_network.md" target="_blank" rel="nofollow noopener">sd-scripts LoRA学習ドキュメント（train_network.md）</a></li>
+ <li><a href="https://github.com/kohya-ss/sd-scripts/blob/main/docs/config_README-ja.md" target="_blank" rel="nofollow noopener">sd-scripts データセット設定ドキュメント（日本語）</a></li>
+ <li><a href="https://github.com/bmaltais/kohya_ss" target="_blank" rel="nofollow noopener">bmaltais/kohya_ss（GitHub）</a></li>
+ <li><a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="nofollow noopener">Google Colaboratory よくある質問</a></li>
+ <li><a href="https://support.conoha.jp/ac/webui-kohyass/" target="_blank" rel="nofollow noopener">ConoHa AI Canvas サポート：WebUI（Kohya SS）</a></li>
+ <li><a href="https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html" target="_blank" rel="nofollow noopener">文化庁「AIと著作権について」（「AIと著作権に関する考え方について」掲載ページ）</a></li>
+ </ul>
+ <p style="font-size:0.88em;color:#64748b;">※ツールのバージョンやサービスの仕様・料金は変わることがあります。2026年12月5日時点で確認した内容です。</p>
+
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="../articles/stable-diffusion-guide">Stable Diffusionの使い方ガイド（ローカル・Colab・クラウド）</a></li>
+ <li><a href="../articles/stable-diffusion-vram">Stable DiffusionのVRAM不足の解決法</a></li>
+ <li><a href="../articles/colab-backend-error">Colab「バックエンドを割り当てられませんでした」の対処法</a></li>
+ <li><a href="../articles/conoha-ai-canvas-howto">ConoHa AI Canvasの使い方（LoRA・Checkpointの導入）</a></li>
+ <li><a href="../articles/ai-image-commercial-use">AI画像生成の商用利用OK・NG一覧</a></li>
+ </ul>
+ </div>
+
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/stable-diffusion-guide">Stable Diffusion</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>
