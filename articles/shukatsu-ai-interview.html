@@ -3,22 +3,23 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策 | AI navi</title>
- <meta name="description" content="ChatGPTを面接官役にして、ひとりで面接練習する方法を大学生向けに図解。想定質問づくり・音声での模擬面接・回答の添削の3パターンと、コピペで使えるプロンプト、録画チェックのコツをまとめました。">
+ <title>ChatGPT面接練習を音声でする方法｜無料上限【2026年】 | AI navi</title>
+ <meta name="description" content="ChatGPTの音声モードはスマホのVoiceアイコン（WebはStart Voice）から始め、面接官役のプロンプトを話すだけで模擬面接ができる。無料版は利用量に上限あり。考え中に割り込まれる時の対処とコピペ用プロンプトも紹介。">
  <meta name="keywords" content="面接練習 AI, 面接 ChatGPT, AI 面接対策, 面接練習 一人, 就活 面接 大学生">
- <meta property="og:title" content="AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策">
+ <meta property="og:title" content="ChatGPT面接練習を音声でする方法｜無料上限【2026年】">
  <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-ai-interview">
  <meta property="og:image" content="https://ai-navi.app/og-image.png">
  <meta property="og:type" content="article">
  <meta property="og:site_name" content="AI navi">
- <meta property="og:description" content="ChatGPTを面接官役にして、ひとりで面接練習する3ステップとプロンプトを大学生向けに図解。">
+ <meta property="og:description" content="ChatGPTの音声モードはスマホのVoiceアイコン（WebはStart Voice）から始め、面接官役のプロンプトを話すだけで模擬面接ができる。無料版は利用量に上限あり。考え中に割り込まれる時の対処とコピペ用プロンプトも紹介。">
  <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="ChatGPT面接練習を音声でする方法｜無料上限【2026年】">
  <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-ai-interview">
  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
  <link rel="stylesheet" href="../style.css">
  <link rel="stylesheet" href="../student.css">
  <script type="application/ld+json">
- {"@context":"https://schema.org","@type":"Article","headline":"AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策","image":"https://ai-navi.app/images/student/interview-hero.svg","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ {"@context":"https://schema.org","@type":"Article","headline":"ChatGPT面接練習を音声でする方法｜無料上限【2026年】","image":"https://ai-navi.app/images/student/interview-hero.svg","datePublished":"2026-11-30","dateModified":"2026-12-07","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
  </script>
  <script type="application/ld+json">
  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -30,7 +31,9 @@
  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
  {"@type":"Question","name":"ChatGPTの無料版でも面接練習はできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。想定質問の作成や回答の添削はテキストで十分に練習できます。スマホアプリの音声会話機能も使えますが、利用できる量はプランによって変わるため、上限に達したらテキストでの練習に切り替えましょう。"}},
  {"@type":"Question","name":"AIの面接練習だけで本番に通用しますか？","acceptedAnswer":{"@type":"Answer","text":"質問への慣れや話の組み立てには役立ちますが、表情・姿勢・緊張した場での受け答えはAIでは確認しきれません。録画でのセルフチェックや、キャリアアドバイザー・友人との模擬面接と組み合わせるのがおすすめです。"}},
- {"@type":"Question","name":"どんな質問から練習すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"自己紹介・ガクチカ・志望動機・長所と短所の4つは多くの面接で聞かれやすいので、まずここから始めましょう。ESに書いた内容をAIに渡すと、そこから深掘り質問を作ってもらえます。"}}]}
+ {"@type":"Question","name":"どんな質問から練習すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"自己紹介・ガクチカ・志望動機・長所と短所の4つは多くの面接で聞かれやすいので、まずここから始めましょう。ESに書いた内容をAIに渡すと、そこから深掘り質問を作ってもらえます。"}},
+ {"@type":"Question","name":"ChatGPTの音声モードはどこから始めますか？","acceptedAnswer":{"@type":"Answer","text":"スマホアプリはメッセージ欄の「Voice」アイコン、ブラウザ版はメッセージ欄の「Start Voice」から始めます。マイクで文字を入力する音声入力とは別の機能です。"}},
+ {"@type":"Question","name":"音声で答えている途中にChatGPTが話し始めてしまいます。","acceptedAnswer":{"@type":"Answer","text":"沈黙を答え終わりと判断していることが原因です。最初に「私が『以上です』と言うまで返事をしないで」と伝えるか、考えている間はマイクをミュートしてください。それでも長い沈黙や周りの声で反応することはあります。"}}]}
  </script>
 </head>
 <body class="stu">
@@ -53,8 +56,8 @@
 
 <div class="article-wrap">
  <div class="article-header">
- <h1>AIで面接練習する方法｜ChatGPTの音声会話でひとりで本番対策</h1>
- <div class="article-meta"><span>2026年11月30日</span><span>読了 約5分</span></div>
+ <h1>ChatGPT面接練習を音声でする方法｜無料上限【2026年】</h1>
+ <div class="article-meta"><span>2026年11月30日</span><span>最終更新: 2026年12月7日</span><span>読了 約6分</span></div>
  </div>
  <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
 
@@ -80,6 +83,7 @@
 
  <div class="stu-answer">
  <span class="a-label">この記事の結論</span>
+ <p style="margin:0 0 8px;">ChatGPTで音声の面接練習をするなら、<strong>スマホアプリのメッセージ欄にある「Voice」アイコン（Webは「Start Voice」）</strong>を押し、「あなたは面接官です」と頼むだけで始められます。無料版でも使えますが<strong>利用量に上限</strong>があり、上限に達したら文字で続けられます。考えている途中にAIが話し始めるときは、最初に「私が『以上です』と言うまで待って」と伝えるか、マイクをミュートします。</p>
  <ul>
  <li>AIは<strong>想定質問づくり・模擬面接・添削</strong>の3つに使える</li>
  <li>本番に近づけるなら<strong>声に出して答える</strong>のがいちばん効く</li>
@@ -147,13 +151,50 @@
  </div>
  <p>右は<strong>最初の一言で「何をしたか」が分かる</strong>ので、面接官も次の質問をしやすくなります。</p>
 
- <h2><span class="h2-no">4</span>AI練習の注意点</h2>
+ <h2><span class="h2-no">4</span>ChatGPTの音声モードで面接練習する手順</h2>
+ <ol>
+ <li><strong>音声モードを開く</strong>：スマホアプリ（iPhone／Android）はメッセージ欄の「Voice」アイコン、ブラウザ版はメッセージ欄の「Start Voice」を押す。マイクで文字入力する「音声入力（Dictation）」とは別のボタンなので注意</li>
+ <li><strong>面接官役を頼む</strong>：上のプロンプト①を先に文字で送ってから音声モードに切り替えると、ESの内容を踏まえた質問になる。音声だけなら「新卒採用の面接官として、1問ずつ質問して」と話しかける</li>
+ <li><strong>1問ごとに声で答える</strong>：答え終わったら「以上です」と言う決まりにしておくと、AIが話し出すタイミングがそろう</li>
+ <li><strong>終わったら文字起こしで振り返る</strong>：会話を終えると、やり取りの文字起こしがチャットに追加される。そのチャットでプロンプト②を送れば、そのまま添削に進める</li>
+ </ol>
+
+ <h3>無料版でどこまで使える？プラン別の上限</h3>
+ <div class="table-wrapper">
+ <table class="comparison-table">
+ <thead><tr><th>プラン</th><th>音声モードの利用量（24時間ごと）</th></tr></thead>
+ <tbody>
+ <tr><td>無料版</td><td>限られた量のみ（上限は変わる場合あり）</td></tr>
+ <tr><td>Go</td><td>3時間</td></tr>
+ <tr><td>Plus（月3,000円）</td><td>3時間</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <p class="stu-note">※OpenAI公式ヘルプ「Voice Mode FAQ」の案内（2026年12月確認）。上限に達すると通知が出て会話が終わることがありますが、文字で続けるか、時間をおいて音声を再開できます。</p>
+ <p>面接1回分（5問・深掘りあり）なら15〜20分ほど。無料版は上限の具体的な時間が公開されていないので、<strong>想定質問づくりと添削は文字、声で答える本番練習だけ音声</strong>と使い分けると上限に当たりにくくなります。</p>
+
+ <h2><span class="h2-no">5</span>音声練習でよくあるトラブルと対処</h2>
+ <div class="table-wrapper">
+ <table class="comparison-table">
+ <thead><tr><th>困りごと</th><th>原因</th><th>対処</th></tr></thead>
+ <tbody>
+ <tr><td>考えている途中でAIが話し始める</td><td>沈黙を「答え終わった」と判断している</td><td>最初に「私が『以上です』と言うまで返事をしないで」と伝える。考える間はマイクをミュートする</td></tr>
+ <tr><td>質問を一度に何個も言われる</td><td>面接官役の指示が伝わっていない</td><td>「質問は1回に1つだけ」と言い直す。プロンプト①を文字で送ってから音声に切り替える</td></tr>
+ <tr><td>周りの音で勝手に反応する</td><td>背景の話し声や雑音を拾っている</td><td>静かな部屋で、イヤホンマイクを使う</td></tr>
+ <tr><td>文字起こしが自分の発言と少し違う</td><td>文字起こしは一字一句の記録ではない</td><td>正確に見直したいときは、スマホの録画・録音も並行して残す</td></tr>
+ <tr><td>途中で会話が切れた</td><td>利用上限に達した／アプリを強制終了した</td><td>同じチャットで文字に切り替えて続ける</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <p>公式ヘルプでは、音声の会話中でもこちらから話して割り込めるとされています。AIの話が長いときは、遠慮せず「短く、1問だけにして」と口をはさんで大丈夫です。</p>
+
+ <h2><span class="h2-no">6</span>AI練習の注意点</h2>
  <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>AIの評価を鵜呑みにしない。</strong>AIはほめすぎたり、逆に細かすぎる指摘をしたりします。「なるほど」と思えた点だけ取り入れればOKです。</div></div>
  <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>表情・声はAIでは分からない。</strong>スマホで自分を録画して、あとで見返しましょう。チェックするのは下の3つです。</div></div>
  <figure class="stu-figure"><img src="/images/student/interview-check.svg" alt="録画で確認する3つのポイント：目線・声の大きさ・話す長さ1分" width="800" height="320" loading="lazy"></figure>
- <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報は伏せる。</strong>本名・大学名・志望企業の選考情報などは、ぼかして入力しましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報は伏せる。</strong>本名・大学名・志望企業の選考情報などは、ぼかして入力しましょう。公式ヘルプによると、音声モードの音声クリップは文字起こしと一緒に30日間保存されます。</div></div>
 
- <h2><span class="h2-no">5</span>AI練習の次は「人に見てもらう」</h2>
+ <h2><span class="h2-no">7</span>AI練習の次は「人に見てもらう」</h2>
  <div class="talk left">
  <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
  <div class="t-bubble">AIで話す練習ができたら、最後はプロに見てもらうのが安心。就活エージェントなら<strong>無料で模擬面接</strong>をしてくれるところもあるよ。</div>
@@ -180,11 +221,13 @@
 
  <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
 
- <h2><span class="h2-no">6</span>よくある質問</h2>
+ <h2><span class="h2-no">8</span>よくある質問</h2>
  <div class="faq-list">
  <div class="faq-item"><div class="faq-q">ChatGPTの無料版でも面接練習はできますか？</div><div class="faq-a">できます。想定質問づくりや添削はテキストで十分です。音声会話の使える量はプランで変わるので、上限に達したら文字での練習に切り替えましょう。</div></div>
  <div class="faq-item"><div class="faq-q">AIの練習だけで本番に通用しますか？</div><div class="faq-a">質問への慣れには役立ちますが、表情や緊張した場での受け答えは確認しきれません。録画や、人との模擬面接と組み合わせるのがおすすめです。</div></div>
  <div class="faq-item"><div class="faq-q">どんな質問から練習すればいい？</div><div class="faq-a">自己紹介・ガクチカ・志望動機・長所と短所の4つから始めましょう。ESを渡すと、そこから深掘り質問を作ってもらえます。</div></div>
+ <div class="faq-item"><div class="faq-q">ChatGPTの音声モードはどこから始めますか？</div><div class="faq-a">スマホアプリはメッセージ欄の「Voice」アイコン、ブラウザ版はメッセージ欄の「Start Voice」から始めます。マイクで文字を入力する音声入力とは別の機能です。</div></div>
+ <div class="faq-item"><div class="faq-q">音声で答えている途中にChatGPTが話し始めてしまいます。</div><div class="faq-a">沈黙を答え終わりと判断していることが原因です。最初に「私が『以上です』と言うまで返事をしないで」と伝えるか、考えている間はマイクをミュートしてください。それでも長い沈黙や周りの声で反応することはあります。</div></div>
  </div>
 
  <div class="stu-summary">
@@ -199,7 +242,7 @@
  <h3>あわせて読みたい</h3>
  <div class="stu-related">
  <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
- <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTで自己分析する方法｜強みが3つ見つかる</span></a>
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPT自己分析のコピペ用プロンプト5選</span></a>
  </div>
 </div>
 
