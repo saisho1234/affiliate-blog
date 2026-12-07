@@ -26,7 +26,7 @@
     "headline": "Claude無料版の制限まとめ｜回数上限・Pro版との違い5つ【2026年】",
     "image": "https://ai-navi.app/images/og/claude-free-limit.png",
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-07",
     "author": {
       "@type": "Person",
       "name": "小田 健真",
@@ -59,7 +59,7 @@
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claude無料版のメッセージ回数制限は何回ですか？","acceptedAnswer":{"@type":"Answer","text":"Claude無料版のメッセージ上限は5時間あたり約15〜40回です。短いメッセージなら1日で約30〜100回程度送れますが、長文やファイル添付を含む場合は20〜30回程度に減ります。正確な回数はAnthropicが公式に公表しておらず、サーバー負荷や時間帯によって変動します。"}},
     {"@type":"Question","name":"Claude無料版で使えるモデルは何ですか？","acceptedAnswer":{"@type":"Answer","text":"2026年11月時点で、Claude無料版で使えるモデルはClaude Sonnet 5（2026年7月1日からデフォルト）とClaude Haiku 4.5（高速応答向け）の2つです。最上位モデルのClaude Opus 4.8はPro・Max・Teamプラン限定で、無料版では利用できません。"}},
     {"@type":"Question","name":"Claude無料版の制限はいつリセットされますか？","acceptedAnswer":{"@type":"Answer","text":"Claudeの制限はローリング方式で、直近5時間のウィンドウで利用量が管理されています。一律で「1日〇回まで」と決まっているわけではなく、5時間が経過すると徐々に使えるようになります。混雑時はリセット後も少ない回数で再び制限がかかることがあります。"}},
-    {"@type":"Question","name":"Claude無料版でファイルアップロードはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Claude無料版でもファイルアップロードは可能です。1回のチャットで最大20ファイル（各30MBまで）をアップロードできます。PDF・Word・Excel・画像・テキストファイルなどに対応しています。この上限は無料版・有料版で共通です。"}},
+    {"@type":"Question","name":"Claude無料版でファイルアップロードはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Claude無料版でもファイルアップロードは可能です。公式ヘルプでは、チャットへの添付は1チャット最大20ファイル・1ファイル500MBまで（プロジェクトに入れるファイルは1ファイル30MBまで）です。PDF・Word・Excel・画像・テキストファイルなどに対応しています。この上限は無料版・有料版で共通です。"}},
     {"@type":"Question","name":"Claude無料版でProjectsは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年2月以降、ProjectsはClaude無料版でも利用可能になりました。ただし無料版では最大5プロジェクトまでという制限があります。Pro版以上ではプロジェクト数の上限が大幅に拡張されます。"}},
     {"@type":"Question","name":"Claude無料版でArtifactsは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Artifactsは無料版でも利用可能です。コードプレビュー・ドキュメント作成・データ可視化・簡単なWebアプリの作成など、Artifactsの主要機能は無料で使えます。"}},
     {"@type":"Question","name":"Claude Pro（有料版）の料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"Claude Proは月額$20（年払いで月$17）です。日本円では約3,000円前後です（為替レートにより変動）。さらに上位にMax（月約1.5万〜3万円。Proの5倍の$100プランと20倍の$200プランの2段階）があります。Team版は1シートあたり月$25（Standard）と$125（Premium）です。Enterpriseは要問い合わせです。"}},
@@ -220,7 +220,7 @@
           <tr>
             <td>ファイルアップロード</td>
             <td style="color:#2e7d32;font-weight:bold;">利用可</td>
-            <td>1チャット20ファイル・各30MBまで</td>
+            <td>1チャット20ファイル・各500MBまで（プロジェクトは各30MB）</td>
           </tr>
           <tr>
             <td>Artifacts（コード実行・文書作成）</td>
@@ -387,7 +387,7 @@
       <tbody>
         <tr><td>Projects</td><td>最大5プロジェクトまで</td></tr>
         <tr><td>Artifacts</td><td>制限なく利用可能</td></tr>
-        <tr><td>ファイルアップロード</td><td>1チャットあたり最大20ファイル（各30MBまで）・全プラン共通</td></tr>
+        <tr><td>ファイルアップロード</td><td>1チャットあたり最大20ファイル（各500MBまで、プロジェクトは各30MB）・全プラン共通</td></tr>
         <tr><td>Web検索</td><td>利用可能（メッセージ回数の枠を消費）</td></tr>
         <tr><td>メモリ</td><td>利用可能</td></tr>
         <tr><td>Claude Code・Cowork</td><td>Pro版以上のみ</td></tr>
@@ -402,7 +402,7 @@
     <p>Artifactsはコードプレビュー・ドキュメント作成・データ可視化・簡易Webアプリの作成ができるClaude独自の機能です。<strong>無料版でも制限なく利用可能</strong>で、HTMLやReactのコードを書かせるとその場でプレビューが表示されます。たとえば「BMI計算ツールを1ページのHTMLで作って」と頼むと、入力欄付きの画面が右側に出て、そのまま動作を試せます。</p>
 
     <h3>ファイルアップロード -- 全プラン共通の上限</h3>
-    <p>ファイルアップロードは無料版でも利用可能で、<strong>1チャットあたり最大20ファイル（各30MBまで）</strong>をアップロードできます。この上限は全プラン共通です。PDF・Word・Excel・CSV・画像・テキストファイルなど幅広いフォーマットに対応しています。注意したいのは、添付ファイルの中身もその会話の続きを送るたびに読み込まれる点。100ページのPDFは必要な章だけ切り出してから渡すと、枠の減りを抑えられます。</p>
+    <p>ファイルアップロードは無料版でも利用可能で、<strong>1チャットあたり最大20ファイル（各500MBまで）</strong>をアップロードできます（プロジェクトに入れるファイルは各30MBまで・公式ヘルプ）。この上限は全プラン共通です。PDF・Word・Excel・CSV・画像・テキストファイルなど幅広いフォーマットに対応しています。注意したいのは、添付ファイルの中身もその会話の続きを送るたびに読み込まれる点。100ページのPDFは必要な章だけ切り出してから渡すと、枠の減りを抑えられます。</p>
 
     <h3>Web検索 -- 無料版でも利用可能</h3>
     <p>Web検索機能は2026年現在、無料版でも利用可能です。Claudeがリアルタイムの情報をWebから取得して回答に反映できるため、最新のニュースや製品情報について質問する際に役立ちます。ただし、<strong>検索を含むメッセージもメッセージ回数の枠を消費</strong>する点に注意してください。</p>
@@ -744,7 +744,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版でファイルアップロードはできますか？</div>
-        <div class="faq-a">はい、Claude無料版でもファイルアップロードは可能です。1回のチャットで最大20ファイル（各30MBまで）をアップロードできます。PDF・Word・Excel・画像・テキストファイルなどに対応しています。この上限は無料版・有料版で共通です。</div>
+        <div class="faq-a">はい、Claude無料版でもファイルアップロードは可能です。公式ヘルプでは、チャットへの添付は1チャット最大20ファイル・1ファイル500MBまで（プロジェクトに入れるファイルは1ファイル30MBまで）です。PDF・Word・Excel・画像・テキストファイルなどに対応しています。この上限は無料版・有料版で共通です。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版でProjectsは使えますか？</div>
