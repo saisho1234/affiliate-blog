@@ -89,14 +89,32 @@
       px: 'https://www19.a8.net/0.gif?a8mat=4BIINN+3ZHHKI+5O74+5YJRM',
       color: '#16a34a',
       label: '無料登録する →'
+    },
+    {
+      name: 'DMM 生成AI CAMP',
+      desc: 'ChatGPTを仕事に活かす｜60分の無料セミナーあり',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BGUE3+13W2B6+5VEK+5YRHE',
+      px: 'https://www19.a8.net/0.gif?a8mat=4BGUE3+13W2B6+5VEK+5YRHE',
+      color: '#2563eb',
+      label: '無料セミナーを見る →'
+    },
+    {
+      name: 'キミスカ',
+      desc: 'プロフィールを登録すると企業からスカウトが届く｜学生は無料',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6',
+      px: 'https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6',
+      color: '#ea580c',
+      label: '無料で登録する →'
     }
   ];
 
   // 現在の記事に合わせてプログラムを選択（URLベース）
   const path = location.pathname;
-  if (path.includes('shukatsu')) return; // 就活カテゴリ: A8審査中のため固定バナー非表示（承認後にOfferBox/キミスカを追加）
+  // 就活カテゴリ: キミスカ（A8承認済み・無料登録700円）を表示（2026-12-10）
   let idx = 0;
-  if (path.includes('plaud') || path.includes('ic-recorder')) idx = 4;
+  if (path.includes('shukatsu')) idx = 11;
+  if (idx === 11) { /* 就活 */ }
+  else if (path.includes('plaud') || path.includes('ic-recorder')) idx = 4;
   else if (path.includes('notta') || path.includes('transcri') || path.includes('memo') || path.includes('voice') || path.includes('record') || path.includes('zenchord') || path.includes('meeting-minutes') || path.includes('english-meeting')) idx = 1;
   else if (path.includes('awarefy') || path.includes('mental')) idx = 2;
   else if (path.includes('irusiru') || path.includes('slide') || path.includes('presentation')) idx = 3;
@@ -111,7 +129,8 @@
   // 英会話系: 無料体験で報酬のクラウティ(2026-11-28)
   else if (path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) idx = 8;
   else if (path.includes('design') || path.includes('canva') || path.includes('miri') || path.includes('gamma') || path.includes('free-ai')) idx = 0;
-  else if (path.includes('writing') || path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity')) idx = 1;
+  else if (path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity') || path.includes('generative-ai') || path.includes('genai')) idx = 10; // DMM 生成AI CAMP（無料セミナー予約2,257円）。旧: Notta（有料契約のみ・11月成果0）
+  else if (path.includes('writing')) idx = 0;
   else idx = 0; // デフォルト: MiriCanvas
 
   // イルシルのA8案件は「PC専用」。スマホではMiriCanvasを出す(2026-11-26)
