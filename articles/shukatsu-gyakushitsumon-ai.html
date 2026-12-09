@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例 | AI navi</title>
+ <meta name="description" content="面接の逆質問はChatGPTに丸投げせず、企業研究で調べた事実を渡して候補を出させるのがコツ。一次面接と最終面接での聞き分け、給与や休みだけ聞くなどのNG例、インターン面接でも使えるコピペ用プロンプト3つを紹介。">
+ <meta name="keywords" content="逆質問 ChatGPT, 逆質問 AI, 面接 逆質問 作り方, インターン 逆質問 AI, 就活 逆質問">
+ <meta property="og:title" content="面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-gyakushitsumon-ai">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="面接の逆質問はChatGPTに丸投げせず、企業研究で調べた事実を渡して候補を出させるのがコツ。一次面接と最終面接での聞き分け、給与や休みだけ聞くなどのNG例、インターン面接でも使えるコピペ用プロンプト3つを紹介。">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-gyakushitsumon-ai">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例","image":"https://ai-navi.app/images/student/interview-hero.svg","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"面接の逆質問をAIで作る方法","item":"https://ai-navi.app/articles/shukatsu-gyakushitsumon-ai"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ChatGPTが出した逆質問をそのまま使ってもいいですか？","acceptedAnswer":{"@type":"Answer","text":"おすすめしません。企業の情報を渡さずに作った質問は、どの会社にも言える内容になりがちです。候補の中から、自分が本当に答えを知りたいものを選び、自分の言葉に直してから使いましょう。"}},
+ {"@type":"Question","name":"逆質問はいくつ用意すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"面接の途中で疑問が解消されることもあるので、1回の面接につき3〜5個用意しておくと安心です。本番で聞くのは時間に合わせて1〜2個で十分です。"}},
+ {"@type":"Question","name":"インターン面接でも逆質問は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"聞かれることが多いので準備しておきましょう。インターンなら「参加した学生にどんなことを期待しているか」など、プログラムの中身に関する質問が聞きやすいです。"}},
+ {"@type":"Question","name":"「特にありません」と答えるのはダメですか？","acceptedAnswer":{"@type":"Answer","text":"面接で疑問がすべて解消されたなら、その旨を伝えれば失礼ではありません。ただ、質問できる場面で何も聞かないと関心が薄いと受け取られることもあるので、1つは用意しておくのが無難です。"}}]}
+ </script>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; <a href="shukatsu-chatgpt-es">大学生の就活×AI</a> &gt; 逆質問をAIで作る</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例</h1>
+ <div class="article-meta"><span>2026年12月10日</span><span>読了 約5分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/interview-hero.svg" alt="面接の逆質問をAIで準備する就活生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">面接の最後の「何か質問はありますか？」が毎回こわいです。ChatGPTに「逆質問を考えて」と頼めば大丈夫ですか？</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">その頼み方だと、どの会社でも使える質問しか出てこないんだ。<strong>調べた情報を渡してから頼む</strong>と、ちゃんとその会社向けの質問になるよ。</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <ul>
+ <li>AIには<strong>企業研究で確かめた事実と自分の就活の軸</strong>を渡してから、逆質問の候補を出させる</li>
+ <li>一次面接は<strong>現場の仕事</strong>、最終面接は<strong>会社の方向性</strong>について聞く</li>
+ <li>調べれば分かること、給与や休みのことだけを聞く質問は避ける</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>AIに丸投げした逆質問がダメな理由</h2>
+ <p>「A社の面接の逆質問を5つ考えて」とだけ頼むと、だいたい次のような質問が返ってきます。</p>
+ <ul>
+ <li>御社で活躍している社員に共通する特徴は何ですか？</li>
+ <li>入社までに勉強しておくべきことはありますか？</li>
+ </ul>
+ <p>どちらも<strong>社名を入れ替えればどの会社でも使える</strong>質問です。面接官には、あなたがA社をどこまで調べたのかが伝わりません。</p>
+ <p>それに、AIがA社のことを正しく知っているとは限りません。古い情報から作った質問をすると、「それはホームページに書いてありますよ」と返されることもあります。</p>
+
+ <h2><span class="h2-no">2</span>AIで逆質問を作る3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">材料を集める</div><div class="s-text">企業研究で確かめた事実と、自分の就活の軸をメモする</div></li>
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">候補を出させる</div><div class="s-text">材料をAIに渡して、逆質問の候補を10個ほど出してもらう</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">選んで直す</div><div class="s-text">本当に知りたいものを選び、自分の言葉に言い換える</div></li>
+ </ul>
+ <p>STEP1の材料集めは、<a href="shukatsu-ai-company-research">企業研究をChatGPT・AIで効率化する方法</a>の手順で進めると早く終わります。採用サイトや中期経営計画で確かめた事実だけをメモしておきましょう。</p>
+
+ <h3>① 企業情報から逆質問の候補を出す</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>私はA社の面接を受ける大学3年生です。面接の最後にする逆質問の候補を10個作ってください。
+
+【企業研究で確かめた事実】（採用サイト・IR資料などで確認した内容を箇条書きで）
+【私の就活の軸】（例：お客さんと直接話しながら仕事を進めたい）
+【面接の段階】（例：一次面接・面接官は現場の社員）
+
+・採用サイトやホームページを見れば分かる質問は除いてください
+・給与・休日・福利厚生だけを聞く質問は除いてください
+・上の事実に書かれていない情報は使わないでください
+・それぞれ「この質問で面接官に伝わること」を1行で添えてください</pre></div>
+ <p>「伝わること」を1行添えてもらうと、STEP3で選びやすくなります。その1行が自分の志望理由とつながらない質問は外しましょう。</p>
+
+ <h3>② 自分の言葉に直す</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP3で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>次の逆質問を、面接で話しやすい言い方に直してください。
+・質問の前に、なぜそれを聞きたいのかを1文で付けてください
+・全体で話して20秒以内に収まる長さにしてください
+・私が書いていない経験や事実は足さないでください
+
+【使いたい逆質問】（ここに貼る）
+【聞きたい理由】（例：説明会で若手のうちから提案できると聞いて気になった）</pre></div>
+
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">直す前</span>若手社員の方はどのような仕事をしていますか？</div>
+ <div class="ba-after"><span class="ba-label">直した後</span>採用サイトで、入社2年目の方が新しい提案を任されている記事を読みました。若手が提案を任されるまでに、どんな経験を積むことが多いのでしょうか。</div>
+ </div>
+ <p>直した後は、何を読んで何が気になったのかが質問に入っているので、答えを聞いたあとに「私もその経験を積みたいです」と話をつなげられます。</p>
+
+ <h2><span class="h2-no">3</span>面接の段階で聞くことを変える</h2>
+ <p>同じ質問でも、聞く相手によって答えやすさが変わります。面接官の立場に合わせて候補を選びましょう。</p>
+ <div class="table-wrapper">
+ <table class="comparison-table">
+ <thead><tr><th>段階</th><th>面接官の例</th><th>聞きやすいこと</th></tr></thead>
+ <tbody>
+ <tr><td>インターン面接</td><td>人事・現場社員</td><td>プログラムで期待されていること、参加前に準備しておくこと</td></tr>
+ <tr><td>一次・二次面接</td><td>現場の社員</td><td>仕事の進め方、やりがいや大変さ、若手の役割</td></tr>
+ <tr><td>最終面接</td><td>役員・社長</td><td>会社が今後力を入れる分野、求める人物像、経営の考え方</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <p>役員は現場の細かい業務までは把握していないことがあり、現場の社員にとって経営方針は担当外になりがちです。プロンプト①の【面接の段階】を書き換えれば、段階に合った候補を出し直せます。</p>
+
+ <h3>③ 最終面接向けに深める</h3>
+ <div class="prompt-box"><div class="pb-head"><span>最終面接の前に使う</span><button class="pb-copy" type="button">コピー</button></div><pre>A社の最終面接（面接官は役員）で逆質問をします。
+下の中期経営計画の要点と私の志望理由をつなげて、役員に聞く逆質問を3つ作ってください。
+
+【中期経営計画の要点】（資料で確かめた内容を貼る）
+【私の志望理由】（ここに貼る）
+
+・「入社後にこう貢献したい」という私の考えが伝わる質問にしてください
+・資料に書いてある内容をそのまま聞き返す質問は除いてください</pre></div>
+
+ <h2><span class="h2-no">4</span>逆質問のNG例</h2>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>調べれば分かることを聞く。</strong>「どんな事業をしていますか」「社員数は何人ですか」は、企業研究をしていないと受け取られます。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>給与・休み・残業だけを聞く。</strong>大事なことですが、それしか聞かないと仕事への関心が伝わりません。条件面は面談や説明会、OB・OG訪問で確かめるのが無難です。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>面接中に答えが出たことを聞く。</strong>面接の流れで出た話をもう一度聞くと、話を聞いていなかったように見えます。用意した質問が解消されたときのために、候補は多めに持っておきましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>「はい／いいえ」で終わる質問。</strong>「研修はありますか？」だと一言で終わります。「研修で特に身につけてほしいことは何ですか？」のように、相手が話せる聞き方にします。</div></div>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">逆質問を作ったら、面接で話す志望理由もはっきりしてきました。</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">いいね。用意した質問は<a href="shukatsu-ai-interview">AIの模擬面接</a>で声に出して練習しておくと、本番で詰まりにくいよ。</div>
+ </div>
+
+ <h2><span class="h2-no">5</span>面接で話した内容はプロフィールにも使える</h2>
+ <p>逆質問を準備すると、自分の強みや志望理由がはっきりしてきます。その内容を<strong>スカウト型サイトのプロフィール</strong>にも書いておくと、同じような関心を持つ学生を探している企業から声がかかることがあります。</p>
+ <p>面接用に整理した強み・志望理由をプロフィールの文章にする方法は、<a href="shukatsu-scout-profile-ai">逆求人プロフィールをChatGPTで作る方法</a>で解説しています。</p>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>プロフィールを見た企業からスカウトが届く</li><li>ゴールド・シルバー・ノーマルの3種類のスカウト</li><li>プロフィールは登録後も更新できる</li></ul>
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカに無料登録する →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ </div>
+ </div>
+ <p class="stu-note">※広告を含みます。学生の利用は無料です。サービス内容は2026年12月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ChatGPTが出した逆質問をそのまま使ってもいいですか？</div><div class="faq-a">おすすめしません。企業の情報を渡さずに作った質問は、どの会社にも言える内容になりがちです。候補の中から、自分が本当に答えを知りたいものを選び、自分の言葉に直してから使いましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">逆質問はいくつ用意すればいいですか？</div><div class="faq-a">面接の途中で疑問が解消されることもあるので、1回の面接につき3〜5個用意しておくと安心です。本番で聞くのは時間に合わせて1〜2個で十分です。</div></div>
+ <div class="faq-item"><div class="faq-q">インターン面接でも逆質問は必要ですか？</div><div class="faq-a">聞かれることが多いので準備しておきましょう。インターンなら「参加した学生にどんなことを期待しているか」など、プログラムの中身に関する質問が聞きやすいです。</div></div>
+ <div class="faq-item"><div class="faq-q">「特にありません」と答えるのはダメですか？</div><div class="faq-a">面接で疑問がすべて解消されたなら、その旨を伝えれば失礼ではありません。ただ、質問できる場面で何も聞かないと関心が薄いと受け取られることもあるので、1つは用意しておくのが無難です。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>企業研究で確かめた事実と就活の軸をAIに渡して候補を出す</li>
+ <li>一次面接は現場の仕事、最終面接は会社の方向性について聞く</li>
+ <li>調べれば分かる質問、条件面だけの質問は避ける</li>
+ </ol>
+ </div>
+
+ <div style="text-align:center;margin:20px auto;">
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカでプロフィールを登録する（無料） →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ <p class="stu-note">※広告を含みます。</p>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-ai-company-research"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>企業研究をChatGPT・AIで効率化する方法</span></a>
+ <a href="shukatsu-ai-interview"><img src="/images/student/interview-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPT面接練習を音声でする方法｜無料上限</span></a>
+ <a href="shukatsu-scout-profile-ai"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>逆求人プロフィールをChatGPTで作る方法｜スカウトが来ない人向け</span></a>
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>
