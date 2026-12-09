@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>企業研究をChatGPT・AIで効率化する方法｜プロンプト4選 | AI navi</title>
+ <meta name="description" content="企業研究・業界研究は、ChatGPTで整理、Perplexityで出典付き検索、NotebookLMでIR資料を読む形で分担すると速く進みます。コピペ用プロンプト4つと、AIの誤情報を一次情報で裏取りする手順を解説。">
+ <meta name="keywords" content="企業研究 ChatGPT, 業界研究 AI, 企業研究 Perplexity, 企業研究 やり方 AI プロンプト, 就活 AI">
+ <meta property="og:title" content="企業研究をChatGPT・AIで効率化する方法｜プロンプト4選">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-ai-company-research">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="企業研究・業界研究は、ChatGPTで整理、Perplexityで出典付き検索、NotebookLMでIR資料を読む形で分担すると速く進みます。コピペ用プロンプト4つと、AIの誤情報を一次情報で裏取りする手順を解説。">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="企業研究をChatGPT・AIで効率化する方法｜プロンプト4選">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-ai-company-research">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"企業研究をChatGPT・AIで効率化する方法｜プロンプト4選","image":"https://ai-navi.app/og-image.png","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"AIで企業研究・業界研究をする方法","item":"https://ai-navi.app/articles/shukatsu-ai-company-research"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ChatGPTの企業研究の情報は信用できますか？","acceptedAnswer":{"@type":"Answer","text":"そのままは信用できません。学習時点より後の情報を知らなかったり、もっともらしい誤りを出したりすることがあります。売上・社員数・事業内容などの事実は、企業の採用サイトやIR資料、有価証券報告書で必ず確かめてください。"}},
+ {"@type":"Question","name":"企業研究は無料のAIだけでできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。ChatGPT・Perplexity・NotebookLMはいずれも無料プランがあり、この記事の使い方なら無料の範囲で進められます。回数などの上限は変わることがあるので、各サービスの公式ページで確認してください。"}},
+ {"@type":"Question","name":"有価証券報告書はどこで読めますか？","acceptedAnswer":{"@type":"Answer","text":"上場企業の有価証券報告書は、金融庁の電子開示システムEDINETで無料で閲覧できます。企業サイトのIR（投資家情報）ページにも掲載されていることが多いです。非上場企業は提出義務がない場合が多いため、採用サイトや会社案内を中心に調べます。"}},
+ {"@type":"Question","name":"AIで調べた内容をESや面接でそのまま話してもいいですか？","acceptedAnswer":{"@type":"Answer","text":"おすすめしません。AIの要約は誰が調べても似た内容になります。一次情報で確かめた事実に、自分が気になった点や説明会で聞いた話を足して、自分の言葉で話すようにしましょう。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; 大学生の就活×AI &gt; AIで企業研究・業界研究</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>企業研究をChatGPT・AIで効率化する方法｜プロンプト4選</h1>
+ <div class="article-meta"><span>2026年12月9日</span><span>読了 約6分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">インターンに応募したい会社が10社あるんですけど、1社ずつ調べていたら全然終わりません。ChatGPTに「A社について教えて」って聞けば済みますか？</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">それだけだと、古い情報や間違いが混ざることがあるんだ。<strong>AIで全体像をつかんでから、事実を公式の資料で確かめる</strong>順番にすると、早いし間違いも防げるよ。</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <p style="margin:0 0 8px;">企業研究にAIを使うときは、ツールごとに役割を分けます。<strong>ChatGPTで業界の構造や比較の観点を整理し、Perplexityで出典付きで調べ、NotebookLMにIR資料を読ませて要点をつかむ</strong>。最後に、売上や事業内容などの事実を採用サイト・IR資料・有価証券報告書で裏取りします。</p>
+ <ul>
+ <li>AIは<strong>「調べる順番と観点を作る係」</strong>として使う</li>
+ <li>数字や事業内容は<strong>一次情報で必ず確認</strong>する</li>
+ <li>最後は<strong>逆質問・志望動機</strong>につながる問いに変える</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>企業研究でAIが得意なこと・苦手なこと</h2>
+ <p>企業研究で時間がかかるのは、何から調べればいいか決めるところと、長い資料を読むところです。この2つはAIに手伝ってもらいやすい作業です。</p>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">得意</span><div class="s-title">観点を出す</div><div class="s-text">「何を比べればいいか」の切り口をすぐ出してくれる</div></li>
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">得意</span><div class="s-title">長文を要約する</div><div class="s-text">IR資料や中期経営計画の要点を短くまとめてくれる</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">苦手</span><div class="s-title">最新の事実</div><div class="s-text">数字や社名、組織の変更を古いまま答えることがある</div></li>
+ </ul>
+ <p>ChatGPTのような生成AIは、学習した時点より後の情報を知らないことがあり、知らないことを<strong>それらしく作って答える</strong>こともあります。社名や数字が並ぶ企業研究では、この誤りに気づきにくいので注意が必要です。</p>
+
+ <h2><span class="h2-no">2</span>ツールの使い分け</h2>
+ <p>1つのAIに全部を頼まず、得意分野で分けるのがコツです。</p>
+ <div class="table-wrapper">
+ <table class="comparison-table">
+ <thead><tr><th>ツール</th><th>企業研究での役割</th><th>向いている作業</th></tr></thead>
+ <tbody>
+ <tr><td>ChatGPT</td><td>整理・質問づくり</td><td>業界の構造の整理、比較表の枠づくり、逆質問の案出し</td></tr>
+ <tr><td><a href="perplexity-review">Perplexity</a></td><td>出典付きで調べる</td><td>最近のニュースや業界の動きを調べる。回答に番号付きの出典リンクが付くので元記事を確かめやすい</td></tr>
+ <tr><td><a href="notebooklm-howto">NotebookLM</a></td><td>資料を読ませる</td><td>IR資料・中期経営計画のPDFを入れて要約や質問をする。答えに資料の該当箇所が示される</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <p class="stu-note">※NotebookLMの無料版は、ノートブック100個・1ノートブックあたりソース50個まで（2026年11月時点・公式ヘルプ）。Perplexityの無料版の回数などは変更が多いため、使う前に公式サイトで確認してください。</p>
+
+ <h2><span class="h2-no">3</span>AIで企業研究を進める4ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">業界の全体像</div><div class="s-text">ChatGPTで業界の構造とお金の流れを整理</div></li>
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">企業を比べる</div><div class="s-text">比較表の枠を作り、Perplexityで中身を調べる</div></li>
+ <li><img src="/images/student/step-graph.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">資料を読む</div><div class="s-text">IR資料をNotebookLMに入れて要点をつかむ</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 4</span><div class="s-title">質問に変える</div><div class="s-text">分かったことを逆質問・志望動機の材料にする</div></li>
+ </ul>
+
+ <h3>STEP1：業界の構造を整理する</h3>
+ <p>いきなり1社を調べるより、先に業界全体の地図を作ったほうが後で迷いません。「誰がお金を払い、誰が受け取るのか」が分かると、企業ごとの違いも見えやすくなります。</p>
+ <div class="prompt-box"><div class="pb-head"><span>① 業界の構造整理</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは就活生に業界研究を教えるキャリアアドバイザーです。
+【業界名】について、大学3年生向けに次の形式で整理してください。
+
+1. この業界のビジネスの流れ（誰が誰にお金を払うか）を図にできるよう箇条書きで
+2. 業界内の主な役割の違い（例：メーカー／商社／小売）
+3. 企業を比べるときの観点を5つ
+4. 今後の変化として語られやすいテーマを3つ
+
+・社名や数字は出さず、構造の説明に集中してください
+・自信がない内容には【要確認】と付けてください</pre></div>
+ <p>社名や数字をあえて出させないのがポイントです。構造の説明なら間違いは比較的少なく、数字の誤りに引っかかる心配も減ります。</p>
+
+ <h3>STEP2：競合比較表の枠を作る</h3>
+ <div class="prompt-box"><div class="pb-head"><span>② 競合比較表</span><button class="pb-copy" type="button">コピー</button></div><pre>就活の企業研究で、A社・B社・C社（同じ業界の3社）を比べる表を作りたいです。
+
+・行に比較の観点（主な事業、主な顧客、強み、今後力を入れる分野、働き方、採用で求める人物像）
+・列にA社・B社・C社
+・中身は空欄のままにして、それぞれ「どの資料のどこを見れば埋められるか」を書いてください
+  （例：採用サイトの社員紹介、有価証券報告書の「事業の内容」、中期経営計画）</pre></div>
+ <p>表の中身までAIに埋めさせると、確かめようのない情報が混ざります。枠と調べる場所だけ出してもらい、中身はPerplexityや公式サイトで埋めましょう。Perplexityで調べるときは「A社 中期経営計画 重点分野」のように具体的に聞き、出典リンクを開いて、企業の公式ページかどうかを確認します。</p>
+
+ <h3>STEP3：IR資料をNotebookLMで読む</h3>
+ <p>上場企業なら、企業サイトの「IR情報」や「投資家情報」のページに決算説明資料や中期経営計画のPDFがあります。有価証券報告書は金融庁のEDINETで無料で閲覧できます。これらをNotebookLMに追加して、次のように聞きます。</p>
+ <div class="prompt-box"><div class="pb-head"><span>③ IR資料の要約（NotebookLM）</span><button class="pb-copy" type="button">コピー</button></div><pre>この資料を読んで、就活生向けに次の点をまとめてください。
+
+1. この会社の主な事業と、売上の柱になっている事業
+2. 今後力を入れると書かれている分野
+3. 課題やリスクとして挙げられている点
+4. 就活生が説明会で質問するとよさそうな点を3つ
+
+・資料に書かれていることだけを使い、書かれていないことは「資料に記載なし」としてください
+・専門用語には短い説明を付けてください</pre></div>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div><strong>要約の各項目から、資料の該当箇所を開いて読む</strong>のがコツです。気になった数字は原文で確かめてからメモしましょう。</div></div>
+
+ <h3>STEP4：逆質問・志望動機につなげる</h3>
+ <div class="prompt-box"><div class="pb-head"><span>④ 逆質問・志望動機の材料</span><button class="pb-copy" type="button">コピー</button></div><pre>私はA社のインターンに応募予定の大学3年生です。
+企業研究で分かったことと、私の興味を下に書きます。
+
+【分かったこと】（一次情報で確かめた内容を箇条書きで）
+【私の興味・就活の軸】（例：地域の人の生活を支える仕事がしたい）
+
+この2つをつなげて、次を作ってください。
+1. 説明会や面接で聞ける逆質問を5つ（調べれば分かる質問は除く）
+2. 志望動機に使えそうな「A社でなければならない理由」の候補を3つ
+・私が書いていない事実は足さないでください</pre></div>
+ <p>「調べれば分かる質問は除く」と入れておくと、ホームページを見れば分かるような質問が減ります。就活の軸がまだない人は、先に<a href="shukatsu-ai-self-analysis">ChatGPTで自己分析する方法</a>で整理しておくとスムーズです。</p>
+
+ <h2><span class="h2-no">4</span>AIの情報を一次情報で裏取りする手順</h2>
+ <p>AIで集めた情報は、次の公式の資料と照らし合わせます。</p>
+ <div class="table-wrapper">
+ <table class="comparison-table">
+ <thead><tr><th>確かめたいこと</th><th>見る資料</th></tr></thead>
+ <tbody>
+ <tr><td>仕事内容・求める人物像・選考の流れ</td><td>企業の採用サイト・募集要項</td></tr>
+ <tr><td>事業の中身・売上の内訳</td><td>有価証券報告書（EDINET）、決算説明資料</td></tr>
+ <tr><td>今後の方針・力を入れる分野</td><td>中期経営計画、統合報告書</td></tr>
+ <tr><td>最近の動き</td><td>企業サイトのニュースリリース</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>資料の日付を見る。</strong>中期経営計画は数年ごとに作り直されます。AIが古い計画を引いていることもあるので、最新版かどうかを確認しましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>まとめサイトは出典にしない。</strong>Perplexityの出典が個人ブログや就活まとめ記事だった場合は、公式の資料で確かめ直します。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>非上場企業は資料が少ない。</strong>有価証券報告書がない会社も多いので、採用サイト・会社案内・説明会で聞いた話を中心にまとめます。</div></div>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">AIには「どこを読めばいいか」を教えてもらって、答えは資料で確かめるんですね。</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">そういうこと。確かめた事実は<a href="shukatsu-chatgpt-es">ESの志望動機</a>にも、<a href="shukatsu-ai-interview">面接練習</a>の材料にも使えるよ。</div>
+ </div>
+
+ <h2><span class="h2-no">5</span>志望業界が固まったらスカウト型サイトも使う</h2>
+ <p>企業研究を進めると、「この業界が気になる」「こういう会社が合いそう」という方向が見えてきます。そこまで来たら、自分から応募するのと並行して、<strong>企業から声をかけてもらう仕組み</strong>も使ってみましょう。</p>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">1</span><div class="s-title">業界を絞る</div><div class="s-text">この記事の手順で志望業界の候補を決める</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">2</span><div class="s-title">プロフィールを書く</div><div class="s-text">調べて分かった関心をプロフィールに反映</div></li>
+ <li><img src="/images/student/step-scout.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">3</span><div class="s-title">スカウトを待つ</div><div class="s-text">知らなかった企業から声がかかることも</div></li>
+ </ul>
+ <p>プロフィールの書き方は<a href="shukatsu-scout-profile-ai">逆求人サイトのプロフィールをAIで作る方法</a>でまとめています。</p>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>プロフィールを見た企業からスカウトが届く</li><li>無料の適性検査で自分の傾向を確認できる</li><li>調べていなかった業界の企業と出会うきっかけになる</li></ul>
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカを見てみる →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ </div>
+ </div>
+ <p class="stu-note">※広告を含みます。サービス内容は2026年11月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ChatGPTの企業研究の情報は信用できますか？</div><div class="faq-a">そのままは信用できません。学習時点より後の情報を知らなかったり、もっともらしい誤りを出したりすることがあります。売上・社員数・事業内容などの事実は、企業の採用サイトやIR資料、有価証券報告書で必ず確かめてください。</div></div>
+ <div class="faq-item"><div class="faq-q">企業研究は無料のAIだけでできますか？</div><div class="faq-a">できます。ChatGPT・Perplexity・NotebookLMはいずれも無料プランがあり、この記事の使い方なら無料の範囲で進められます。回数などの上限は変わることがあるので、各サービスの公式ページで確認してください。</div></div>
+ <div class="faq-item"><div class="faq-q">有価証券報告書はどこで読めますか？</div><div class="faq-a">上場企業の有価証券報告書は、金融庁の電子開示システムEDINETで無料で閲覧できます。企業サイトのIR（投資家情報）ページにも掲載されていることが多いです。非上場企業は提出義務がない場合が多いため、採用サイトや会社案内を中心に調べます。</div></div>
+ <div class="faq-item"><div class="faq-q">AIで調べた内容をESや面接でそのまま話してもいいですか？</div><div class="faq-a">おすすめしません。AIの要約は誰が調べても似た内容になります。一次情報で確かめた事実に、自分が気になった点や説明会で聞いた話を足して、自分の言葉で話すようにしましょう。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>ChatGPTで業界の構造と比較の観点を整理する</li>
+ <li>Perplexityで出典付きで調べ、NotebookLMでIR資料を読む</li>
+ <li>事実は採用サイト・IR資料・有価証券報告書で裏取りする</li>
+ <li>分かったことを逆質問と志望動機の材料に変える</li>
+ </ol>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPT自己分析のコピペ用プロンプト5選</span></a>
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ <a href="shukatsu-ai-interview"><img src="/images/student/interview-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPT面接練習を音声でする方法｜無料上限</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

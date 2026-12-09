@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>逆求人プロフィールをChatGPTで作る方法【プロンプト付】 | AI navi</title>
+ <meta name="description" content="キミスカやOfferBoxでスカウトが来ないときは、プロフィールの中身を見直すのが先。ChatGPTで自己PR・ガクチカを逆求人向けに整える手順と、コピペ用プロンプト3つ、AIに書かせるときの注意点を大学生向けに解説。">
+ <meta name="keywords" content="逆求人 プロフィール 書き方 AI, キミスカ 自己PR ChatGPT, OfferBox プロフィール ChatGPT, スカウト 来ない プロフィール, 逆求人 自己PR">
+ <meta property="og:title" content="逆求人プロフィールをChatGPTで作る方法【プロンプト付】">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-scout-profile-ai">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="スカウトが来ない逆求人プロフィールをChatGPTで直す手順と、コピペ用プロンプト3つを大学生向けに解説。">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="逆求人プロフィールをChatGPTで作る方法【プロンプト付】">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-scout-profile-ai">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"逆求人プロフィールをChatGPTで作る方法【プロンプト付】","image":"https://ai-navi.app/images/student/es-hero.svg","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"逆求人プロフィールをChatGPTで作る方法","item":"https://ai-navi.app/articles/shukatsu-scout-profile-ai"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"逆求人サイトのプロフィールをChatGPTで書いてもバレませんか？","acceptedAnswer":{"@type":"Answer","text":"AIが書いた文章をそのまま載せると、具体的な出来事や数字が少ない、誰にでも当てはまる文章になりがちです。人事は多くのプロフィールを読み比べているので、目に留まりにくくなります。エピソードと数字は自分で出し、AIには質問役と文章の整理を任せるのが安全です。"}},
+ {"@type":"Question","name":"キミスカとOfferBoxに同じ自己PRを使い回してもいいですか？","acceptedAnswer":{"@type":"Answer","text":"使い回して問題ありません。中身の事実は同じで大丈夫です。ただ、入力欄の大きさや見え方はサービスごとに違うので、冒頭の1〜2文だけはそれぞれの画面で読みやすいか確認しましょう。"}},
+ {"@type":"Question","name":"登録したのにスカウトが来ません。何から直せばいいですか？","acceptedAnswer":{"@type":"Answer","text":"まず未入力の項目を埋め、写真と自己PRを登録してください。キミスカ・OfferBoxとも、プロフィールを充実させるほどスカウトやオファーが届きやすくなると案内しています。そのうえで、自己PRの冒頭に強みと具体的な行動が書かれているかを見直しましょう。"}},
+ {"@type":"Question","name":"キミスカやOfferBoxは学生もお金がかかりますか？","acceptedAnswer":{"@type":"Answer","text":"どちらも学生は無料で利用できると公式サイトに書かれています。料金がかかるのはスカウトを送る企業側です。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; 大学生の就活×AI &gt; 逆求人プロフィールをChatGPTで作る</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>逆求人プロフィールをChatGPTで作る方法【プロンプト付】</h1>
+ <div class="article-meta"><span>2026年12月9日</span><span>読了 約6分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/es-hero.svg" alt="ChatGPTと一緒に文章を作る大学生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">逆求人サイトに登録したのに、スカウトがほとんど来ません…。自己PRは「明るくて誰とでも話せます」って書いたんですけど。</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">それだと人事は「どんな場面で何をする人か」が想像できないんだよね。ChatGPTに<strong>質問してもらいながら書き直す</strong>と、30分くらいで見違えるよ。</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <p style="margin:0 0 8px;">スカウトが来ない原因は、未入力の項目と「誰にでも書ける自己PR」のどちらかであることが多いです。ChatGPTには<strong>質問役と整理役</strong>を任せ、エピソードと数字は自分で出す。この分担でプロフィールを作り直しましょう。</p>
+ <ul>
+ <li>まず<strong>写真・自己PRを含めて項目を埋める</strong></li>
+ <li>自己PRは<strong>冒頭1〜2文で強みと行動</strong>が分かる形に</li>
+ <li>完成したら<strong>キミスカなど無料の逆求人サイトに載せて</strong>スカウトを待つ</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:20px auto;">
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカに無料登録してプロフィールを作る →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ <p class="stu-note">※広告を含みます。学生の利用は無料です（公式サイトより）。</p>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>スカウトが来ないプロフィールの共通点</h2>
+ <p>逆求人サイトでは、企業がプロフィールを読んで「会ってみたい」と思った学生にだけ声をかけます。OfferBoxは企業が送れるオファーの数に制限があり、一斉送信もできないと公式サイトで説明しています。企業は限られた枠を誰に使うか選んでいるので、読んだ瞬間に人物像が浮かばないプロフィールは後回しになります。</p>
+ <p>よく見かけるのは次の3パターンです。</p>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>項目が空いている。</strong>写真なし、自己PRが1行だけ、という状態です。キミスカもOfferBoxも、プロフィールを充実させるほど届きやすくなると案内しています。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>強みが言葉だけ。</strong>「コミュニケーション能力」「責任感」と書いてあっても、それを示す場面がないと読み手は判断できません。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>結論が最後にある。</strong>人事は多くのプロフィールを流し読みします。冒頭で「何が得意な人か」が分からないと、その先まで読まれにくくなります。</div></div>
+
+ <h2><span class="h2-no">2</span>ChatGPTでプロフィールを作る3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">材料をメモする</div><div class="s-text">バイト・ゼミ・サークルで工夫したことを箇条書きで</div></li>
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">AIに質問してもらう</div><div class="s-text">「なぜ」「何をした」に答えて中身を増やす</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">冒頭を磨いて載せる</div><div class="s-text">最初の2文で強みと行動が伝わるか確認</div></li>
+ </ul>
+ <p>強みがまだはっきりしない人は、先に<a href="shukatsu-ai-self-analysis">ChatGPTで自己分析するプロンプト</a>で材料を出しておくと、STEP1がすぐ終わります。</p>
+
+ <h2><span class="h2-no">3</span>コピペで使えるプロンプト</h2>
+ <h3>① 材料を引き出してもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは新卒採用の人事担当者です。
+逆求人サイトに載せる自己PRを作るため、私にインタビューしてください。
+
+・質問は1回に1つだけ。私が答えるまで次の質問はしない
+・「なぜそうしたか」「自分は具体的に何をしたか」「数字で言うとどれくらいか」を深掘りする
+・6問ほど聞いたら、私の強みの候補を2つ挙げる
+
+【メモ】
+・（例）カフェのアルバイト1年半
+・（例）ゼミで地域のイベント企画を担当</pre></div>
+
+ <h3>② 逆求人向けの自己PRに整える</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP2の最後に使う</span><button class="pb-copy" type="button">コピー</button></div><pre>ここまでの私の回答だけを使って、逆求人サイトのプロフィールに載せる自己PRを作ってください。
+
+・最初の2文で「強み」と「それを示す行動」が分かるようにする
+・次に具体的なエピソード、最後に仕事でどう活かしたいかを書く
+・私が言っていない事実や数字は足さない
+・「貢献しました」「大切さを学びました」のような定番表現は避ける
+・大学生が書いた自然な文体で、400字前後</pre></div>
+
+ <h3>③ 人事の目線でチェックしてもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>STEP3で使う</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは1日に何十件も学生のプロフィールを読む採用担当者です。
+次の自己PRを読んで、以下を答えてください。
+
+1. 冒頭2文だけ読んだとき、どんな学生だと思ったか
+2. 面接で深掘りしたくなる点を3つ
+3. 具体性が足りない箇所と、私に追加で聞くべき質問
+
+書き直しはせず、指摘と質問だけにしてください。
+
+【自己PR】
+（ここに貼る）</pre></div>
+
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>③で<strong>「書き直しはしないで」</strong>と頼むのがポイントです。指摘だけもらって自分で直すと、面接でも自分の言葉で話せます。</div></div>
+
+ <h3>ビフォー・アフター例</h3>
+ <p>下は説明用に作った例文です。</p>
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">よくある自己PR</span>私の強みはコミュニケーション能力です。アルバイトでは誰とでも仲良くなり、お店の雰囲気づくりに貢献しました。</div>
+ <div class="ba-after"><span class="ba-label">質問に答えて書き直し</span>私の強みは、相手が言い出しにくい困りごとを先に聞きにいくことです。カフェのバイトで、新人が質問しづらそうだったので、シフト後に5分だけ振り返りの時間を作りました。</div>
+ </div>
+ <p>右は、どんな場面で何をする人かが分かります。読んだ人事が「この振り返りは続いたの？」と聞いてみたくなるので、会う理由ができます。</p>
+
+ <h2><span class="h2-no">4</span>AIに書かせるときの注意点</h2>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>丸写しはしない。</strong>スカウトを受けると、面接や面談でプロフィールの内容を深掘りされます。自分が言っていない話が入っていると、2〜3問目で答えに詰まります。面接での受け答えは<a href="shukatsu-ai-interview">AIで面接練習する方法</a>で事前に試しておくと安心です。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>盛った数字を入れない。</strong>AIは文章を整えるときに数字を補いがちです。プロンプトに「言っていない事実は足さない」と必ず書きましょう。</div></div>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>個人情報は伏せる。</strong>本名・大学名・バイト先の店名はAIに入力せず、「カフェ」「ゼミ」のようにぼかします。</div></div>
+ <p>自己PRと同じ流れでガクチカも作っておくと、プロフィールの空欄がさらに減ります。書き方は<a href="shukatsu-chatgpt-es">ChatGPTでESとガクチカを作る方法</a>にまとめています。</p>
+
+ <h2><span class="h2-no">5</span>どの逆求人サイトに登録する？</h2>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">作ったプロフィールは、まず1つのサイトに載せて反応を見よう。迷ったら<strong>スカウトの「本気度」が分かるキミスカ</strong>から始めるのがおすすめだよ。</div>
+ </div>
+ <p>キミスカのスカウトは、ゴールド・シルバー・ノーマルの3種類に分かれています。公式サイトによると、ゴールドは全体の4%ほどしかない希少なスカウトです。届いたスカウトの種類で企業の熱量がある程度分かるので、どこから返信するか決めやすくなります。80問の適性検査（受検は1人1回）も無料で受けられるので、AIで出した強みの答え合わせにも使えます。</p>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>ゴールド・シルバー・ノーマルの3種類のスカウト</li><li>無料の適性検査で強みを確認できる</li><li>プロフィールは登録後も更新できる</li></ul>
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカに無料登録する →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ </div>
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">OfferBox（オファーボックス）</div>
+ <ul><li>企業のオファー送信数に制限があり、一斉送信なし</li><li>自己分析ツール「AnalyzeU+」も無料</li><li>同じ自己PRを流用して併用できる</li></ul>
+ <!-- A8審査中 s00000019828001 承認後にpx.a8.netへ差替 -->
+ <a class="stu-btn" href="https://offerbox.jp/" target="_blank" rel="nofollow noopener">OfferBoxを見てみる →</a>
+ </div>
+ </div>
+ <p class="stu-note">※広告を含みます。サービス内容は2026年12月時点の各公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">6</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">逆求人サイトのプロフィールをChatGPTで書いてもバレませんか？</div><div class="faq-a">そのまま載せると、出来事や数字が少ない「誰にでも当てはまる文章」になりがちで、目に留まりにくくなります。エピソードと数字は自分で出し、AIには質問役と整理を任せましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">キミスカとOfferBoxに同じ自己PRを使い回してもいいですか？</div><div class="faq-a">問題ありません。ただ、画面での見え方はサービスごとに違うので、冒頭の1〜2文が読みやすいかはそれぞれ確認しておきましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">登録したのにスカウトが来ません。何から直せばいいですか？</div><div class="faq-a">まず未入力の項目を埋め、写真と自己PRを登録します。そのあと、自己PRの冒頭に強みと具体的な行動があるかをプロンプト③でチェックしてください。</div></div>
+ <div class="faq-item"><div class="faq-q">キミスカやOfferBoxは学生もお金がかかりますか？</div><div class="faq-a">どちらも学生は無料で使えると公式サイトに書かれています。料金を払うのはスカウトを送る企業側です。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>スカウトが来ないなら、まず空欄を埋めて写真と自己PRを登録する</li>
+ <li>ChatGPTには質問役とチェック役を頼み、事実と数字は自分で出す</li>
+ <li>自己PRは冒頭2文で「強み＋行動」が分かる形にする</li>
+ </ol>
+ </div>
+
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">プロフィールは登録後も直せるから、70点で載せて、反応を見ながら直していけばOK。まずは1つ登録してみよう！</div>
+ </div>
+ <div style="text-align:center;margin:20px auto;">
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカでプロフィールを登録する（無料） →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ <p class="stu-note">※広告を含みます。</p>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPT自己分析のコピペ用プロンプト5選</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ESをChatGPTで書くとバレる？企業の見方とバレない使い方 | AI navi</title>
+ <meta name="description" content="ESをChatGPTで書くとバレるのか、採用担当者の調査とAI判定ツールの精度から整理。AIっぽく見える文章の特徴、自分のエピソードで書き直す手順、添削用プロンプト、面接前のチェックリストを紹介します。">
+ <meta name="keywords" content="ES ChatGPT バレる, ES AI バレる, エントリーシート 生成AI 企業 判定, ES AI 使っていい, 就活 生成AI">
+ <meta property="og:title" content="ESをChatGPTで書くとバレる？企業の見方とバレない使い方">
+ <meta property="og:url" content="https://ai-navi.app/articles/shukatsu-es-ai-bareru">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="採用担当者の調査とAI判定ツールの精度から、ESにAIを使うときの注意点と書き直し方をまとめました。">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://ai-navi.app/articles/shukatsu-es-ai-bareru">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../student.css">
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"Article","headline":"ESをChatGPTで書くとバレる？企業の見方とバレない使い方","image":"https://ai-navi.app/images/student/es-hero.svg","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},
+ {"@type":"ListItem","position":2,"name":"大学生の就活×AI","item":"https://ai-navi.app/articles/shukatsu-chatgpt-es"},
+ {"@type":"ListItem","position":3,"name":"ESをChatGPTで書くとバレる？","item":"https://ai-navi.app/articles/shukatsu-es-ai-bareru"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"ESにChatGPTを使うのはルール違反ですか？","acceptedAnswer":{"@type":"Answer","text":"一律に禁止されているわけではありませんが、扱いは企業ごとに違います。募集要項や応募フォームに生成AIの利用についての注意書きがないか確認し、書かれている場合はそれに従ってください。"}},
+ {"@type":"Question","name":"AI判定ツールでESがAI製だと分かりますか？","acceptedAnswer":{"@type":"Answer","text":"確実には分かりません。OpenAIは自社のAI文章判定ツールについて、AIが書いた文章を正しく判定できたのは26%、人間の文章を誤ってAI製と判定したのが9%で、1,000文字未満の短文では信頼性がとても低いと公表し、2023年7月に提供を終了しています。"}},
+ {"@type":"Question","name":"採用担当者はどこでAIっぽさを感じていますか？","acceptedAnswer":{"@type":"Answer","text":"SHIFT AIが2026年5月に採用担当者503名に行った調査では、AI生成と感じる特徴の1位は「表現は洗練されているが、具体的なエピソードや数字が伴っていない」でした。自分の経験にしかない数字や場面を入れることが一番の対策です。"}},
+ {"@type":"Question","name":"AIで添削したESを面接で深掘りされたらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"ESに書いた数字・行動・理由を自分の言葉で説明できるかを提出前に確認しておきます。AIに面接官役をさせて深掘り質問を出してもらい、答えに詰まった部分はESの表現を自分の言える範囲に直しましょう。"}}]}
+ </script>
+</head>
+<body class="stu">
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="shukatsu-chatgpt-es">就活×AI</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb"><a href="/">ホーム</a> &gt; <a href="shukatsu-chatgpt-es">大学生の就活×AI</a> &gt; ESをAIで書くとバレる？</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>ESをChatGPTで書くとバレる？企業の見方とバレない使い方</h1>
+ <div class="article-meta"><span>2026年12月9日</span><span>読了 約6分</span></div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。</div>
+
+ <div class="stu-profile">
+ <img src="/images/student/avatar-kenma.svg" alt="筆者 小田健真のイラスト" width="84" height="84">
+ <div>
+ <div class="p-name">小田 健真</div>
+ <span class="p-role">現役大学生・AIツールライター</span>
+ <p class="p-bio">地方大学に通いながら、ChatGPTやClaudeの使い方を発信しています。就活でAIを「ズルせず上手に」使う方法をまとめています。</p>
+ </div>
+ </div>
+
+ <figure class="stu-figure"><img src="/images/student/es-hero.svg" alt="ChatGPTと一緒にESを書く大学生のイラスト" width="800" height="400"></figure>
+
+ <div class="talk right">
+ <div class="t-face"><img src="/images/student/avatar-kouhai.svg" alt="就活生ゆい" width="60" height="60">ゆい</div>
+ <div class="t-bubble">インターンのES、ChatGPTに直してもらったんですけど…これって企業にバレますか？落とされたらどうしよう。</div>
+ </div>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">「AIを使ったか」を機械で見抜くのは難しいんだ。ただ、<strong>AIっぽい文章は人が読むと目につきやすい</strong>。調査で分かっていることから順に見ていこう。</div>
+ </div>
+
+ <div class="stu-answer">
+ <span class="a-label">この記事の結論</span>
+ <ul>
+ <li>AI判定ツールの精度には限界があり、<strong>「使ったか」を確実に判定する方法はない</strong></li>
+ <li>採用担当者が引っかかるのは<strong>具体的なエピソードや数字がない文章</strong></li>
+ <li>AIは添削と深掘り質問に使い、<strong>中身は自分の経験で書く</strong>。企業のルールは募集要項で確認する</li>
+ </ul>
+ </div>
+
+ <div style="text-align:center;margin:24px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">1</span>そもそも、ESにAIを使う学生はどれくらい？</h2>
+ <p>マイナビの「2027年卒 大学生キャリア意向調査4月＜就活生のAI利用について＞」（2026年4月25日〜30日、27卒の大学生・大学院生1,258名）では、就職活動でAIを使ったことがある学生は<strong>84.9%</strong>でした。使い方でいちばん多かったのは「ESの推敲」で<strong>71.8%</strong>です。</p>
+ <p>ESにAIを使う学生は多数派です。そのぶん、AIが出した文章をほぼそのまま出すと、ほかの応募者と似た内容になりやすくなります。</p>
+ <p class="stu-note">出典：<a href="https://career-research.mynavi.jp/reserch/20260526_110798/" target="_blank" rel="noopener">マイナビキャリアリサーチLab「2027年卒 大学生キャリア意向調査4月＜就活生のAI利用について＞」</a></p>
+
+ <h2><span class="h2-no">2</span>企業はAIで書いたESをどう見ている？</h2>
+ <h3>採用担当者の多くが「AIっぽさ」を感じている</h3>
+ <p>株式会社SHIFT AIが2026年5月20日〜24日に採用・人事担当者503名へ行ったインターネット調査では、応募書類が生成AIで作られたと「感じる」人が、新卒採用担当では<strong>76.0%</strong>でした。同じく新卒採用担当の<strong>64.0%</strong>が、生成AIで作った可能性が高い応募書類を理由に選考で落としたことがあると答えています。</p>
+ <p>AIっぽいと感じる特徴の1位は「表現は洗練されているが、具体的なエピソードや数字が伴っていない」（全体56.4%）、2位は「文章が整いすぎていて、どの候補者も同じような完成度に見える」（全体43.2%）でした。</p>
+ <div class="stu-point warn"><span class="pt-ico">!</span><div>これは担当者の<strong>「感じる」という回答</strong>で、本当にAIで書かれていたかを確かめた数字ではありません。一方で、同じ調査では見分け方が「わからない」という担当者も新卒で39.3%いました。</div></div>
+ <p class="stu-note">出典：<a href="https://prtimes.jp/main/html/rd/p/000000267.000116644.html" target="_blank" rel="noopener">株式会社SHIFT AI プレスリリース（PR TIMES、2026年5月29日）</a></p>
+
+ <h3>AI判定ツールも確実ではない</h3>
+ <p>OpenAIは2023年1月にAIが書いた文章を判定するツールを公開しましたが、英語の検証用データで、AIの文章を正しく判定できたのは<strong>26%</strong>、人間の文章を誤ってAI製と判定したのが<strong>9%</strong>でした。1,000文字未満の短い文章ではとても信頼性が低いとも書いています。ツールは精度の低さを理由に2023年7月20日で提供が終わりました。</p>
+ <p>ESの設問は400字前後のものが多く、判定ツールが苦手とする長さです。それより気をつけたいのは、<strong>内容が具体的か、面接で話す内容と食い違わないか</strong>の2点です。</p>
+ <p class="stu-note">出典：<a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/" target="_blank" rel="noopener">OpenAI「New AI classifier for indicating AI-written text」</a></p>
+
+ <div class="stu-point warn"><span class="pt-ico">!</span><div><strong>企業ごとのルールは必ず確認。</strong>生成AIの扱いは会社によって違います。募集要項や応募フォームに注意書きがあれば、そちらに従ってください。</div></div>
+
+ <h2><span class="h2-no">3</span>AIっぽく見えるESの3パターン</h2>
+ <table class="comparison-table">
+ <thead><tr><th>パターン</th><th>よくある表現</th><th>直し方</th></tr></thead>
+ <tbody>
+ <tr><td>抽象語が多い</td><td>「主体性を発揮」「チームに貢献」「大切さを学んだ」</td><td>何をしたかを動詞で書く</td></tr>
+ <tr><td>同じ構文の繰り返し</td><td>「〜することで、〜を実現しました」が続く</td><td>文の長さと語尾を変える</td></tr>
+ <tr><td>エピソードが薄い</td><td>人数・期間・結果の数字がない</td><td>自分しか知らない数字を1つ入れる</td></tr>
+ </tbody>
+ </table>
+
+ <h2><span class="h2-no">4</span>自分のエピソードで書き直す3ステップ</h2>
+ <ul class="stu-steps">
+ <li><img src="/images/student/step-memo.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 1</span><div class="s-title">事実をメモに出す</div><div class="s-text">いつ・何人で・何に困って・自分が何をしたか</div></li>
+ <li><img src="/images/student/step-ai.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 2</span><div class="s-title">AIに質問と添削をさせる</div><div class="s-text">足りない情報を質問させ、AIっぽい箇所を指摘させる</div></li>
+ <li><img src="/images/student/step-edit.svg" alt="" width="96" height="96" loading="lazy"><span class="s-no">STEP 3</span><div class="s-title">声に出して直す</div><div class="s-text">普段言わない言葉は、自分の言い方に置き換える</div></li>
+ </ul>
+ <p>ゼロからの書き方は<a href="shukatsu-chatgpt-es">ChatGPTでESとガクチカを作る方法</a>にまとめています。材料が足りない人は、先に<a href="shukatsu-ai-self-analysis">ChatGPTで自己分析する方法</a>で強みを洗い出しておくと書きやすくなります。</p>
+
+ <h2><span class="h2-no">5</span>コピペで使えるプロンプト</h2>
+ <h3>① AIっぽい箇所を指摘してもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>添削用</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは新卒採用の担当者です。
+次のESを読んで、「どの学生にも当てはまりそう」「具体性が足りない」と感じる箇所を指摘してください。
+・書き直した文章は出さないでください
+・指摘ごとに「どんな事実を足せば具体的になるか」を質問の形で教えてください
+
+【ES】
+（ここに自分のESを貼る）</pre></div>
+
+ <h3>② 面接官として深掘り質問を出してもらう</h3>
+ <div class="prompt-box"><div class="pb-head"><span>深掘り用</span><button class="pb-copy" type="button">コピー</button></div><pre>あなたは面接官です。次のESを読んで、面接で聞きそうな深掘り質問を5つ出してください。
+「なぜそうしたのか」「ほかの方法は考えたか」「数字の根拠は何か」を必ず含めてください。
+質問は1つずつ出し、私が答えたら次の質問に進んでください。
+
+【ES】
+（ここに自分のESを貼る）</pre></div>
+
+ <h3>③ 自分の回答だけで文字数を整える</h3>
+ <div class="prompt-box"><div class="pb-head"><span>仕上げ用</span><button class="pb-copy" type="button">コピー</button></div><pre>ここまでの私の回答に出てきた事実だけを使って、400字に整えてください。
+・私が言っていない事実や数字は足さない
+・「貢献」「主体性」「大切さを学んだ」は使わない
+・同じ語尾を3回以上続けない</pre></div>
+
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>①と②では<strong>AIに書き直させない</strong>ようにしています。自分で直した文章なら、面接で聞かれても自分の言葉で答えられます。</div></div>
+
+ <h3>ビフォー・アフター例（架空の例です）</h3>
+ <div class="ba">
+ <div class="ba-before"><span class="ba-label">AIの文章をそのまま</span>私はゼミ活動において主体性を発揮し、メンバーと協力することで発表の質の向上に貢献しました。この経験を通じて、チームワークの大切さを学びました。</div>
+ <div class="ba-after"><span class="ba-label">自分の事実で書き直し</span>6人のゼミ発表で、準備が締め切り前日に集中するのが毎回の悩みでした。私は担当ごとの締め切りを3日前に決めて共有シートに書き出し、前日の作業をなくしました。</div>
+ </div>
+ <p>右は人数・日数・自分の行動が入っているので、読み手がイメージしやすく、面接で質問もしやすくなります。</p>
+
+ <h2><span class="h2-no">6</span>提出前に確認したい面接チェックリスト</h2>
+ <p>ESは面接で深掘りされる前提で読まれます。次の5つに「はい」と言えるか確認してから提出しましょう。</p>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>書いた数字（人数・期間・結果）の根拠を、何も見ずに説明できる</div></div>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>「なぜその行動を選んだか」を30秒で話せる</div></div>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>ESの中に、自分が普段使わない言葉が残っていない</div></div>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>うまくいかなかった点や、次ならどうするかも答えられる</div></div>
+ <div class="stu-point ok"><span class="pt-ico">✓</span><div>応募先の募集要項に、生成AIの利用に関する注意書きがないか確認した</div></div>
+ <p>声に出して練習したい人は、<a href="shukatsu-ai-interview">AIで面接練習する方法</a>の手順でプロンプト②の質問に答えてみてください。</p>
+
+ <h2><span class="h2-no">7</span>直したESは、スカウト型サイトのプロフィールにも使える</h2>
+ <div class="talk left">
+ <div class="t-face"><img src="/images/student/avatar-kenma.svg" alt="健真" width="60" height="60">健真</div>
+ <div class="t-bubble">具体的なエピソードに書き直したESは、スカウト型サイトのプロフィールにもそのまま使えるよ。企業がプロフィールを読んで声をかけてくれる仕組みなんだ。</div>
+ </div>
+ <p>プロフィール欄の埋め方は<a href="shukatsu-scout-profile-ai">逆求人プロフィールをAIで作る方法</a>で詳しく解説しています。</p>
+
+ <div class="svc-grid">
+ <div class="svc-card">
+ <span class="svc-tag">スカウト型・無料</span>
+ <div class="svc-name">キミスカ</div>
+ <ul><li>企業の本気度が分かる3種類のスカウト</li><li>無料の適性検査で強みを確認できる</li><li>ESの内容をそのまま活かせる</li></ul>
+ <a class="stu-btn navy" href="https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" target="_blank" rel="nofollow noopener">キミスカを見てみる →</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6" alt="">
+ </div>
+ </div>
+ <p class="stu-note">※広告を含みます。サービス内容は2026年12月時点の公式サイトの案内をもとにしています。</p>
+
+ <div style="text-align:center;margin:28px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <h2><span class="h2-no">8</span>よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item"><div class="faq-q">ESにChatGPTを使うのはルール違反ですか？</div><div class="faq-a">一律に禁止されているわけではありませんが、扱いは企業ごとに違います。募集要項や応募フォームに注意書きがあれば、それに従ってください。</div></div>
+ <div class="faq-item"><div class="faq-q">AI判定ツールでESがAI製だと分かりますか？</div><div class="faq-a">確実には分かりません。OpenAIの判定ツールは、AIの文章を正しく判定できたのが26%、人間の文章を誤判定したのが9%で、1,000文字未満の短文はとても不安定とされ、2023年7月に提供を終えています。</div></div>
+ <div class="faq-item"><div class="faq-q">採用担当者はどこでAIっぽさを感じていますか？</div><div class="faq-a">SHIFT AIの調査（2026年5月・採用担当者503名）では、「表現は洗練されているが、具体的なエピソードや数字が伴っていない」が1位でした。自分しか知らない数字や場面を入れましょう。</div></div>
+ <div class="faq-item"><div class="faq-q">AIで添削したESを面接で深掘りされたら？</div><div class="faq-a">提出前にプロンプト②で深掘り質問を出してもらい、詰まった部分はESを自分が説明できる表現に直しておきましょう。</div></div>
+ </div>
+
+ <div class="stu-summary">
+ <strong>まとめ</strong>
+ <ol>
+ <li>AI判定ツールで「使ったか」を確実に見抜く方法はない</li>
+ <li>採用担当者が引っかかるのは、具体的なエピソードや数字がない文章</li>
+ <li>AIには指摘と深掘り質問をさせ、書き直しは自分でする</li>
+ <li>企業ごとのルールは募集要項で確認する</li>
+ </ol>
+ </div>
+
+ <h3>あわせて読みたい</h3>
+ <div class="stu-related">
+ <a href="shukatsu-chatgpt-es"><img src="/images/student/es-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き</span></a>
+ <a href="shukatsu-ai-interview"><img src="/images/student/interview-hero.svg" alt="" width="800" height="400" loading="lazy"><span>AIで面接練習する方法｜ひとりで本番対策</span></a>
+ <a href="shukatsu-ai-self-analysis"><img src="/images/student/self-hero.svg" alt="" width="800" height="400" loading="lazy"><span>ChatGPTで自己分析する方法｜強みが3つ見つかる</span></a>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav"><a href="/">ホーム</a><a href="claude-review">Claudeレビュー</a><a href="chatgpt-review">ChatGPTレビュー</a><a href="/privacy-policy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+<script>
+document.querySelectorAll('.pb-copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt-box').querySelector('pre').innerText;try{navigator.clipboard.writeText(t);b.textContent='コピーしました';setTimeout(function(){b.textContent='コピー'},1500);}catch(e){}});});
+</script>
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>
