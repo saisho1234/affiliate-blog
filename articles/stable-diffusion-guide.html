@@ -40,7 +40,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google ColabでStable Diffusionは無料で使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）、ローカル環境を検討してください。"}},
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google ColabでStable Diffusionは無料で使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月1,100円〜）、ローカル環境を検討してください。"}},
     {"@type":"Question","name":"Google ColabでStable Diffusionが使えない場合の対処法は？","acceptedAnswer":{"@type":"Answer","text":"Colabで使えない原因は主に3つあります。(1) GPU割り当てエラー: 無料枠のGPUが混雑しているため、時間帯を変えて再試行するかColab Proにアップグレードしてください。(2) ノートブックのコードが古い: AUTOMATIC1111のバージョン更新でコードが動かなくなることがあります。GitHubで最新ノートブックを使ってください。(3) Googleのポリシー変更: 過去にSD関連のノートブック実行を制限した時期がありました。詳しくは「ColabでStable Diffusionが使えない問題と解決策」セクションをご覧ください。"}},
     {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月の確認時点では無料プランでもAUTOMATIC1111・ComfyUIが起動しましたが、その後、無料版でのWebUI実行は制限の対象とされています。有料のColab Proなら利用できますが、最新の利用条件はGoogle公式の案内を確認してください。無料で続けたいならローカル環境、手間を減らしたいならConoHa AI Canvasなど専用のクラウドサービスが現実的です。"}},
     {"@type":"Question","name":"Stable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Stable Diffusion本体はオープンソースで完全無料です。ローカルにインストールすれば生成コストはかかりません。ただしローカル動作には高性能なGPU（NVIDIA VRAM 6GB以上推奨）が必要です。PCスペックが足りない場合はGoogle Colab（無料枠あり）やConoHa AI Canvasなどのクラウドサービスを利用する方法もあります。"}},
@@ -55,15 +55,15 @@
     {"@type":"Question","name":"生成した画像の著作権はどうなる？","acceptedAnswer":{"@type":"Answer","text":"2026年現在、日本の著作権法ではAI生成画像の著作権の扱いが明確に定まっていません。一般的にはモデルのライセンスに従えば生成画像の利用は問題ないとされていますが、商用利用する場合はモデルのライセンス・利用規約を必ず確認してください。"}},
     {"@type":"Question","name":"スマホでStable Diffusionは使える？","acceptedAnswer":{"@type":"Answer","text":"スマホへのローカルインストールは現実的ではありません。ただしGoogle ColabやConoHa AI Canvasなどのクラウド型サービスはブラウザで操作できるため、スマホからでも利用可能です。ColabのWebUIもスマホのブラウザで開けますが、設定項目が多く画面が窮屈なので、スマホではプロンプト入力と生成確認程度にとどめるのが現実的です。"}},
     {"@type":"Question","name":"AUTOMATIC1111とComfyUIのどちらがおすすめ？","acceptedAnswer":{"@type":"Answer","text":"初心者にはAUTOMATIC1111が無難です。入力欄に値を入れるフォーム形式で、解説記事も多いからです。ComfyUIはノードをつなぐ形式で慣れが要りますが、複雑なワークフローの保存・再現や低VRAMでの動作に強みがあります。なおSD 3.5やFLUX.1を使いたい場合は、最初からComfyUIかForgeを選んでください。"}},
-    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。"}},
+    {"@type":"Question","name":"2026年もGoogle ColabでStable Diffusionは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月1,100円〜）の利用を検討してください。"}},
     {"@type":"Question","name":"Stable DiffusionをGoogle Colabで無料で使う方法は？","acceptedAnswer":{"@type":"Answer","text":"Google Colabにアクセスし、Googleアカウントでログイン → ランタイムを「T4 GPU」に設定 → AUTOMATIC1111のColabノートブックを開いて上から順にセルを実行するだけです。初回は5〜10分のセットアップ後、ブラウザ上でWebUIが操作できます。詳しい手順はGoogle Colabで使う方法セクションをご覧ください。Google Driveをマウントしてモデルを保存しておくと、次回セッション開始時も素早く再開できます。"}},
-    {"@type":"Question","name":"Stable Diffusion Google Colabが使えない場合の代替手段は？","acceptedAnswer":{"@type":"Answer","text":"Colabが使えない場合の代替手段は主に3つです。(1) ConoHa AI Canvas（月550円〜）: 国内サービスで安定性が高く、ブラウザだけで商用利用OKの高品質画像生成が可能。(2) Colab Pro（月$9.99）: 無料枠より優先的にGPUが割り当てられ安定して利用できる。(3) ローカル環境構築: NVIDIA GPU（VRAM 8GB以上）があれば完全無料・無制限で利用可能。詳しくはColabで使えない問題と解決策をご覧ください。"}},
+    {"@type":"Question","name":"Stable Diffusion Google Colabが使えない場合の代替手段は？","acceptedAnswer":{"@type":"Answer","text":"Colabが使えない場合の代替手段は主に3つです。(1) ConoHa AI Canvas（月1,100円〜）: 国内サービスで安定性が高く、ブラウザだけで商用利用OKの高品質画像生成が可能。(2) Colab Pro（月$9.99）: 無料枠より優先的にGPUが割り当てられ安定して利用できる。(3) ローカル環境構築: NVIDIA GPU（VRAM 8GB以上）があれば完全無料・無制限で利用可能。詳しくはColabで使えない問題と解決策をご覧ください。"}},
     {"@type":"Question","name":"Stable DiffusionはMacで使えますか？","acceptedAnswer":{"@type":"Answer","text":"Apple Silicon搭載Mac（M1/M2/M3/M4）で動作しますが、NVIDIA GPU搭載PCと比べて大幅に遅くなります。PyTorch MPSバックエンドで動作するため、通常のWindows向けとはインストール手順が異なります。快適に使いたい場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスの利用を推奨します。詳しくはMacでStable Diffusionを使う場合の注意点をご覧ください。"}},
     {"@type":"Question","name":"img2imgとtxt2imgの違いは？","acceptedAnswer":{"@type":"Answer","text":"txt2imgはテキスト（プロンプト）のみで画像を生成します。img2imgは既存の画像+テキストを入力し、元画像をベースに新しい画像を生成します。スケッチからリアル画像を作りたい場合や、写真のスタイル変換をしたい場合に便利です。Denoising Strengthの値で元画像からの変化度合いを調整できます。詳しくはimg2imgの使い方セクションをご覧ください。"}},
     {"@type":"Question","name":"Stable Diffusionで生成した画像をSNSに投稿しても大丈夫？","acceptedAnswer":{"@type":"Answer","text":"使用するモデルのライセンスに依存します。標準のSD 1.5やSDXLはCreativeML Open RAIL-Mライセンスで、商用利用も可能です。ただし、一部のファインチューンモデルは非商用に限定されている場合があるため、利用前にCivitaiのモデルページ等でライセンスを確認してください。"}},
     {"@type":"Question","name":"ForgeとAutomatic1111（A1111）どちらを使うべき？","acceptedAnswer":{"@type":"Answer","text":"新規ユーザーにはForgeを推奨します。A1111をベースに高速化・省メモリ化されており、VRAM 6GB以下のGPUでも快適に動作します。UIはA1111とほぼ同じなので移行も簡単です。既にA1111に慣れている場合は無理に移行する必要はありません。"}},
     {"@type":"Question","name":"LoRAとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Low-Rank Adaptationの略で、少量のデータで特定のスタイルやキャラクターを学習させる技術です。ベースモデルに追加して使用し、アニメ調・写真調など特定の画風を再現できます。CivitAIなどで多数の無料LoRAが公開されています。プロンプト内で<lora:filename:0.8>のように記述して有効化します。"}},
-    {"@type":"Question","name":"Google ColabでStable Diffusionは使えなくなった？","acceptedAnswer":{"@type":"Answer","text":"無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。"}},
+    {"@type":"Question","name":"Google ColabでStable Diffusionは使えなくなった？","acceptedAnswer":{"@type":"Answer","text":"無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月1,100円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。"}},
     {"@type":"Question","name":"Stable Diffusionを無料で使う方法は？","acceptedAnswer":{"@type":"Answer","text":"無料で使う方法は主に2つです。(1) ローカル環境: NVIDIA GPU（VRAM 6GB以上推奨）搭載のPCがあれば、AUTOMATIC1111やComfyUIをインストールして無料・枚数無制限で生成できます。(2) Google Colab（無料プラン）: ブラウザだけで試せますが、無料版でのWebUI実行は制限の対象とされているため、短時間の動作確認向けです。GPU付きのPCがあるならローカル、なければ月額制のクラウドサービスが現実的です。"}},
     {"@type":"Question","name":"Google Colabで「バックエンドを割り当てられませんでした」と表示される場合の対処法は？","acceptedAnswer":{"@type":"Answer","text":"Google ColabでStable Diffusionを実行しようとして「バックエンドを割り当てられませんでした」が表示される場合、主にGPUリソースの不足が原因です。対処法は以下の通りです：①しばらく待ってから再実行する（数分〜1時間後、夜間や早朝は比較的空いています）②「ランタイム」→「ランタイムのタイプを変更」でGPUを再選択して接続し直す③ランタイムを一度切断して再接続する（「ランタイム」→「セッションを管理」→切断）④Colab Pro（月$9.99）にアップグレードして優先アクセスを取得する⑤ConoHa AI Canvasなど専用のクラウドGPUサービスに切り替える。無料枠のGPUは需要が高く割り当てに失敗することがあるため、時間帯を変えるだけで解決するケースも多いです。"}}]}
   </script>
@@ -228,7 +228,7 @@
           <span style="background: #2563eb; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 4px;">人気No.1</span>
           <strong style="font-size: 1.05rem;">ConoHa AI Canvas</strong>
         </div>
-        <p style="margin: 0 0 10px; font-size: 0.9rem; color: #475569;">月550円〜。GPU不要・ブラウザだけで即開始。商用利用OK。日本語サポートで初心者にも安心。</p>
+        <p style="margin: 0 0 10px; font-size: 0.9rem; color: #475569;">月1,100円〜。GPU不要・ブラウザだけで即開始。商用利用OK。日本語サポートで初心者にも安心。</p>
         <a href="/articles/conoha-ai-canvas-howto" style="display: inline-block; background: #2563eb; color: #fff; padding: 10px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.92rem;">ConoHa AI Canvasの詳細レビューを見る →</a>
       </div>
       <div style="background: #fff; border-radius: 10px; padding: 18px; border: 1px solid #e2e8f0;">
@@ -245,10 +245,10 @@
 
   <!-- CTA（冒頭） -->
   <div class="cta-block">
-    <h3>月550円でGPU使い放題。PCなしでStable Diffusion品質を体験するならConoHa AI Canvas</h3>
-    <p><strong>月550円からGPU使い放題</strong>。高性能GPUの購入不要・ブラウザだけで動作・商用利用OK。Pythonのインストールやノートブックの実行は不要で、申し込み後すぐ生成画面に入れます。Colabの「GPUに接続できません」で毎回待たされている方向け。</p>
-    <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-outline">今すぐGPU環境を試す →</a>
-    <div class="cta-note">※ 初期費用0円・時間課金で無駄なし</div>
+    <h3>Colabで動かないなら、ブラウザだけでStable Diffusionが使えるConoHa AI Canvas</h3>
+    <p><strong>月1,100円・WebUI10時間分込み</strong>（超過分は1分6.6円）。生成枚数の上限はありません。高性能GPUの購入不要・ブラウザだけで動作・商用利用OK。Pythonのインストールやノートブックの実行は不要で、申し込み後すぐ生成画面に入れます。Colabの「GPUに接続できません」で毎回待たされている方向け。</p>
+    <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-outline">ConoHa AI Canvasの料金を見る →</a>
+    <div class="cta-note">※ 広告を含みます。無料プランはありません</div>
   </div>
 
 <div class="experience-box" style="background: #f0fdf4; border-left: 4px solid #22c55e; padding: 20px; margin: 24px 0; border-radius: 0 8px 8px 0;">
@@ -385,7 +385,7 @@
       <p><strong>解決策:</strong></p>
       <ul>
         <li>2026年8月の確認時点では起動できたが、その後は無料版でのWebUI実行が制限対象とされている（冒頭の追記参照）</li>
-        <li>制限が発生した場合の代替: <strong>ConoHa AI Canvas</strong>（月550円〜）、ローカル環境構築、Replicate API</li>
+        <li>制限が発生した場合の代替: <strong>ConoHa AI Canvas</strong>（月1,100円〜）、ローカル環境構築、Replicate API</li>
         <li>Colab Pro/Pro+ユーザーは制限対象外になるケースが多い</li>
       </ul>
     </div>
@@ -413,7 +413,7 @@
           <tr><th>方法</th><th>コスト</th><th>難易度</th><th>安定性</th><th>おすすめ度</th></tr>
         </thead>
         <tbody>
-          <tr class="compare-highlight-green"><td><strong>ConoHa AI Canvas</strong></td><td>月550円〜</td><td>超簡単</td><td>高い</td><td>★★★★★</td></tr>
+          <tr class="compare-highlight-green"><td><strong>ConoHa AI Canvas</strong></td><td>月1,100円〜</td><td>超簡単</td><td>高い</td><td>★★★★★</td></tr>
           <tr class="compare-highlight-blue"><td><strong>Colab Pro</strong></td><td>月$9.99</td><td>簡単</td><td>高い</td><td>★★★★☆</td></tr>
           <tr><td><strong>ローカルインストール</strong></td><td>無料（GPU必要）</td><td>やや難</td><td>最高</td><td>★★★★☆</td></tr>
           <tr><td><strong>Replicate API</strong></td><td>従量課金</td><td>中級</td><td>高い</td><td>★★★☆☆</td></tr>
@@ -518,7 +518,7 @@
           </tbody>
         </table>
       </div>
-      <p style="font-size: 0.88rem; color: #78350f; margin: 14px 0 0;"><strong>結論:</strong> Colab Proは月$9.99（約1,500円）。ただし付与されるのはコンピューティングユニットで、A100など上位GPUを使うと早く減ります。SDXL程度ならT4のままで足ります。ノートブックの保守自体が面倒なら<a href="/articles/conoha-ai-canvas-howto" style="color: #2563eb; font-weight: 700;">ConoHa AI Canvas（月550円〜）</a>も検討してください。</p>
+      <p style="font-size: 0.88rem; color: #78350f; margin: 14px 0 0;"><strong>結論:</strong> Colab Proは月$9.99（約1,500円）。ただし付与されるのはコンピューティングユニットで、A100など上位GPUを使うと早く減ります。SDXL程度ならT4のままで足ります。ノートブックの保守自体が面倒なら<a href="/articles/conoha-ai-canvas-howto" style="color: #2563eb; font-weight: 700;">ConoHa AI Canvas（月1,100円〜）</a>も検討してください。</p>
     </div>
 
     <h3>Google ColabでStable Diffusionを使う手順（ステップバイステップ）</h3>
@@ -673,8 +673,8 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
     <!-- CTA: 比較表直後 -->
     <div class="cta-inline-box">
       <p>「Google Colabの無料枠が終わった・遅くて使えない」という方に →</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="af-link-btn">今すぐGPU環境を試す →</a>
-      <div style="font-size:0.78rem;color:#9a3412;margin-top:8px;">※ 初期費用0円・時間課金で無駄なし | 月額550円〜</div>
+      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="af-link-btn">ConoHa AI Canvasの料金を見る →</a>
+      <div style="font-size:0.78rem;color:#9a3412;margin-top:8px;">※ 広告を含みます。無料プランはありません | 月額1,100円〜</div>
     </div>
 
     <!-- AdSense: 比較表後 -->
@@ -780,9 +780,9 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <!-- CTA（中間） -->
     <div class="cta-block">
       <h3>インストールが面倒・PCスペックが足りない方へ</h3>
-      <p>ConoHa AI CanvasはブラウザでStable Diffusion品質の画像生成が可能。インストール不要・VRAM制限なし・月550円〜。</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-outline">今すぐGPU環境を試す →</a>
-      <div class="cta-note">※ 初期費用0円・時間課金で無駄なし</div>
+      <p>ConoHa AI CanvasはブラウザでStable Diffusion品質の画像生成が可能。インストール不要・自分のPCのVRAMは不要・月1,100円〜。</p>
+      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-outline">ConoHa AI Canvasの料金を見る →</a>
+      <div class="cta-note">※ 広告を含みます。無料プランはありません</div>
     </div>
 
     <!-- AdSense: 中間 -->
@@ -1161,7 +1161,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         </thead>
         <tbody>
           <tr><td><strong>初期費用</strong></td><td>無料</td><td>GPU代10〜15万円</td><td>無料（お試し）</td></tr>
-          <tr><td><strong>月額費用</strong></td><td>無料（Pro: $9.99）</td><td>電気代のみ</td><td>550円〜</td></tr>
+          <tr><td><strong>月額費用</strong></td><td>無料（Pro: $9.99）</td><td>電気代のみ</td><td>1,100円〜</td></tr>
           <tr><td><strong>セットアップ難易度</strong></td><td>簡単</td><td>やや難しい</td><td>超簡単</td></tr>
           <tr><td><strong>GPU性能</strong></td><td>T4（無料）/ A100（Pro）</td><td>自分のGPU次第</td><td>クラウドGPU</td></tr>
           <tr><td><strong>利用時間制限</strong></td><td>あり（無料: 数時間/日）</td><td>なし</td><td>なし</td></tr>
@@ -1186,7 +1186,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
           <tr><td>Stable Diffusion Online（stablediffusionweb.com）</td><td>あり（制限あり）</td><td>ブラウザだけで即利用・SD 2.1ベース</td></tr>
           <tr><td>Hugging Face Spaces</td><td>あり（低速）</td><td>多数のモデルをブラウザで無料試用</td></tr>
           <tr><td>Google Colab（無料プラン）</td><td>あり（時間制限）</td><td>T4 GPU。WebUI実行は制限対象のため短時間の試用向け</td></tr>
-          <tr><td>ConoHa AI Canvas</td><td>無料お試しあり</td><td>月550円〜・安定・商用利用OK（国内サービス）</td></tr>
+          <tr><td>ConoHa AI Canvas</td><td>なし</td><td>月1,100円〜・安定・商用利用OK（国内サービス）</td></tr>
         </tbody>
       </table>
     </div>
@@ -1301,10 +1301,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <div style="background:#f5f3ff;border-radius:12px;padding:20px 24px;margin:28px 0;border-left:4px solid #7c3aed;">
       <p style="font-weight:800;font-size:1.05em;margin:0 0 6px;color:#5b21b6;">GPU不要でAI画像生成｜ConoHa AI Canvas</p>
-      <p style="font-size:0.88em;color:#334155;margin:0 0 14px;">月額1,100円〜・ブラウザだけで本格AI画像生成。初月無料で試せる。</p>
+      <p style="font-size:0.88em;color:#334155;margin:0 0 14px;">月額1,100円〜・ブラウザだけで本格AI画像生成。10時間分の利用料込み。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank"
          style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 28px;border-radius:8px;font-weight:700;text-decoration:none;font-size:0.95em;">
-        ConoHaを無料で試す →
+        ConoHa AI Canvasの料金を見る →
       </a>
       <img src="https://www19.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" width="1" height="1" style="display:none;" alt="">
       <p style="font-size:0.75em;color:#64748b;margin:8px 0 0;">※広告を含みます</p>
@@ -1317,10 +1317,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <p>APIベースのクラウドGPUサービス。生成1回ごとの従量課金です。画面操作ではなくコードから呼び出す前提なので、自作アプリやスクリプトに画像生成を組み込みたい開発者向けです。</p>
 
     <div class="cta-block-orange" style="margin: 32px 0;">
-      <h3>Google Colabに疲れた方へ — ConoHa AI Canvasなら接続切れ・枠切れなし。月550円〜で安定生成</h3>
-      <p>「生成の途中でまた切れた」「GPUの割り当て待ち」が続くなら。ConoHa AI Canvasはブラウザだけで安定してAI画像生成できるクラウドサービス。GPUなし・インストール不要・商用利用OK・日本語サポートあり。無料プランで今すぐ試せます。</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse">今すぐGPU環境を試す →</a>
-      <div class="cta-note">※ 初期費用0円・時間課金で無駄なし</div>
+      <h3>Google Colabに疲れた方へ — ConoHa AI Canvasなら月1,100円〜、GPUの設定なしで使える</h3>
+      <p>「生成の途中でまた切れた」「GPUの割り当て待ち」が続くなら。ConoHa AI Canvasはブラウザだけで安定してAI画像生成できるクラウドサービス。GPUなし・インストール不要・商用利用OK・日本語サポートあり。月10時間までの利用料込みです。</p>
+      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse">ConoHa AI Canvasの料金を見る →</a>
+      <div class="cta-note">※ 広告を含みます。無料プランはありません</div>
     </div>
 
     <!-- ===== 15. こんな人におすすめ ===== -->
@@ -1352,7 +1352,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
           <li>インストール作業をしたくない</li>
           <li>スマホやタブレットからも使いたい</li>
           <li>ノートブックの更新やエラー対応に時間を取られたくない</li>
-          <li>月550円〜の低コストで商用利用したい</li>
+          <li>月1,100円〜の低コストで商用利用したい</li>
         </ul>
       </div>
     </div>
@@ -1399,7 +1399,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="faq-list">
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionは無料で使える？</div>
-        <div class="faq-a">2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）、ローカル環境を検討してください。</div>
+        <div class="faq-a">2026年8月25日の確認時点では、無料プランでもT4 GPU（VRAM約15GB）でSDXLまで動作しました。ただしその後、無料版ではAUTOMATIC1111などのWebUI実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。無料版は短時間の動作確認にとどめ、継続して使うならColab Pro（月$9.99）やConoHa AI Canvas（月1,100円〜）、ローカル環境を検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionが使えない場合の対処法は？</div>
@@ -1459,7 +1459,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">2026年もGoogle ColabでStable Diffusionは無料で使えますか？</div>
-        <div class="faq-a">2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月550円〜）の利用を検討してください。</div>
+        <div class="faq-a">2026年8月の確認時点では、無料プランのT4 GPU（VRAM約15GB）でSDXL・SD 3.5 Mediumまで動作しました。ただしその後、無料版ではWebUIの実行が制限の対象とされ、警告や接続切断が報告されています。毎日使うならColab Pro（月$9.99）またはConoHa AI Canvas（月1,100円〜）の利用を検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable DiffusionをGoogle Colabで無料で使う方法は？</div>
@@ -1467,7 +1467,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable Diffusion Google Colabが使えない場合の代替手段は？</div>
-        <div class="faq-a">Colabが使えない場合の代替手段は主に3つです。(1) <strong>ConoHa AI Canvas（月550円〜）</strong>: 国内サービスで安定性が高く、ブラウザだけで商用利用OKの高品質画像生成が可能。(2) <strong>Colab Pro（月$9.99）</strong>: 無料枠より優先的にGPUが割り当てられ安定して利用できる。(3) <strong>ローカル環境構築</strong>: NVIDIA GPU（VRAM 8GB以上）があれば完全無料・無制限で利用可能。詳しくは<a href="#colab-trouble">Colabで使えない問題と解決策</a>をご覧ください。</div>
+        <div class="faq-a">Colabが使えない場合の代替手段は主に3つです。(1) <strong>ConoHa AI Canvas（月1,100円〜）</strong>: 国内サービスで安定性が高く、ブラウザだけで商用利用OKの高品質画像生成が可能。(2) <strong>Colab Pro（月$9.99）</strong>: 無料枠より優先的にGPUが割り当てられ安定して利用できる。(3) <strong>ローカル環境構築</strong>: NVIDIA GPU（VRAM 8GB以上）があれば完全無料・無制限で利用可能。詳しくは<a href="#colab-trouble">Colabで使えない問題と解決策</a>をご覧ください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable DiffusionはMacで使えますか？</div>
@@ -1491,7 +1491,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       </div>
       <div class="faq-item">
         <div class="faq-q">Google ColabでStable Diffusionは使えなくなった？</div>
-        <div class="faq-a">無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月550円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。</div>
+        <div class="faq-a">無料版については使いにくくなっています。2026年8月の確認時点では動作しましたが、その後、無料版でのAUTOMATIC1111などWebUIの実行が制限の対象とされ、警告の表示や接続の切断、アカウントの利用制限が報告されています。続けて使うならColab Pro（月$9.99）やConoHa AI Canvas（月1,100円〜）などの代替サービス、またはローカル環境への切り替えを検討してください。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Stable Diffusionを無料で使う方法は？</div>
@@ -1506,7 +1506,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="cta-fullwidth">
       <h3>GPUなしでもStable Diffusionを使いたい？</h3>
       <p>ConoHa AI Canvasなら高性能GPU搭載のクラウド環境で、ブラウザからすぐに画像生成を始められます。</p>
-      <a href="https://www.conoha.jp/ai-canvas/" target="_blank" rel="nofollow noopener" class="cta-btn">今すぐGPU環境を試す →</a>
+      <a href="https://www.conoha.jp/ai-canvas/" target="_blank" rel="nofollow noopener" class="cta-btn">ConoHa AI Canvasの料金を見る →</a>
     </div>
 
     <div style="background:#f8f9fa;border-left:4px solid #4285f4;padding:16px;margin:24px 0;border-radius:0 8px 8px 0;">
@@ -1566,10 +1566,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <!-- CTA（末尾） -->
     <div style="background:#fff7ed;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
       <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】ConoHa AI Canvas｜Stable Diffusionをブラウザで使う</p>
-      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">インストール不要・GPU不要。月額550円〜でStable Diffusion品質の画像生成が使えます。ノートブックの保守やセッション切れの心配がなく、商用利用OK・日本語サポートあり。</p>
+      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">インストール不要・GPU不要。月額1,100円〜でStable Diffusion品質の画像生成が使えます。ノートブックの保守やセッション切れの心配がなく、商用利用OK・日本語サポートあり。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank"
          style="display:inline-block;background:#f97316;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">
-        今すぐ無料トライアルを始める →
+        ConoHa AI Canvasの料金を見る →
       </a>
       <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
       <p style="font-size:0.8em;color:#888;margin-top:8px;">※広告を含みます</p>
@@ -1655,7 +1655,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         </a>
         <a href="/articles/conoha-ai-canvas-howto" style="display: block; text-decoration: none; background: rgba(255,255,255,0.1); border-radius: 10px; padding: 20px; border: 1px solid rgba(255,255,255,0.2); transition: background 0.2s;">
           <span style="display: inline-block; background: #f59e0b; color: #fff; font-size: 0.7rem; font-weight: 700; padding: 3px 10px; border-radius: 4px; margin-bottom: 10px;">おすすめ</span>
-          <h3 style="color: #fff; font-size: 1rem; margin: 0 0 8px; border: none;">ConoHa AI Canvas レビュー｜月550円でAI画像生成</h3>
+          <h3 style="color: #fff; font-size: 1rem; margin: 0 0 8px; border: none;">ConoHa AI Canvas レビュー｜月1,100円でAI画像生成</h3>
           <p style="color: #94a3b8; font-size: 0.85rem; margin: 0;">GPU不要・ブラウザだけで使える国内サービス。実際に使ってみた感想・料金・メリットデメリットを正直レビュー。</p>
           <span style="display: inline-block; margin-top: 12px; color: #60a5fa; font-weight: 700; font-size: 0.88rem;">ConoHa AI Canvasレビューを読む →</span>
         </a>

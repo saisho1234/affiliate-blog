@@ -12,7 +12,7 @@
   const programs = [
     {
       name: 'MiriCanvas',
-      desc: 'AIが自動デザイン｜テンプレ10万点・完全無料',
+      desc: 'AIデザインツール｜無料プランあり',
       url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE',
       px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE',
       color: '#7c3aed',
@@ -20,7 +20,7 @@
     },
     {
       name: 'Notta',
-      desc: '録音→AI議事録｜42言語翻訳・月3時間無料',
+      desc: '録音→AI議事録｜月120分まで無料',
       url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+7FX302+5988+5YJRM',
       px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+7FX302+5988+5YJRM',
       color: '#0ea5e9',
@@ -36,11 +36,11 @@
     },
     {
       name: 'イルシル',
-      desc: 'AI資料自動生成｜月1,680円〜・3日間トライアルあり',
+      desc: 'AI資料自動生成｜月1,848円〜・無料は資料3個まで',
       url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75',
       px: 'https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75',
       color: '#ea580c',
-      label: '3日間試す →'
+      label: '公式を見る →'
     },
     {
       name: 'PLAUD NOTE',
@@ -105,6 +105,14 @@
       px: 'https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6',
       color: '#ea580c',
       label: '無料で登録する →'
+    },
+    {
+      name: 'ConoHa AI Canvas',
+      desc: 'Colabなしで画像生成｜月1,100円〜・10時間分込み',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ',
+      px: 'https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ',
+      color: '#f97316',
+      label: '料金を見る →'
     }
   ];
 
@@ -114,6 +122,8 @@
   let idx = 0;
   if (path.includes('shukatsu')) idx = 11;
   if (idx === 11) { /* 就活 */ }
+  // Colab・Stable Diffusion系: GPUで詰まった読者向けにConoHa AI Canvas(2026-12-11)
+  else if (/colab|stable-diffusion|lora-training|comfyui|conoha/.test(path)) idx = 12;
   else if (path.includes('plaud') || path.includes('ic-recorder')) idx = 4;
   else if (path.includes('notta') || path.includes('transcri') || path.includes('memo') || path.includes('voice') || path.includes('record') || path.includes('zenchord') || path.includes('meeting-minutes') || path.includes('english-meeting')) idx = 1;
   else if (path.includes('awarefy') || path.includes('mental')) idx = 2;
