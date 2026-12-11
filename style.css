@@ -1957,3 +1957,11 @@ details > ol, details > ul { padding-left: 1.4em; }
 }
 /* コードブロックは枠内で横スクロール（画面外に切れない） */
 :is(main, article, .article-wrap) pre { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* --- 2026-12-11 ヘッダー(.site-nav)のスマホはみ出し修正 --- */
+.site-header .container:has(> .site-nav) > .site-logo { flex-shrink: 0; white-space: nowrap; }
+.site-header .container:has(> .site-nav) > .site-logo a { color: var(--text); text-decoration: none; }
+@media (max-width: 768px) {
+  .site-header .container:has(> .site-nav) { gap: 16px; }
+  .site-header .container > .site-nav { min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+}

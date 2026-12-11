@@ -147,6 +147,7 @@
   if (idx === 3 && window.matchMedia && window.matchMedia('(max-width: 768px)').matches) idx = 0;
 
   const p = programs[idx];
+  const isSp = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
 
   // バナー要素を作成（初期非表示）
   const bar = document.createElement('div');
@@ -154,9 +155,9 @@
   bar.setAttribute('role', 'complementary');
   bar.setAttribute('aria-label', 'PR広告');
   bar.style.cssText = [
-    'position:fixed', 'bottom:-80px', 'left:0', 'right:0',
+    'position:fixed', 'bottom:-100%', 'box-sizing:border-box', 'left:0', 'right:0',
     'background:#0f172a',
-    'color:#fff', 'padding:12px 20px', 'z-index:99999',
+    'color:#fff', isSp ? 'padding:8px 12px' : 'padding:12px 20px', 'z-index:99999',
     'display:flex', 'align-items:center', 'justify-content:center',
     'gap:12px', 'font-size:0.85em', 'font-family:sans-serif',
     'box-shadow:0 -3px 20px rgba(0,0,0,0.4)',
@@ -166,7 +167,7 @@
 
   bar.innerHTML = `
     <span style="background:#fff2;padding:2px 7px;border-radius:4px;font-size:0.75em;opacity:0.8;flex-shrink:0;">PR</span>
-    <span style="opacity:0.9;flex-shrink:0;">${p.name}｜${p.desc}</span>
+    <span style="opacity:0.9;min-width:0;line-height:1.45;flex:${isSp ? '1 1 70%' : '0 1 auto'};">${p.name}｜${p.desc}</span>
     <a href="${p.url}" rel="nofollow noopener" target="_blank"
        style="background:${p.color};color:#fff;padding:8px 20px;border-radius:6px;font-weight:bold;text-decoration:none;white-space:nowrap;flex-shrink:0;font-size:0.95em;box-shadow:0 2px 8px rgba(0,0,0,0.3);">
       ${p.label}
@@ -181,7 +182,8 @@
 
   // 閉じるボタン：24時間非表示
   document.getElementById('af-close-btn').addEventListener('click', function () {
-    bar.style.bottom = '-80px';
+    bar.style.bottom = '-100%';
+    document.body.style.paddingBottom = '';
     setTimeout(function() { bar.remove(); }, 500);
     localStorage.setItem('af_banner_hidden', String(Date.now() + 24 * 60 * 60 * 1000));
   });
@@ -194,7 +196,7 @@
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     if (docHeight > 0 && scrolled / docHeight > 0.3) {
       bar.style.bottom = '0';
-      document.body.style.paddingBottom = '60px';
+      document.body.style.paddingBottom = bar.offsetHeight + 'px';
       shown = true;
       window.removeEventListener('scroll', checkScroll);
     }
@@ -205,7 +207,7 @@
   setTimeout(function() {
     if (!shown) {
       bar.style.bottom = '0';
-      document.body.style.paddingBottom = '60px';
+      document.body.style.paddingBottom = bar.offsetHeight + 'px';
       shown = true;
       window.removeEventListener('scroll', checkScroll);
     }
