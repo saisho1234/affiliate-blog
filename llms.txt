@@ -1,0 +1,143 @@
+# AI navi
+
+> 生成AIツール（ChatGPT・Claude・Gemini・DeepLなど）の料金・無料枠・使い方・トラブル対処を、実際に使って検証した結果とともに日本語で解説するサイト。料金や上限は各記事の更新日時点の公式情報をもとに記載しています。
+
+- 運営者情報: https://ai-navi.app/about
+- 本サイトはアフィリエイト広告を利用しています
+
+## DeepL・翻訳
+
+- [DeepL無料版の上限と解除方法5選【2026年】無制限に使える？文字数制限](https://ai-navi.app/articles/deepl-limit): DeepL無料版の上限は月50,000文字・ファイル翻訳月1件（5MBまで）。1回の入力は1,500文字（ログイン時5,000文字）が目安。「上限に達しました」の解除方法5選と、月
+- [DeepL Pro料金・評判｜Individual月1,150円〜は高い？【2026年】](https://ai-navi.app/articles/deepl-review): DeepL Proは2026年にIndividual・Team・Business・Enterpriseの4プランへ刷新。Individualは年払いで月1,150円〜・月30万文字
+- [AI翻訳ツール8選｜精度比較・無料あり【2026年】](https://ai-navi.app/articles/ai-translate-tools): DeepL・Google翻訳・ChatGPTなど8ツールを精度・速度・料金で実測比較。ビジネス文書や字幕翻訳の用途別おすすめも紹介します。
+- [英語会議AIツール5選【2026年】リアルタイム翻訳と英語議事録](https://ai-navi.app/articles/english-meeting-tools): 英語会議が聞き取れない時に使えるAIツール5選を比較。Nottaのリアルタイム字幕、DeepLの事前準備、Zoom・Teamsの翻訳字幕、英語の議事録をAIで作る手順と聞き返しフレ
+- [DeepL vs Google翻訳の違い【2026年】精度・料金](https://ai-navi.app/articles/deepl-vs-google): DeepLとGoogle翻訳を3パターン（ビジネスメール・技術文書・会話）で精度テスト比較。料金・セキュリティ・使い分けの結論を表付きで徹底解説。個人・ビジネス別おすすめも紹介。
+- [DeepLの代わりになる翻訳ツール7選｜代替を不満別に比較【2026年】](https://ai-navi.app/articles/deepl-alternatives): DeepLの代替は不満の種類で選ぶのが近道。文字数制限が嫌ならChatGPT・Claude、対応言語や無料重視ならGoogle翻訳、セキュリティ重視ならみらい翻訳。7ツールの料金・
+- [DeepLファイル翻訳の上限は月1件｜5つの回避法を実体験で解説【2026年】](https://ai-navi.app/articles/deepl-file-limit): DeepL無料版のファイル翻訳は月1件・5MBまで。PDF翻訳の制限と回避法5つ(Word変換・DeepL API・ChatGPT等)を実体験で解説。有料のIndividualなら
+- [DeepL無料版と有料版の違い5つ｜Pro課金すべき人を解説](https://ai-navi.app/articles/deepl-free-vs-pro): DeepL無料版と有料版(Pro)の違いを5つのポイントで比較。2026年の新プラン（Individual/Team/Business）の料金・文字数・ファイル数と、30日間無料体
+- [DeepL解約・退会・アカウント削除の方法｜できない時の対処【2026年】](https://ai-navi.app/articles/deepl-pro-cancel): DeepLの解約は申し込んだ場所で手続きします。Webはアカウントページ、iPhoneはApp Store、AndroidはGoogle Playから。解約できない時の確認点、解約
+- [スマートスピーカーおすすめ5選【2026年】Echo・Nest](https://ai-navi.app/articles/smart-speaker-recommend): スマートスピーカーおすすめ5選を徹底比較。Amazon Echo・Google Nest・HomePod miniをAI性能・音質・価格で評価。Alexa・Googleアシスタント
+- [DeepL Chrome拡張の使い方｜導入1分・ページ全体翻訳【2026年】](https://ai-navi.app/articles/deepl-chrome-extension): DeepLのChrome拡張機能はChromeウェブストアから無料で追加でき、文字を選択するだけでその場で翻訳できます。インストール3ステップ、選択翻訳・右クリック翻訳・ページ全体
+- [DeepL Pro料金｜Individual月1,150円〜・無料版との違い【2026年最新】](https://ai-navi.app/articles/deepl-pro-price): DeepL Proの料金をIndividual・Team・Business・Enterpriseの4プランで比較。Individualは年払いで月1,150円〜・月30万文字。無料
+- [DeepL Pro 無料トライアルのやり方と注意点【2026年】](https://ai-navi.app/articles/deepl-pro-trial): DeepL Proの無料トライアルは30日間で、対象はIndividualとTeamの2プラン。始め方と課金されないための注意点、トライアル中の解約、無料版（月50,000文字）と
+- [DeepLの使い方【2026年】PC・スマホ・アプリ別に解説](https://ai-navi.app/articles/deepl-how-to-use): DeepLの使い方をブラウザ版・デスクトップアプリ・Chrome拡張・スマホアプリ別に手順で解説。スマホでPDF・Wordを翻訳する方法、無料版の上限（月50,000文字・ファイル
+- [DeepLでWord・PDF・PowerPointを翻訳する方法と注意点](https://ai-navi.app/articles/deepl-word-pdf): DeepLのファイル翻訳でWord・PDF・PowerPointを訳す手順を解説。レイアウト崩れやスキャンPDF、無料版のファイル数制限など形式別の注意点と、翻訳後に必ず確認したい
+- [DeepL APIの使い方と料金【2026年】API Freeは終了？Developerプランとの違い](https://ai-navi.app/articles/deepl-api): DeepL API Freeは新規申し込みが終了し、新規は無料のDeveloperプラン（1回限り100万文字）から始める形に変わりました。既存契約者の扱いや有料プランとの違い、A
+- [DeepL Writeとは？使い方・無料範囲・文章校正としての実力](https://ai-navi.app/articles/deepl-write): DeepL Writeの機能と使い方、無料で使える範囲、有料版との違いを解説。英文メールや論文の推敲に向く点、日本語の校正では専用ツールと使い分けたい理由など、文章校正ツールとして
+- [DeepLの訳抜け・誤訳の原因と対処｜翻訳精度を上げるコツ](https://ai-navi.app/articles/deepl-accuracy): DeepLの訳抜けは、長い一文・文中の改行・箇条書きの崩れが主な原因です。一文を短く分け、改行を消して訳し直せば多くは直ります。訳抜けの見つけ方、誤訳しやすい7パターン、精度を上げ
+- [AI英会話アプリ 無料でどこまで使える？5つ比較【2026年】](https://ai-navi.app/articles/ai-eikaiwa-app): AI英会話アプリを無料で続けられるのはChatGPT音声モード（上限あり）程度で、スピークは7日間の無料体験のみ、ELSA Speakなどは無料版に機能制限あり。5アプリの無料範囲
+- [スピークの料金はいくら？無料体験後の請求と解約【2026年】](https://ai-navi.app/articles/speak-review): スピークの料金はプレミアム月3,800円・年19,800円、プラス月5,800円・年29,800円（App Store表示）。7日間の無料体験後は自動で有料に切り替わるため、解約は
+- [ChatGPT英会話は無料で何分？音声の上限【2026年】](https://ai-navi.app/articles/chatgpt-eikaiwa): ChatGPTの音声英会話は無料でも使えますが、時間は「直近24時間で限定的」とされ何分かは非公表です。Go・Plusは24時間あたり3時間。上限で止まったときの対処、15分の練習
+
+## ChatGPT・Claude・Gemini
+
+- [ChatGPT評判・口コミ｜無料vs Plus比較【2026年】](https://ai-navi.app/articles/chatgpt-review): ChatGPTの評判を、2年使い続けている筆者が本音レビュー。無料版とGo（月1,400円）・Plus（月3,000円）の違い、良い点と不満点、Claudeとの比較表を掲載。
+- [Claude評判・レビュー【2026年】ChatGPTと徹底比較](https://ai-navi.app/articles/claude-review): Claude AIを半年使った本音レビュー。ChatGPTとの比較表（速度・精度・価格・日本語品質）付きで違いを解説。無料版の制限・Pro（月$20）の価値・文章作成の実力を正直に
+- [Gemini（ジェミニ）の評判・評価【2026年】無料版と有料版を比較](https://ai-navi.app/articles/gemini-review): Geminiの評判を口コミで検証。無料版とAdvanced（月2,900円）の違い・ChatGPT/Claudeとの比較・Gmail連携の便利さを実体験で解説。Googleユーザー
+- [Perplexity AI 使い方・評判｜無料版 vs Pro比較【2026年】| AI navi](https://ai-navi.app/articles/perplexity-review): Perplexity AIを6ヶ月使った本音レビュー。無料版とPro(月$20)の違い・ChatGPTとの精度比較・活用法10選を実例付きで解説。登録不要で今すぐ試せます。
+- [Copilot評判・口コミ｜無料版vs Pro比較【2026年】](https://ai-navi.app/articles/copilot-review): Microsoft Copilotの評判を本音レビュー。無料版でできること、Pro(月3,200円)との5つの違い、ChatGPTとの比較を解説。どちらを選ぶべきか今すぐ確認。
+- [ChatGPTの始め方・使い方｜登録5分で完了・活用例10選【2026年】](https://ai-navi.app/articles/chatgpt-howto): ChatGPTの始め方を初心者向けに解説。無料登録は5分で完了。アカウント作成手順・プロンプトのコツ・活用例10選を紹介。今すぐ無料で始めましょう。
+- [ChatGPT副業で稼げない5つの原因と対処法【2026年】](https://ai-navi.app/articles/chatgpt-freelance-guide): ChatGPT副業で稼げない主な原因は、AIの文章をそのまま納品する・単価の低い案件だけに応募する・実績を見せられないの3つです。原因別の対処法と、初心者が最初の1件を取るまでの手
+- [ChatGPT無料は何回まで？制限解除はいつ【2026年】](https://ai-navi.app/articles/chatgpt-free-limit): ChatGPT無料版のテキストは2026年8月から回数無制限です。上限があるのは画像生成・ファイル・Deep Researchなど機能ごとで、解除時刻は固定ではなく上限到達時の表示
+- [ChatGPT無料版でできること15選【2026年】登録3分で今すぐ使える](https://ai-navi.app/articles/chatgpt-free-guide): ChatGPT無料版でできること15個を実例付きで紹介。登録3分・クレカ不要。文章作成・翻訳・画像生成まで無料で使える全機能と制限の対処法を解説 →
+- [ChatGPT使い方コツ15選｜仕事が速くなるプロンプト例と活用術【2026年】](https://ai-navi.app/articles/chatgpt-tips-ranking): ChatGPTの使い方・コツ15選を具体的なプロンプト例つきで解説。議事録・メール・翻訳など仕事で即使える活用術を網羅。今日から実践できるチートシート付き。
+- [Claude AIの使い方【2026年】登録・プロンプト例10選](https://ai-navi.app/articles/claude-howto): Claude AIの登録方法から使い方・プロンプト例10選まで初心者向けに解説。無料版でできること、ChatGPTとの違い、Pro切替タイミングまで分かる完全ガイド。
+- [Claude料金プラン比較【2026年】無料版・Pro・Teamの違いと選び方](https://ai-navi.app/articles/claude-pricing): Claude AIの料金を4プラン比較表で解説。無料版・Pro($20)・Team($25)の違い、ChatGPT Plusとのコスパ比較も。あなたに最適なプランが30秒でわかりま
+- [ClaudeとChatGPTどっちに課金すべき？【2026年】](https://ai-navi.app/articles/claude-vs-chatgpt): 課金するなら、画像生成・音声会話も使う人はChatGPT Plus（月3,000円）、長文の読み込みや日本語の文章作成が中心の人はClaude Pro（月$20）が向いています。料
+- [Claude無料版の制限まとめ｜回数上限・Pro版との違い5つ【2026年】](https://ai-navi.app/articles/claude-free-limit): Claude無料版の制限を解説。回数は5時間で15〜40回・モデルはSonnet 5のみ。Pro版との違い5つと制限の対処法を紹介。無料で最大限活用する方法がわかります。
+- [Claudeの上限リセットはいつ？5時間制の仕組みと対処法【2026年】](https://ai-navi.app/articles/claude-message-limit): Claudeの使用上限は深夜0時の一括リセットではなく、5時間のスライディングウィンドウ制で順次回復します。プラン別の制限比較、残り時間の確認方法、上限に達した時の対処法5つ、エラ
+- [Gemini無料版の回数制限・上限【2026年】有料版との違い](https://ai-navi.app/articles/gemini-free-limit): Gemini無料版の回数制限は5時間ごとリセット＋週の上限。具体的な回数は非公開で、Plusは2倍・Proは4倍です。上限の確認方法、Deep Research・画像生成の制限、上
+- [Perplexityが勝手にインストールされた時の削除方法と解約手順【2026年】](https://ai-navi.app/articles/perplexity-cancel): Perplexityが勝手に入った時の確認・削除方法と、Proの解約手順を解説。解約は課金した場所（Web・App Store・Google Play・ソフトバンク等）で行います。
+- [NotebookLM PDF要約｜読み込めない原因と聴く手順](https://ai-navi.app/articles/notebooklm-howto): NotebookLMでPDFが読み込めない原因は、1ソース50万語超・200MB超・コピー防止の3つ（公式ヘルプ）。分割や保護解除での対処に加え、PDFを出典付きで要約し音声概要で
+- [GPT-4oは今使える？提供終了の経緯と代わりのモデル【2026年】](https://ai-navi.app/articles/chatgpt-4o-guide): GPT-4oは2026年2月13日にChatGPTでの提供が終了しました。終了までの経緯、今のChatGPTで画像入力や音声会話を使う方法、無料版と有料版の現在の違いをまとめます。
+- [ChatGPT・Gemini・Claude無料ならどれ？](https://ai-navi.app/articles/chatgpt-vs-gemini-vs-claude): 無料で使うなら、文章のやり取りが中心ならテキスト無制限のChatGPT、長い資料をたまに読ませるならClaude、Google連携や安い有料版（月725円）も視野に入れるならGem
+- [ChatGPTで画像生成できない原因と対処法【2026年】](https://ai-navi.app/articles/chatgpt-image-generation): ChatGPTで画像生成できない原因は、無料版の上限到達・利用ポリシーによる拒否・通信や表示の不具合・未ログインの4つがほとんどです。表示ごとの対処法、無料版の枚数の考え方、作り方
+- [Geminiの使い方と始め方【2026年】スマホ・PC・Gmail連携の手順](https://ai-navi.app/articles/gemini-howto): Geminiの始め方をスマホ・PC別に手順で解説。質問・ファイル要約・音声入力の基本、GmailやGoogleドキュメントとの連携方法、プロンプト例、無料版とGoogle AI P
+- [Genspark無料の上限は？クレジットと使い方【2026年】](https://ai-navi.app/articles/genspark-howto): Gensparkの無料枠は1日100クレジットですが、累計の「生涯上限」に達すると補充が止まります。上限到達時の表示と対処、無料でできないこと（書き出し等）、節約の使い方、Plus
+- [Felo無料版の制限は？回数・クレジットと使い方【2026年】](https://ai-navi.app/articles/felo-howto): Feloの無料版は高速検索が無制限、プロ検索は1日5回まで。スライドやLiveDocはクレジットを消費します。制限にかかったときの対処、Felo Pro（月14.99ドル）で増える
+
+## 就活×AI
+
+- [ChatGPTでESとガクチカを作る方法｜コピペOKのプロンプト付き【2026】](https://ai-navi.app/articles/shukatsu-chatgpt-es): ChatGPTでES・ガクチカを書く手順を大学生向けに図解。経験の書き出し→AIで構成→自分の言葉に直す3ステップと、そのまま使えるプロンプト、バレない・落ちないための注意点をまと
+- [逆求人プロフィールをChatGPTで作る方法【プロンプト付】](https://ai-navi.app/articles/shukatsu-scout-profile-ai): キミスカやOfferBoxでスカウトが来ないときは、プロフィールの中身を見直すのが先。ChatGPTで自己PR・ガクチカを逆求人向けに整える手順と、コピペ用プロンプト3つ、AIに書
+- [ESをChatGPTで書くとバレる？企業の見方とバレない使い方](https://ai-navi.app/articles/shukatsu-es-ai-bareru): ESをChatGPTで書くとバレるのか、採用担当者の調査とAI判定ツールの精度から整理。AIっぽく見える文章の特徴、自分のエピソードで書き直す手順、添削用プロンプト、面接前のチェッ
+- [企業研究をChatGPT・AIで効率化する方法｜プロンプト4選](https://ai-navi.app/articles/shukatsu-ai-company-research): 企業研究・業界研究は、ChatGPTで整理、Perplexityで出典付き検索、NotebookLMでIR資料を読む形で分担すると速く進みます。コピペ用プロンプト4つと、AIの誤情
+- [ChatGPTで自己PRを作る方法【例文・プロンプト付】](https://ai-navi.app/articles/shukatsu-jikopr-chatgpt): ChatGPTで自己PRを作る手順を大学生向けに解説。強み→エピソード→入社後の活かし方の型、200字・400字への調整、強み別の書き出し例、コピペで使えるプロンプト3つを紹介しま
+- [面接の逆質問をChatGPTで作る方法｜プロンプト3選・NG例](https://ai-navi.app/articles/shukatsu-gyakushitsumon-ai): 面接の逆質問はChatGPTに丸投げせず、企業研究で調べた事実を渡して候補を出させるのがコツ。一次面接と最終面接での聞き分け、給与や休みだけ聞くなどのNG例、インターン面接でも使え
+- [ChatGPT面接練習を音声でする方法｜無料上限【2026年】](https://ai-navi.app/articles/shukatsu-ai-interview): ChatGPTの音声モードはスマホのVoiceアイコン（WebはStart Voice）から始め、面接官役のプロンプトを話すだけで模擬面接ができる。無料版は利用量に上限あり。考え中
+- [ChatGPT自己分析のコピペ用プロンプト5選【2026年】](https://ai-navi.app/articles/shukatsu-ai-self-analysis): ChatGPTで自己分析するなら「質問を1つずつしてもらう」プロンプトをコピペするのが最短。インタビュー・強み整理・弱み・診断形式・就活の軸の5種類と、結果が浅くなる原因と対処を大
+
+## 文字起こし・議事録
+
+- [Notta評判は悪い？デメリット5つと向かない人【2026年】](https://ai-navi.app/articles/notta-review): Nottaの悪い評判は、無料版の1回3分制限・書き出し不可・AI要約月10回・専門用語の誤変換・オフライン不可の5つに集約されます。それぞれの実際の仕様と対処、向かない人・向いてい
+- [ハイブリッド会議の議事録をAIで1本にする方法【2026年】](https://ai-navi.app/articles/ai-meeting-minutes): 対面とZoom・Teamsが混ざるハイブリッド会議は、会議室に録音端末を1台置くか、会議室PCもWeb会議に入れてAIボットで録れば1本の議事録にできます。手順と崩れる原因、Not
+- [PLAUD NOTE 評判・口コミ【2026年】精度・価格・Notta比較](https://ai-navi.app/articles/plaud-note-review): PLAUD NOTEの評判・口コミ・料金を徹底レビュー。本体27,500円〜のAIボイスレコーダーで録音から議事録まで自動化。Note Pro/NotePinとの比較やデメリットも
+- [AIメモ・議事録アプリおすすめ7選【2026年】自動文字起こし・音声メモ・無料比較](https://ai-navi.app/articles/ai-memo-tools): AI議事録・会議録自動生成ツールを徹底比較。PLAUD NOTE・Notta・Clova Noteなど8選を精度・料金・使いやすさで評価。会議の文字起こしを自動化する方法を解説。
+- [AI文字起こしツールおすすめ比較15選｜無料・精度・料金【2026年】](https://ai-navi.app/articles/ai-transcription-compare): Notta・PLAUD NOTE・Whisper・CLOVA Note・文字起こしさんなどAI文字起こし15ツールを精度・料金・無料枠で比較。議事録・インタビュー・講義など用途別の
+- [AI議事録ツールおすすめ7選【2026年】Zoom対応・精度比較表付き](https://ai-navi.app/articles/ai-gijiroku-tools): Zoom・Teams・Meet対応のAI議事録ツール7選を精度・料金で比較。Notta・Otter.ai・Felo・Clova Noteの機能と選び方を解説 →
+- [PLAUD NOTE使い方ガイド｜初期設定・録音・文字起こし手順](https://ai-navi.app/articles/plaud-note-howto): PLAUD NOTEの使い方を初心者向けに完全解説。初期設定4ステップ・録音モードの使い分け・文字起こし・AI要約・Zoom録音まで全手順を紹介。
+- [【2026年】PLAUD NOTEの料金・価格を徹底解説｜買う価値はあるのか？](https://ai-navi.app/articles/plaud-note-pricing): PLAUD NOTEの料金・価格を徹底解説。本体27,500円〜＋サブスク全プラン比較。Note/Note Pro/NotePinの価格差・買い方・コスパも紹介。2026年最新版。
+- [PLAUD NOTE文字起こし精度は本当？日本語で実測検証](https://ai-navi.app/articles/plaud-note-accuracy): PLAUD NOTEの文字起こし精度を日本語で実測テスト。静音97%・会議93%のデータ、Nottaとの比較、精度を上げるコツを公開。
+- [ICレコーダーおすすめ5選【2026年】会議・文字起こし向けに比較](https://ai-navi.app/articles/ic-recorder-recommend): 会議・講義の録音向けICレコーダーおすすめ5選。SONY ICD-UX575F・OLYMPUS LS-P5・SONY ICD-PX475などを比較表で紹介。選び方5つのポイント、A
+- [Notta使い方｜録音・文字起こしできない時の対処【2026年】](https://ai-navi.app/articles/notta-howto): Nottaで文字起こしされない原因の多くは、無料版の1回3分制限・マイクの入力先・Chrome拡張の録音対象タブ・会議Botの待機室です。原因別の対処と、PC・Chrome拡張・Z
+- [Notta料金と無料版の3分制限【2026年】有料との違い](https://ai-navi.app/articles/notta-pricing): Notta無料版は1回3分・月120分まで（3分なら最大40回分）。プレミアムは年払い月1,185円で1回5時間・月1,800分、ビジネスは月2,508円（税込）。3分・120分の
+- [Notta MemoとPLAUD NOTEどっち？価格と無料枠](https://ai-navi.app/articles/notta-vs-plaud): Notta Memoは本体23,500円・無料文字起こし月600分、PLAUD NOTEは27,500円・月300分（税込）。Zoom会議もNottaで録るならNotta Memo
+
+## 画像生成・デザイン
+
+- [Stable Diffusion×Colab【2026年】使えない時の対処法](https://ai-navi.app/articles/stable-diffusion-guide): Stable Diffusionの使い方を初心者向けに解説。Google Colabなら無料・インストール不要。使えない時の対処法やプロンプトの書き方も紹介【2026年最新】
+- [ComfyUIの使い方【2026年】導入から画像生成まで初心者向け](https://ai-navi.app/articles/comfyui-howto): ComfyUIの使い方を初心者向けに解説。Windowsへの導入方法、Colab・クラウドで使う方法、ノード画面の見方、最初の画像生成、ワークフロー保存、ComfyUI Manag
+- [Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み](https://ai-navi.app/articles/colab-pro-pricing): Google Colabの料金を公式ページで確認して整理。Colab Pro月1,179円・Pro+月5,767円・従量課金の違い、コンピューティングユニットの仕組み、無料版の制限
+- [LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点](https://ai-navi.app/articles/lora-training): Stable DiffusionのLoRAの作り方を入門者向けに解説。ローカルGPU・Colab・クラウドの環境選び、kohya_ssでの学習手順、画像枚数とタグ付け、学習率など設
+- [Colab「バックエンドを割り当てられませんでした」の原因と対処法6つ【2026年】](https://ai-navi.app/articles/colab-backend-error): Google Colabで「GPUバックエンドを割り当てられませんでした」と出る原因は、無料版のGPU利用上限と混雑です。今すぐ作業を続ける方法、待つ時間の目安、Stable Di
+- [MiriCanvas商用利用はどこまでOK？評判も【2026年】](https://ai-navi.app/articles/miricanvas-review): MiriCanvasで作ったデザインは広告・SNS・チラシ・名刺など宣伝目的なら無料版でも商用利用OK。一方、販売用Tシャツなど商品化や素材としての再販は不可。OK・NG例の表と、
+- [Canva Proの評判・口コミ｜無料版との違い5つと料金【2026年】](https://ai-navi.app/articles/canva-pro-review): Canva Proの評判・口コミを整理。無料版との違い（背景削除・Magic Resize・素材数・AI機能など）、料金プラン、デメリット、学生向けの無料プラン、30日間無料トライ
+- [AIデザイン自動生成ツール無料おすすめ7選【2026年】商用利用も比較](https://ai-navi.app/articles/ai-design-tools-free): AIでデザインを自動生成できる無料ツール7選を比較。MiriCanvas・Canva・Adobe Express・イルシルなどの無料枠と商用利用、文字を入れるだけでポスターやSNS
+- [Midjourney評判・料金・使い方【2026年】v7やDALL-E 3比較も](https://ai-navi.app/articles/midjourney-review): Midjourneyの評判・料金プラン4種の比較・v7最新情報・DALL-E 3との違いを徹底解説。初心者向けプロンプトの書き方ガイド付き。
+- [img2imgを無料で使えるAI｜写真から画像生成【2026年】](https://ai-navi.app/articles/ai-image-generation): img2imgを無料で試すなら、ChatGPT・Geminiに画像を添付して指示するのが最短。細かく調整したいならStable Diffusionのimg2img。やり方3ステップ
+- [AI画像生成の商用利用OK・NG一覧6選【2026年】| AI navi](https://ai-navi.app/articles/ai-image-commercial-use): AI画像生成6ツールの商用利用OK・NG・条件付きを一覧表で比較。Firefly・Midjourney・DALL-E 3の著作権リスクと規約の注意点を解説します。
+- [ConoHa AI Canvas使い方｜登録〜画像生成の手順【2026年】](https://ai-navi.app/articles/conoha-ai-canvas-howto): ConoHa AI Canvasはブラウザで使えるStable Diffusion環境。アカウント登録からWebUI起動、画像生成の手順、プロンプトのコツ、LoRA・Checkpo
+- [Stable Diffusion VRAM不足の解決法7選【2026年】](https://ai-navi.app/articles/stable-diffusion-vram): Stable DiffusionのVRAM不足エラーを解決する7つの方法を解説。--medvram・xformers・Forge移行など、VRAM 4GB〜8GBでも画像生成できる
+
+## ガジェット
+
+- [ペンタブおすすめ5選【2026年】5千円〜4.5万円を実機比較](https://ai-navi.app/articles/pentab-recommend): ペンタブ5台を実際に使って比較。XP-PEN 7千円台からWacom Pro 4.5万円まで、AI画像修正・イラスト用途別の選び方を解説します。
+- [ChatGPT・生成AIおすすめ本10選【2026年】入門・ビジネス別](https://ai-navi.app/articles/ai-books-recommend): ChatGPT・生成AIのおすすめ本10選を入門・ビジネス・プロンプト・技術書の4目的で紹介。2025〜2026年刊の改訂版を中心に、刊行時期・対象レベルを比較表にまとめ、最初の1
+- [ヘッドセットおすすめ5選【2026年】Web会議・リモートワーク向け比較](https://ai-navi.app/articles/headset-recommend): Web会議・リモートワーク向けヘッドセットおすすめ5選を比較。Jabra・Sony・Anker・Plantronics・Logicoolのノイズキャンセル・マイク品質・装着感を徹底
+- [モニターおすすめ5選【2026年】4K・USB-C対応を比較](https://ai-navi.app/articles/monitor-recommend): 4K・WQHD・USB-Cモニター5台を実機比較。3万円台のDellから色精度特化BenQまで、用途別の選び方と最安購入法を解説します。
+- [Webカメラおすすめ5選【2026年】比較表で選ぶリモートワーク向け](https://ai-navi.app/articles/webcam-recommend): Webカメラのおすすめ5機種を比較表で解説。Logicool C920n・BRIO 500、Anker C200、eMeet C960、Insta360 Linkの解像度・画角・オ
+- [USBマイクおすすめ5選【2026年】配信・会議・AI文字起こし対応](https://ai-navi.app/articles/microphone-recommend): 配信・Web会議・AI文字起こしに使えるUSBマイク5選を徹底比較。Blue Yeti・HyperX・RODE・Audio-Technicaを指向性・音質・価格で選ぶ方法を解説。
+- [ワイヤレスイヤホンおすすめ5選【2026年】テレワーク・Web会議向けモデル比較](https://ai-navi.app/articles/wireless-earbuds-recommend): ワイヤレスイヤホンおすすめ5選を比較。AirPods Pro 2・Sony WF-1000XM5・Ankerのノイキャン・通話品質・コスパを実際に使って検証。テレワークに向いている
+- [リモートワーク デスク環境おすすめ10選【2026年】快適な作り方](https://ai-navi.app/articles/remote-work-desk-setup): リモートワークのデスク環境おすすめ10選を徹底比較。FlexiSpot E7・エルゴヒューマン・Dell 4Kモニターなど5カテゴリ別に厳選。予算別プラン例付きで解説。
+- [AIをもっと活用するおすすめガジェット10選【2026年】在宅ワーク向け](https://ai-navi.app/articles/ai-gadget-recommend): AIツールを最大限に活かすおすすめガジェット10選。マイク・ヘッドセット・ウェブカメラ・スマートスピーカーなど、在宅ワークでAIと一緒に使いたいグッズをAmazon・楽天から紹介し
+
+## その他AIツール
+
+- [VPNおすすめ3選比較【2026年】料金・速度・安全性で選ぶ](https://ai-navi.app/articles/vpn-comparison): VPNおすすめ3社を徹底比較。NordVPN・ExpressVPN・MillenVPNの料金・速度・安全性を表で比較し、用途別の選び方を解説。海外旅行・セキュリティ対策に最適なVP
+- [無料AIツールおすすめ20選【2026年】登録不要で使えるAIと制限比較](https://ai-navi.app/articles/free-ai-tools): 無料で使えるAIツール20選を目的別に比較。登録なしで試せるAI、ChatGPT・Claude・Gemini無料版の違い、文章・画像・翻訳・文字起こし向けの無料枠と、制限を気にせず
+- [AIライティングの料金はいくら？無料枠と月額を比較【2026年】](https://ai-navi.app/articles/ai-writing-tools): AIライティングの費用は0円〜月3,000円前後が目安。ChatGPT Plus・Claude Pro・Google AI Pro・Catchyの月額を比較し、1記事あたりの費用と
+- [イルシル評判・口コミ【2026年】料金・使い方を本音レビュー](https://ai-navi.app/articles/irusiru-review): イルシルを3ヶ月使った正直な評判・口コミ。AI資料作成の精度・無料プランの制限・Gamma・Canvaとの比較、料金まで徹底レビュー。無料で試せます。
+- [twomi 口コミ・評判【2026年最新】写真1枚でAIアバター・料金・解約方法](https://ai-navi.app/articles/twomi-review): twomiを実際に使った口コミ・評判レビュー。写真1枚でAIアバターを数十秒生成。無料プランでできること・有料プランの料金・解約方法・Midjourneyとの違いを徹底解説。
+- [Awarefy（アウェアファイ）の評判・口コミ｜効果と料金【2026年】](https://ai-navi.app/articles/awarefy-review): Awarefy（アウェアファイ）の評判・口コミを良い点・気になる点に分けて整理。AIパートナーや認知行動療法（CBT）の機能、無料でできること、料金プラン、向いている人・向かない人
+- [Aiartyレビュー｜料金・Topaz比較【2026年】](https://ai-navi.app/articles/aiarty-review): Aiartyを実機検証。画像高画質化の精度・3つの料金プラン・Topaz比較・無料版の制限を正直レビュー。永久ライセンス7,880円〜、買い切りでコスパ抜群です。
+- [Notion AIレビュー【2026年】月$10で議事録が10分に短縮](https://ai-navi.app/articles/notion-ai-review): Notion AIを4ヶ月使った本音レビュー。月$10で議事録30分→10分に短縮。ChatGPTとの違い・無料お試し20回の活用法を解説します。
+- [文賢の評判・料金・使い方【2026年】AIライティング校正ツールを徹底レビュー](https://ai-navi.app/articles/bunken-review): 文賢（ブンケン）の評判・料金・使い方を解説。月額1,980円で100以上の視点から校正するAIライティングツール。口コミ・メリット・デメリット・ChatGPTとの比較も紹介。
+- [お名前.comの評判・料金【2026年】ドメイン取得手順と注意点](https://ai-navi.app/articles/onamae-review): お名前.comの評判と料金を解説。.com・.net・.jpは1人目の1つ目が初年度1円（2つ目以降は有料）。更新料の注意点、取得手順5ステップ、不要オプションの外し方、AIブログ
+- [イルシルの使い方とログイン方法【2026年】AIスライド5ステップ](https://ai-navi.app/articles/irusiru-howto): イルシルの使い方を、登録・ログインからAIスライド生成5ステップ、PowerPoint書き出しまで解説。フリープランでできること（資料3個まで・PDF/PPTX出力不可）と有料プラ
+- [AIプレゼンツール6社比較【2026年】イルシル・Gamma・Canva他](https://ai-navi.app/articles/irusiru-comparison): イルシル・Gamma・Canva等AIプレゼンツール6社を料金・日本語品質・AI精度・テンプレート数で徹底比較。2026年最新のおすすめランキング付き。
+- [イルシル料金・無料プランの制限【2026年】有料との違い](https://ai-navi.app/articles/irusiru-pricing): イルシルの料金プランと無料プランの制限を比較。フリー・パーソナル・法人の機能差・価格・割引、無料でできること・できないことを解説。他ツールとの料金比較・コスト計算付き。
+- [イルシルとGamma比較｜日本語資料ならどっち？10項目で解説【2026年】](https://ai-navi.app/articles/irusiru-vs-gamma): イルシルとGammaを料金・日本語対応・テンプレート数・AI生成品質など10項目で比較。日本語のビジネス資料ならイルシル、英語・海外向けのプレゼンならGammaが有利。シーン別のお
+- [パワポをAIで無料作成｜PPTX出力できるツール【2026年】](https://ai-navi.app/articles/ai-presentation-tools): パワポをAIで無料で作るなら、Canva（無料でPPTX可）かGamma（バッジ付きで書き出し可）。ChatGPTの構成をPowerPointの「アウトラインからスライド」に流す0
+- [AI記事はペナルティ？Googleの方針とSEO対策【2026年】](https://ai-navi.app/articles/ai-seo-tools): AIで書いた記事というだけでGoogleのペナルティは受けない。問題になるのは価値を足さずにページを量産する「大量生成コンテンツの不正使用」。Googleの公式方針、順位が落ちる原
+- [【2026年最新】AI動画生成ツールおすすめ10選｜料金・機能・使い方を徹底比較](https://ai-navi.app/articles/ai-video-tools): AI動画生成ツールのおすすめ10選を徹底比較。Runway・Kling AI・Sora・Pika・HeyGenなど人気ツールの料金・機能・日本語対応を2026年最新情報で解説。
+- [仕事でAIを使う情報漏洩対策｜学習オフ設定【2026年】](https://ai-navi.app/articles/ai-business-tools): 仕事でAIを使うなら、まず入力内容を学習に使わせない設定を確認。ChatGPTは「データコントロール」、Claudeは「Claudeの改善に協力」をオフ、法人プランは初期設定で学習
+- [【2026年】AIツールで稼ぐ副業8選｜初心者でも月5万円を目指す方法](https://ai-navi.app/articles/ai-side-job): AIツールを活用した副業8選を紹介。AIライティング・プレゼン作成代行・画像生成販売など。各副業の月収目安・難易度・おすすめツールを解説。初心者でもスタートできる副業ガイド。
+- [AIでPDF要約 無料の上限は？ページ数・容量比較【2026年】](https://ai-navi.app/articles/ai-summarize-tools): PDFを無料でAI要約するなら、ChatGPTは1日3ファイル・Claudeは図表まで読むのは100ページ以下・Geminiは1ファイル100MB・NotebookLMは1ソース5
+- [無料AIツールおすすめ15選【2026年】今すぐ使える目的別ランキング](https://ai-navi.app/articles/ai-free-ranking): 実際に半年以上使い込んだ無料AIツール15選を目的別に紹介。ChatGPT・Claude・Gemini・Perplexityを比較表で分かる。登録不要で使えるツールも解説。
+- [AI文章校正ツール9選【2026年】文賢・Shodo・ことばと比較・無料・法人向け](https://ai-navi.app/articles/ai-proofreading-tools): AI文章校正ツール9選を無料・有料・法人向けで比較。文賢（月1,980円）・Shodo・ことばと・Typoless・ChatGPTの違い、推敲に強いAI、法人向けの選び方まで結論か
+- [【2026年】Value AI Writer料金｜無料・有料比較](https://ai-navi.app/articles/value-ai-writer-pricing): Value AI Writerの料金プランを徹底比較。5日間無料トライアル・ライト月額3,278円・スタンダード月額5,478円・プレミアム月額8,778円の違い、他AIライティン
+- [Value AI Writer 使い方ガイド｜15分で記事生成する全手順](https://ai-navi.app/articles/value-ai-writer-howto): Value AI Writerの使い方を初心者向けに図解。登録から記事生成・WordPress連携まで15分で完了。5日間無料で試せます。
+- [AIメモアプリおすすめ7選｜自動要約・整理・文字起こしで比較【2026年】](https://ai-navi.app/articles/ai-note-tools): AIメモ・ノートアプリ7選を比較。会議の文字起こしならNotta、資料の要約・整理ならNotebookLM、メモと文書の一元管理ならNotion AI。料金・無料範囲・用途別のおす
+- [生成AI研修の費用と助成金｜個人・法人別に比較【2026年】](https://ai-navi.app/articles/generative-ai-school): 生成AI研修の費用は個人なら月16,280円〜、長期コースは79.2万円（給付金で最大80%戻る）。法人研修は人材開発支援助成金で経費の75%（中小企業）が助成対象。個人・法人別に
+- [生成AIパスポートの難易度と勉強時間｜合格率81%【2026年】](https://ai-navi.app/articles/genai-passport): 生成AIパスポートの合格率は81.2%（2026年8月試験）で入門レベル。勉強時間は生成AIを使っている人で2〜3週間、未経験なら1か月以上が目安。難しくなる新シラバスの範囲、経験
+- [Gammaクレジットがなくなったら？無料枠と使い方【2026年】](https://ai-navi.app/articles/gamma-howto): Gammaの無料クレジットは登録時の400のみで補充なし。使い切っても手動編集と共有は続けられ、追加は紹介（1件200）か有料プランだけです。無料ユーザーは購入不可。節約のコツと5
