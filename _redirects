@@ -1,4 +1,6 @@
 # articles - .html to clean URL 301 redirects
+/articles/ / 301
+/articles / 301
 /articles/ablenet-vps-review.html /articles/ablenet-vps-review 301
 /articles/ai-business-tools.html /articles/ai-business-tools 301
 /articles/ai-email-tools.html /articles/ai-email-tools 301
