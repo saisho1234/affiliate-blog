@@ -51,7 +51,7 @@
     {"@type":"Question","name":"Google翻訳のデータはGoogleに学習されますか？","acceptedAnswer":{"@type":"Answer","text":"Google翻訳の無料版では、入力したテキストがサービス改善のために利用される可能性があります。機密性の高い文書を翻訳する場合は、DeepL Proプラン（翻訳後データが即時削除される）の利用を推奨します。"}},
     {"@type":"Question","name":"ビジネス文書にはどちらの翻訳ツールが適していますか？","acceptedAnswer":{"@type":"Answer","text":"DeepL Proがおすすめです。翻訳の自然さ・正確さに加え、Proプランではデータが学習に使用されず翻訳後即時削除されるため、機密文書も安心して翻訳できます。また用語集機能で社内用語の統一も可能です。"}},
     {"@type":"Question","name":"DeepLの無料版に文字数制限はありますか？","acceptedAnswer":{"@type":"Answer","text":"はい。DeepL無料版は1ユーザーあたり月50,000文字までです。1回に貼り付けられる量はログインなしで1,500文字、ログイン時で5,000文字が目安です。頻繁に翻訳する方は、月30万文字まで使えるIndividual（年払いで月1,150円〜の目安）を検討してください。詳しくはDeepL上限エラーの解決法5選をご覧ください。"}},
-    {"@type":"Question","name":"Google翻訳のカメラ翻訳機能は便利ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、非常に便利です。スマートフォンのカメラで看板・メニュー・書類などをかざすだけでリアルタイム翻訳してくれます。旅行先や外国語レストランでの利用に特に重宝します。DeepLには同等のカメラ翻訳機能はありません。"}},
+    {"@type":"Question","name":"Google翻訳のカメラ翻訳機能は便利ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、かなり便利です。スマートフォンのカメラで看板・メニュー・書類などをかざすだけでリアルタイム翻訳してくれます。旅行先や外国語レストランでの利用に特に重宝します。DeepLには同等のカメラ翻訳機能はありません。"}},
     {"@type":"Question","name":"API利用はどちらがおすすめですか？","acceptedAnswer":{"@type":"Answer","text":"DeepL API Freeは新規申し込みができなくなりました（既存の契約者は引き続き月50万文字まで利用可能）。これから始める場合は、1回限り100万文字の無料枠が付くDeveloperプランで試し、足りなければGrowthなどの有料プランに移る流れです（料金は公式で確認）。大規模システムや多言語対応が必要な場合はGoogle Cloud Translation API（従量課金）が適しています。翻訳品質重視ならDeepL、多言語・スケーラビリティ重視ならGoogleです。"}},
     {"@type":"Question","name":"学術論文の翻訳にはどちらが適していますか？","acceptedAnswer":{"@type":"Answer","text":"DeepLを強くおすすめします。専門用語の文脈に応じた訳し分けや、長文の論理構造を保った翻訳において、DeepLはGoogle翻訳より明らかに優れています。さらにDeepL Proなら用語集機能で専門用語の訳語を固定できます。"}},
     {"@type":"Question","name":"DeepL ProとGoogle翻訳、コスパがいいのはどちらですか？","acceptedAnswer":{"@type":"Answer","text":"日常的な翻訳ならGoogle翻訳（完全無料・制限なし）のコスパが強みです。ビジネス利用の場合、DeepLのIndividual（年払いで月1,150円〜の目安）で翻訳品質とセキュリティが大幅に向上するため、費用対効果は十分に高いと言えます。業務で英語文書を週に数回以上扱うなら、DeepL Proへの投資をおすすめします。"}},
@@ -259,6 +259,7 @@
     }
   </style>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
@@ -313,7 +314,7 @@
         </ul>
       </div>
 
-      <p><strong>結論：ビジネス文書・論文の翻訳精度はDeepLが圧勝。旅行・日常の手軽さはGoogle翻訳が最強。</strong>2026年8月時点の最新版で、同じ3種類の文章を両方に翻訳させて徹底検証した結果をお伝えします。</p>
+      <p><strong>結論：ビジネス文書・論文の翻訳精度はDeepLが圧勝。旅行・日常の手軽さはGoogle翻訳が最強。</strong>2026年8月時点の最新版で、同じ3種類の文章を両方に翻訳させて検証した結果をお伝えします。</p>
       <p>実際に同じビジネスメール・技術文書・カジュアル文をDeepLとGoogle翻訳の両方で翻訳したところ、<strong>DeepLは日本語特有の婉曲表現を自然な英語に変換する力が圧倒的</strong>でした。一方Google翻訳は130言語対応・カメラ翻訳・完全無料という「手軽さ」で勝ります。</p>
       <p>この記事では、筆者が3年間使い込んだ経験をもとに<span class="highlight">同じ文章を翻訳して精度を比較検証</span>し、料金・セキュリティ・機能の違いまで表付きで解説します。</p>
 
@@ -578,7 +579,7 @@
         <tr><td>オフライン対応</td><td>アプリ版で一部対応</td><td><span class="highlight">アプリ版で言語パックDL対応</span></td></tr>
         <tr><td>カメラ翻訳</td><td>アプリで対応（撮影・保存画像から翻訳）</td><td><span class="highlight">リアルタイム対応</span></td></tr>
         <tr><td>音声翻訳</td><td>アプリで音声入力に対応（会話モードは要確認）</td><td><span class="highlight">会話モード対応</span></td></tr>
-        <tr><td>ニュアンス・自然さ</td><td><span class="highlight" style="font-size:1.1rem;">&#9678; 非常に自然</span></td><td>&#9675; やや機械的</td></tr>
+        <tr><td>ニュアンス・自然さ</td><td><span class="highlight" style="font-size:1.1rem;">&#9678; かなり自然</span></td><td>&#9675; やや機械的</td></tr>
         <tr><td>セキュリティ（有料版）</td><td><span class="highlight">翻訳後即時削除・非学習</span></td><td>Google規約に準拠</td></tr>
         <tr><td>用語集（カスタム辞書）</td><td><span class="highlight">あり（Pro版）</span></td><td>Advanced APIのみ</td></tr>
         <tr><td>デスクトップアプリ</td><td><span class="highlight">あり（Ctrl+C×2で翻訳）</span></td><td>なし</td></tr>
@@ -591,8 +592,8 @@
 
       <div class="internal-links">
         <p>DeepLの詳しいレビューはこちら</p>
-        <a href="deepl-review">DeepL Proの料金・評判を徹底レビュー｜無料版との違い・翻訳精度を実際に検証</a><br>
-        <a href="ai-translate-tools">AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを徹底比較</a><br>
+        <a href="deepl-review">DeepL Proの料金・評判をレビュー｜無料版との違い・翻訳精度を実際に検証</a><br>
+        <a href="ai-translate-tools">AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを比較</a><br>
         <a href="deepl-limit"><strong>DeepL無料版の上限と解決策はこちら</strong>｜文字数制限・ファイル上限の解除方法5選</a>
       </div>
 
@@ -765,7 +766,7 @@
 
       <p>ブラウザ利用では<strong>Google翻訳の手軽さが圧倒的</strong>です。Chromeでは海外サイトを開くだけで自動的に翻訳バーが表示されるため、拡張機能のインストールすら不要です。</p>
 
-      <p>一方、DeepLのデスクトップアプリは<strong>Ctrl+C×2回で即座に翻訳</strong>できるショートカットが非常に便利で、ビジネスユーザーに人気があります。</p>
+      <p>一方、DeepLのデスクトップアプリは<strong>Ctrl+C×2回で即座に翻訳</strong>できるショートカットがかなり便利で、ビジネスユーザーに人気があります。</p>
 
       <h3>モバイルアプリ</h3>
 
@@ -870,7 +871,7 @@
 
       <div class="recommend-card">
         <strong>翻訳者・ライター（下訳・チェック）</strong>
-        <p style="margin:0;font-size:0.92rem;line-height:1.7;">プロの翻訳者にとって、DeepLの下訳は非常に優秀です。そのまま納品できるレベルではありませんが、翻訳のベースとしての品質が高く、作業時間を大幅に短縮できます。</p>
+        <p style="margin:0;font-size:0.92rem;line-height:1.7;">プロの翻訳者にとって、DeepLの下訳はかなり優秀です。そのまま納品できるレベルではありませんが、翻訳のベースとしての品質が高く、作業時間を大幅に短縮できます。</p>
       </div>
 
       <div class="recommend-card">
@@ -981,7 +982,7 @@
 
       <div class="faq-item">
         <div class="faq-q">Q6. Google翻訳のカメラ翻訳機能は便利ですか？</div>
-        <div class="faq-a">はい、<strong>非常に便利</strong>です。スマートフォンのカメラで看板・メニュー・書類などをかざすだけでリアルタイム翻訳してくれます。旅行先や外国語レストランでの利用に特に重宝します。DeepLには同等のカメラ翻訳機能はありません。</div>
+        <div class="faq-a">はい、<strong>かなり便利</strong>です。スマートフォンのカメラで看板・メニュー・書類などをかざすだけでリアルタイム翻訳してくれます。旅行先や外国語レストランでの利用に特に重宝します。DeepLには同等のカメラ翻訳機能はありません。</div>
       </div>
 
       <div class="faq-item">
@@ -1085,7 +1086,7 @@
 
       <div class="internal-links">
         <p>AI翻訳ツール全体の比較はこちら</p>
-        <a href="ai-translate-tools">AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを含む徹底比較</a>
+        <a href="ai-translate-tools">AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを含む比較</a>
       </div>
 
       <!-- 最終CTA -->
@@ -1100,8 +1101,8 @@
       <div class="internal-links">
         <p>あわせて読みたい記事</p>
         <a href="deepl-limit"><strong>DeepL無料版の文字数制限と対処法｜いつ制限に達する？Pro版との違いを解説</strong></a><br>
-        <a href="deepl-review"><strong>DeepL Proの料金・評判を徹底レビュー｜無料版との違い・翻訳精度を実際に検証</strong></a><br>
-        <a href="ai-translate-tools"><strong>AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを徹底比較</strong></a><br>
+        <a href="deepl-review"><strong>DeepL Proの料金・評判をレビュー｜無料版との違い・翻訳精度を実際に検証</strong></a><br>
+        <a href="ai-translate-tools"><strong>AI翻訳ツール比較8選｜DeepL・Google翻訳・ChatGPTを比較</strong></a><br>
         <a href="deepl-alternatives">DeepLの代替ツールおすすめ｜用途別に最適な翻訳サービスを比較</a><br>
         <a href="deepl-free-vs-pro">DeepL無料版 vs Pro版｜どこが違う？アップグレードすべき人を解説</a>
       </div>
