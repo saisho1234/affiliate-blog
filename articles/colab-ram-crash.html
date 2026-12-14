@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Colab「セッションがクラッシュしました」RAM不足の対処【2026年】 | AI navi</title>
+ <meta name="description" content="Google Colabの「使用可能なすべてのRAMを使用した後で、セッションがクラッシュしました」は、GPUではなくCPU側のメモリ（RAM）不足が原因です。変数の解放、pandasの読み込み方の見直し、分割処理で多くは解決します。">
+ <meta property="og:title" content="Colab「セッションがクラッシュしました」RAM不足の対処【2026年】">
+ <meta property="og:description" content="Google Colabの「使用可能なすべてのRAMを使用した後で、セッションがクラッシュしました」は、GPUではなくCPU側のメモリ（RAM）不足が原因です。変数の解放、pandasの読み込み方の見直し、分割処理で多くは解決します。">
+ <meta property="og:url" content="https://ai-navi.app/articles/colab-ram-crash">
+ <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Colab「セッションがクラッシュしました」RAM不足の対処【2026年】">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/colab-ram-crash">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Colab「セッションがクラッシュしました」RAM不足の対処【2026年】",
+    "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
+    "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
+  }
+</script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"画像生成AI","item":"https://ai-navi.app/articles/stable-diffusion-guide"},{"@type":"ListItem","position":3,"name":"ColabのRAMクラッシュ対処法","item":"https://ai-navi.app/articles/colab-ram-crash"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"無料版ColabのRAMは何GBですか？","acceptedAnswer":{"@type":"Answer","text":"Googleは具体的な容量を公表していません。公式FAQでは、無料版は標準のメモリ構成のマシンが使えると説明されているだけです。利用者の報告では約12GB前後とされることが多いですが、あくまで目安で、時期や割り当てによって変わります。"}},
+ {"@type":"Question","name":"クラッシュするとデータは消えますか？","acceptedAnswer":{"@type":"Answer","text":"メモリ上の変数や読み込んだデータは消えます。ノートブックのコードは残ります。/content に保存したファイルはランタイムが続いていれば残る場合がありますが、確実に残したいものはGoogleドライブに保存してください。"}},
+ {"@type":"Question","name":"GPUを使っているのにRAM不足になるのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"GPUのメモリ（VRAM）とRAMは別物だからです。データやモデルはまずRAMに読み込まれてからGPUに送られるため、GPUに余裕があっても、読み込みの途中でRAMが足りなくなることがあります。"}},
+ {"@type":"Question","name":"ハイメモリのランタイムは無料版で使えますか？","acceptedAnswer":{"@type":"Answer","text":"公式FAQでは、ハイメモリ構成のマシンは有料プラン向けで、空き状況とコンピューティングユニットの残高しだいとされています。無料版では基本的に選べません。"}},
+ {"@type":"Question","name":"「CUDA out of memory」とは別のエラーですか？","acceptedAnswer":{"@type":"Answer","text":"別のエラーです。「CUDA out of memory」はGPUのメモリ（VRAM）が足りないときに出ます。RAMのクラッシュとは対処法も違います。"}}
+ ]}
+ </script>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/stable-diffusion-guide">画像生成AI</a> &gt; ColabのRAMクラッシュ対処法
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>Colab「セッションがクラッシュしました」RAM不足の対処【2026年】</h1>
+
+ <div class="article-meta">
+ <span>2026年12月14日</span>
+ <span>約6,000字</span>
+ </div>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。記事内のリンクからサービスに申し込むと、当サイトに報酬が発生する場合があります。</div>
+ <div class="article-hero-img">
+ <img width="640" height="427" src="../images/photos/coding.jpg" alt="Google Colabでコードを実行するイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
+ </div>
+
+ <!-- 忍者AdMax 記事内広告 300x250 -->
+ <div style="text-align:center;margin:20px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <p>原因は<strong>CPU側のメモリ（RAM）の使い切り</strong>です。GPUのメモリ不足（CUDA out of memory）とは別のエラーです。今すぐできることは次の3つです。</p>
+ <ul>
+ <li>使い終わった大きな変数を <code>del</code> で消し、<code>gc.collect()</code> でメモリを解放する</li>
+ <li>CSVは必要な列だけ・小さい型で読み込む。大きいファイルは <code>chunksize</code> で分けて処理する</li>
+ <li>画像や大量データは一度に全部読まず、少しずつ読み込む</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#message">どんなエラーか</a></li>
+ <li><a href="#ram-vram">RAMとGPUメモリ（VRAM）の違い</a></li>
+ <li><a href="#cause">原因</a></li>
+ <li><a href="#fix">今すぐできる対処</a></li>
+ <li><a href="#check">使用量の確認方法</a></li>
+ <li><a href="#prevent">再発を防ぐ使い方</a></li>
+ <li><a href="#sd">Stable Diffusionを動かしたい人へ</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
+
+ <h2 id="message">どんなエラーか</h2>
+ <p>セルを実行している途中で、画面の下などに次のような通知が出て、ランタイムが再起動します。</p>
+ <div style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.92em;line-height:1.7;">
+ 使用可能なすべての RAM を使用した後で、セッションがクラッシュしました。<br>
+ （英語表示: Your session crashed after using all available RAM.）
+ </div>
+ <p>通知にはランタイムのログを表示するリンクが付くことがあります。日本語の文言はColabの更新で少し変わることがありますが、意味は同じです。</p>
+ <p>このメッセージは「Colabが割り当てたメモリ（RAM）を、実行中のプログラムが使い切った」という意味です。メモリが足りなくなるとPythonのプロセスが続けられなくなるため、Colabはセッションを再起動します。その結果、それまでに作った変数や読み込んだデータはすべて消えます。ノートブックに書いたコードは残るので、原因を直してから上のセルを実行し直せば元の状態に戻せます。</p>
+ <p>アカウントへのペナルティではありません。GPUにつながらない「使用量上限」のエラーとも別物です。GPUにつながらない場合は<a href="colab-gpu-usage-limit">使用量上限でGPUに接続できないときの対処法</a>、「バックエンドを割り当てられませんでした」と出る場合は<a href="colab-backend-error">バックエンドエラーの対処法</a>を見てください。</p>
+
+ <h2 id="ram-vram">RAMとGPUメモリ（VRAM）の違い</h2>
+ <p>Colabには2種類のメモリがあります。混同しやすいので先に整理しておきます。</p>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">種類</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">何に使われるか</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">足りないときの表示</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">RAM（システムメモリ）</td><td style="padding:10px;border:1px solid #e2e8f0;">Pythonの変数、pandasのデータフレーム、読み込んだ画像、GPUに送る前のモデルなど</td><td style="padding:10px;border:1px solid #e2e8f0;">使用可能なすべての RAM を使用した後で、セッションがクラッシュしました</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">VRAM（GPUメモリ）</td><td style="padding:10px;border:1px solid #e2e8f0;">GPU上のモデルの重み、学習や生成の途中の計算結果</td><td style="padding:10px;border:1px solid #e2e8f0;">CUDA out of memory（セッションは落ちずにエラーで止まることが多い）</td></tr>
+ </table>
+ <p>どちらも「メモリ不足」ですが、足りない場所が違うので直し方も違います。この記事で扱うのはRAMのほうです。GPU側の「CUDA out of memory」については、<a href="stable-diffusion-vram">VRAM不足の原因と対処法</a>にまとめています。</p>
+ <p>なお、GPUのランタイムを選んでいてもRAMは足ります、ということにはなりません。データやモデルはいったんRAMに読み込まれてからGPUに送られます。GPUに余裕があっても、その手前のRAMで詰まってクラッシュすることがあります。</p>
+
+ <h2 id="cause">原因</h2>
+ <h3>1. 無料版のRAM容量を超えるデータを扱っている</h3>
+ <p>Colabの公式FAQには、無料版では「標準のメモリ構成」のマシンが使えるとだけ書かれていて、具体的な容量は公表されていません。利用者の報告では約12GB前後とされることが多いですが、あくまで目安です。また、Colabのリソースは保証されたものではなく、上限も時期によって変わると公式に説明されています。数GBのCSVや大量の画像をまとめて読み込むと、この範囲を簡単に超えます。</p>
+
+ <h3>2. 読み込んだデータがファイルサイズより大きくなっている</h3>
+ <p>CSVをpandasで読み込むと、ディスク上のファイルサイズよりメモリ使用量が大きくなることがよくあります。数値は64ビットの型で、文字列はPythonのオブジェクトとして持たれるためです。圧縮した画像（JPEGなど）も、配列にすると元のファイルよりかなり大きくなります。</p>
+
+ <h3>3. 不要な変数やコピーが残っている</h3>
+ <p>ノートブックはセルを実行するたびに変数が残っていきます。<code>df2 = df.copy()</code> のようなコピーや、途中の加工結果を別名で残していると、同じデータの分だけメモリを何重にも使います。同じセルを何度も実行して、リストにデータを追加し続けている場合も同じです。</p>
+
+ <h3>4. 大きなモデルを読み込んでいる</h3>
+ <p>大規模言語モデルや画像生成モデルは、GPUに載せる前にいったんRAMに読み込まれることがあります。モデルのファイルが大きいと、読み込みの段階でRAMが足りなくなります。</p>
+
+ <h2 id="fix">今すぐできる対処</h2>
+ <h3>対処1. 使い終わった変数を消してメモリを解放する</h3>
+ <p>もう使わない大きな変数は <code>del</code> で消し、<code>gc.collect()</code> を呼んでメモリの回収を促します。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>import gc
+
+del df_raw, df_tmp   # もう使わない変数を消す
+gc.collect()         # 回収されていないメモリを解放する</code></pre>
+ <p>ほかの変数から同じデータを参照していると、<code>del</code> しても解放されません。途中結果を別名で取っておく書き方をやめ、<code>df = df[df["price"] &gt; 0]</code> のように同じ名前に上書きしていくと、参照が残りにくくなります。</p>
+ <p>どこまで消せばいいかわからないときは、メニューの「ランタイム」から「セッションを再起動」を選ぶと、メモリがすべて空になります。必要なセルだけを上から実行し直してください。</p>
+
+ <h3>対処2. pandasで必要な列だけ、小さい型で読み込む</h3>
+ <p>CSVの読み込みは、列と型を指定するだけでメモリ使用量が大きく変わります。pandasの公式ドキュメントでも、必要な列だけを読むこと、効率のよい型を使うこと、分割して処理することが勧められています。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>import pandas as pd
+
+df = pd.read_csv(
+    "data.csv",
+    usecols=["user_id", "category", "price"],  # 必要な列だけ読む
+    dtype={
+        "user_id": "int32",
+        "category": "category",  # 種類が少ない文字列はcategory型に
+        "price": "float32",
+    },
+)
+df.info(memory_usage="deep")  # 実際のメモリ使用量を確認</code></pre>
+ <p><code>category</code> 型は、同じ値が何度も出てくる文字列の列（都道府県、商品カテゴリなど）で効果が大きい型です。数値も、値の範囲が収まるなら <code>int32</code> や <code>float32</code> にすると、64ビットの半分で済みます。</p>
+
+ <h3>対処3. 大きなファイルは分割して処理する</h3>
+ <p>ファイル全体がメモリに入らないときは、<code>chunksize</code> を指定して少しずつ読み込みます。集計なら、分割ごとに計算して最後に合算すれば、全体を読み込まずに済みます。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>import pandas as pd
+
+total = pd.Series(dtype="float64")
+for chunk in pd.read_csv("data.csv", usecols=["category", "price"], chunksize=100_000):
+    total = total.add(chunk.groupby("category")["price"].sum(), fill_value=0)
+
+print(total)</code></pre>
+ <p>一度に読む行数（ここでは10万行）は、メモリの状況を見ながら増減してください。</p>
+
+ <h3>対処4. 画像は一度に全部読まず、少しずつ読み込む</h3>
+ <p>フォルダ内の画像をすべてリストや配列に入れてから処理すると、枚数に比例してメモリを使います。学習や推論では、必要な分だけ読み込む書き方にします。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>from pathlib import Path
+import numpy as np
+from PIL import Image
+
+paths = sorted(Path("images").glob("*.jpg"))
+
+def load_batches(paths, batch_size=32):
+    for i in range(0, len(paths), batch_size):
+        batch = [
+            np.asarray(Image.open(p).convert("RGB").resize((224, 224)), dtype=np.float32) / 255.0
+            for p in paths[i:i + batch_size]
+        ]
+        yield np.stack(batch)
+
+for x in load_batches(paths):
+    print(x.shape)  # ここで推論や学習の処理をする</code></pre>
+ <p>PyTorchを使っているなら、<code>Dataset</code> の <code>__getitem__</code> の中で1枚ずつ画像を開き、<code>DataLoader</code> でまとめて取り出す形にすると同じ効果があります。TensorFlowでも、データセット全体を一度に変換せず、バッチ単位で処理するのが基本です。</p>
+
+ <h3>対処5. モデルの読み込み方を変える</h3>
+ <p>Hugging Faceの transformers でモデルを読み込むときは、型を半精度にすると読み込み時のメモリを抑えられます。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>import torch
+from transformers import AutoModelForCausalLM
+
+model = AutoModelForCausalLM.from_pretrained(
+    "モデル名",
+    torch_dtype=torch.float16,  # 32ビットの半分のサイズで読み込む
+    low_cpu_mem_usage=True,     # 読み込み時のRAM使用を抑える
+)</code></pre>
+ <p>それでも足りない場合は、無料版のRAMに収まらない大きさのモデルだと考えられます。より小さいモデルを選ぶか、次の有料プランを検討してください。</p>
+
+ <h3>対処6. 有料プランのハイメモリを使う</h3>
+ <p>Colabの公式FAQでは、Colab Pro・Pro+・従量課金（Pay As You Go）の有料プランで、ハイメモリ構成のマシンが使えると説明されています。ただし空き状況とコンピューティングユニットの残高しだいで、必ず使えるわけではありません。設定は「ランタイム」→「ランタイムのタイプを変更」で行います。プランごとの料金や違いは<a href="colab-pro-pricing">Google Colab Proの料金と無料版との違い</a>にまとめています。</p>
+ <p>とはいえ、コードの書き方で解決することも多いので、課金する前に対処1〜5を試すのがおすすめです。</p>
+
+ <h2 id="check">使用量の確認方法</h2>
+ <p>どのくらいRAMを使っているかがわかれば、どこで増えているかを絞り込めます。</p>
+ <h3>画面右上の表示を見る</h3>
+ <p>Colabの画面右上には、接続中のランタイムのRAMとディスクの使用量が小さなバーで表示されます。クリックするとリソースの詳細が開き、RAMの使用量と上限を確認できます。セルを実行しながらここを見て、どのセルでRAMが大きく増えるかを確かめます。</p>
+ <h3>コードで確認する</h3>
+ <p>セルの中で数値として確認することもできます。</p>
+ <pre style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.9em;line-height:1.6;overflow-x:auto;"><code>import psutil
+
+mem = psutil.virtual_memory()
+print(f"合計: {mem.total / 1024**3:.1f} GB")
+print(f"使用中: {mem.used / 1024**3:.1f} GB")
+print(f"空き: {mem.available / 1024**3:.1f} GB")</code></pre>
+ <p>Linuxのコマンドを使う場合は、セルで <code>!free -h</code> を実行しても同じ情報が見られます。pandasのデータフレーム1つ分の大きさは、前に紹介した <code>df.info(memory_usage="deep")</code> で確認できます。</p>
+ <p>「読み込んだ直後に一気に増える」なら対処2〜4、「セルを実行するたびに少しずつ増える」なら不要な変数やコピーが原因の可能性が高い、という目安で切り分けてください。</p>
+
+ <h2 id="prevent">再発を防ぐ使い方</h2>
+ <ul>
+ <li><strong>小さいデータで先に試す</strong>：<code>pd.read_csv("data.csv", nrows=1000)</code> のように一部だけ読み、コードが正しく動くのを確かめてから全体を処理する</li>
+ <li>途中結果を別名で残さない。使い終わったら <code>del</code> する</li>
+ <li>同じセルを何度も実行して、リストや配列にデータを追加し続けない</li>
+ <li>加工済みのデータはParquetなどで保存し、次回は必要な列だけ読み込む</li>
+ <li>結果はGoogleドライブに保存しておく。クラッシュしても最初からやり直さずに済む</li>
+ </ul>
+ <p>また、無料版のセッションは最長12時間で、しばらく操作しないと切断されることもあります。長い処理の途中で接続が切れる場合は、<a href="colab-disconnect">ランタイムが切断されるときの対処法</a>もあわせて確認してください。</p>
+
+ <h2 id="sd">Stable Diffusionを動かしたい人へ</h2>
+ <p>ColabでStable Diffusionを動かそうとして、モデルの読み込み中にRAMのクラッシュが起きることがあります。モデルファイルが大きく、GPUに送る前のRAMで足りなくなるためです。生成中に「CUDA out of memory」と出る場合はGPU側の問題なので、<a href="stable-diffusion-vram">VRAM不足の対処法</a>を見てください。</p>
+ <p>また、無料版ColabではStable Diffusion WebUI系の実行が制限の対象になっています。メモリの問題を直しても、別の制限で止まることがあります。</p>
+ <p>ノートブックの設定やメモリ管理に時間をかけず画像を作りたいなら、ブラウザで使えるStable Diffusion環境に切り替える方法もあります。</p>
+
+ <div class="cta-block-orange">
+ <h3>【PR】ColabのメモリやGPUの設定なしでStable Diffusionを使う</h3>
+ <p><strong>ConoHa AI Canvas</strong>は、ブラウザからStable Diffusion（AUTOMATIC1111・ComfyUI）を使えるサービスです。料金はエントリープランが月1,100円で10時間分込み、超過分は1分6.6円です。無料プランはありません。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-lg">ConoHa AI Canvasの料金を見る →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※ 本リンクはアフィリエイトリンクです</div>
+ </div>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">方法</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">費用</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている人</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">無料版Colab</td><td style="padding:10px;border:1px solid #e2e8f0;">無料</td><td style="padding:10px;border:1px solid #e2e8f0;">Pythonの学習や軽い処理。WebUIは制限あり</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Colab有料プラン</td><td style="padding:10px;border:1px solid #e2e8f0;">月額制・従量課金</td><td style="padding:10px;border:1px solid #e2e8f0;">ノートブックで自由に処理を書きたい人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ConoHa AI Canvas</td><td style="padding:10px;border:1px solid #e2e8f0;">月1,100円〜</td><td style="padding:10px;border:1px solid #e2e8f0;">設定なしで画像生成だけしたい人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ローカル環境</td><td style="padding:10px;border:1px solid #e2e8f0;">GPU付きPCがあれば電気代のみ</td><td style="padding:10px;border:1px solid #e2e8f0;">ゲーミングPCなどを持っている人</td></tr>
+ </table>
+ <p>手元のPCで動かす方法は<a href="stable-diffusion-guide">Stable Diffusionの使い方ガイド</a>で説明しています。</p>
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. 無料版ColabのRAMは何GBですか？</div><div class="faq-a">Googleは具体的な容量を公表していません。公式FAQでは、無料版は標準のメモリ構成のマシンが使えると説明されているだけです。利用者の報告では約12GB前後とされることが多いですが、あくまで目安で、時期や割り当てによって変わります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. クラッシュするとデータは消えますか？</div><div class="faq-a">メモリ上の変数や読み込んだデータは消えます。ノートブックのコードは残ります。/content に保存したファイルはランタイムが続いていれば残る場合がありますが、確実に残したいものはGoogleドライブに保存してください。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. GPUを使っているのにRAM不足になるのはなぜですか？</div><div class="faq-a">GPUのメモリ（VRAM）とRAMは別物だからです。データやモデルはまずRAMに読み込まれてからGPUに送られるため、GPUに余裕があっても、読み込みの途中でRAMが足りなくなることがあります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. ハイメモリのランタイムは無料版で使えますか？</div><div class="faq-a">公式FAQでは、ハイメモリ構成のマシンは有料プラン向けで、空き状況とコンピューティングユニットの残高しだいとされています。無料版では基本的に選べません。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 「CUDA out of memory」とは別のエラーですか？</div><div class="faq-a">別のエラーです。「CUDA out of memory」はGPUのメモリ（VRAM）が足りないときに出ます。RAMのクラッシュとは対処法も違います。</div></div>
+
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="stable-diffusion-vram">VRAM不足（CUDA out of memory）の原因と対処法</a></li>
+ <li><a href="colab-backend-error">Colab「バックエンドを割り当てられませんでした」の対処法</a></li>
+ <li><a href="colab-gpu-usage-limit">Colabの使用量上限でGPUに接続できないときの対処法</a></li>
+ <li><a href="colab-disconnect">Colabのランタイムが切断されるときの対処法</a></li>
+ <li><a href="colab-pro-pricing">Google Colab Proの料金と無料版との違い</a></li>
+ </ul>
+ </div>
+
+ </div>
+
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/stable-diffusion-guide">Stable Diffusion</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

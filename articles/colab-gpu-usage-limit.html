@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Colabで「使用量上限」でGPUに接続できない原因と対処【2026年】 | AI navi</title>
+ <meta name="description" content="Colabで使用量上限のためGPUに接続できないのは、無料版のGPU枠を使い切った状態です。上限値も解除時間も非公開。CPUで作業を続ける、時間を置く、有料ユニットを買うの3つが現実的な対処です。">
+ <meta property="og:title" content="Colabで「使用量上限」でGPUに接続できない原因と対処【2026年】">
+ <meta property="og:description" content="Colabで使用量上限のためGPUに接続できないのは、無料版のGPU枠を使い切った状態です。上限値も解除時間も非公開。CPUで作業を続ける、時間を置く、有料ユニットを買うの3つが現実的な対処です。">
+ <meta property="og:url" content="https://ai-navi.app/articles/colab-gpu-usage-limit">
+ <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Colabで「使用量上限」でGPUに接続できない原因と対処【2026年】">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/colab-gpu-usage-limit">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Colabで「使用量上限」でGPUに接続できない原因と対処【2026年】",
+    "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
+    "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
+  }
+</script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"画像生成AI","item":"https://ai-navi.app/articles/stable-diffusion-guide"},{"@type":"ListItem","position":3,"name":"ColabのGPU使用量上限の対処法","item":"https://ai-navi.app/articles/colab-gpu-usage-limit"}]}
+ </script>
+ <script type="application/ld+json">
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"使用量上限は何時間で解除されますか？","acceptedAnswer":{"@type":"Answer","text":"Googleは上限の値も解除までの時間も公表していません。利用者の報告では半日から1日ほどで戻った例が多いものの、もっと長くかかったという声もあり、決まった時間はありません。"}},
+ {"@type":"Question","name":"アカウントが停止されたのですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。今の時点でGPUを割り当てられないという意味で、アカウントの停止ではありません。GPUなしのランタイムなら、そのまま接続してノートブックを使えます。"}},
+ {"@type":"Question","name":"別のGoogleアカウントで使ってもいいですか？","acceptedAnswer":{"@type":"Answer","text":"上限を避ける目的で複数のアカウントを使い回すのはおすすめしません。公式は上限の判定方法を明かしておらず、どう扱われるかが分からないためです。"}},
+ {"@type":"Question","name":"Colab Proにすれば上限はなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"なくなりません。有料プランではコンピューティングユニットの残高に応じてGPUを使えますが、ユニットを使い切ると無料版と同じ扱いに戻ります。"}},
+ {"@type":"Question","name":"上限中でもGPUが必要な作業はどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"Pay As You Goでユニットを買えば、月額契約なしでGPUを使えます。画像生成が目的なら、ブラウザで使える画像生成サービスやGPU付きPCでのローカル実行も選択肢です。"}}
+ ]}
+ </script>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/stable-diffusion-guide">画像生成AI</a> &gt; ColabのGPU使用量上限の対処法
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>Colabで「使用量上限」でGPUに接続できない原因と対処【2026年】</h1>
+
+ <div class="article-meta">
+ <span>2026年12月14日</span>
+ <span>約5,300字</span>
+ </div>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。記事内のリンクからサービスに申し込むと、当サイトに報酬が発生する場合があります。</div>
+ <div class="article-hero-img">
+ <img width="640" height="427" src="../images/photos/coding.jpg" alt="Google ColabでGPUを使ってコードを実行するイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
+ </div>
+
+ <!-- 忍者AdMax 記事内広告 300x250 -->
+ <div style="text-align:center;margin:20px auto;"><!-- admax --><script src="https://adm.shinobi.jp/s/2d32d3f1737b0ede850bd7934734b342"></script><!-- admax --></div>
+
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <p>このメッセージは、<strong>無料版ColabのGPU利用枠をいったん使い切った</strong>という意味です。アカウント停止ではありません。上限の値も解除までの時間も、Googleは公表していません。</p>
+ <ul>
+ <li>今すぐできること1：<strong>GPUなし（CPU）のランタイムで接続</strong>し、GPUがいらない作業を進める</li>
+ <li>今すぐできること2：開いているセッションを終了して、<strong>時間を置いてから</strong>再接続する</li>
+ <li>今すぐできること3：どうしてもGPUが要るなら、<strong>Pay As You Goでユニットを買う</strong>か有料プランにする</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#message">どんなエラーか</a></li>
+ <li><a href="#cause">原因</a></li>
+ <li><a href="#fix">今すぐできる対処</a></li>
+ <li><a href="#when">いつ使えるようになるか</a></li>
+ <li><a href="#prevent">上限に当たりにくい使い方</a></li>
+ <li><a href="#sd">Stable Diffusionを動かしたい人へ</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
+
+ <h2 id="message">どんなエラーか</h2>
+ <p>ランタイムのタイプでGPU（T4など）を選んで接続しようとしたときや、GPUのセッションが切れたあとに再接続しようとしたときに出るメッセージです。英語表示では次の文言になります。</p>
+ <div style="background:#1e293b;color:#e2e8f0;border-radius:8px;padding:16px 20px;margin:16px 0;font-size:0.92em;line-height:1.7;">
+ Cannot connect to GPU backend<br>
+ You cannot currently connect to a GPU due to usage limits in Colab.
+ </div>
+ <p>日本語表示では「使用量の上限のため、現在GPUに接続できない」という趣旨の文になります。細かな言い回しはColabの更新で変わることがありますが、意味は同じです。ダイアログには多くの場合「GPUなしで接続」のようなボタンが付いていて、押すとCPUだけのランタイムにつながります。</p>
+ <p>よく似たメッセージに「GPUバックエンドを割り当てられませんでした」があります。こちらは上限だけでなくGPUの混雑でも出ます。文面に「使用量の上限（usage limits）」が入っているなら、混雑ではなく<strong>自分の利用量が理由</strong>だと考えてください。混雑寄りのエラーについては<a href="colab-backend-error">Colab「バックエンドを割り当てられませんでした」の原因と対処法</a>にまとめています。</p>
+
+ <h2 id="cause">原因</h2>
+ <h3>無料版のGPU利用枠を使い切った</h3>
+ <p>原因はこれひとつです。Colabの<a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="noopener">公式FAQ</a>は、無料版ではGPUのような高価なリソースへのアクセスが大きく制限されていると説明しています。無料で提供できるのは、利用上限を状況に応じて変えているからだ、という書き方です。</p>
+ <p>公式FAQから読み取れるポイントは次のとおりです。</p>
+ <ul>
+ <li>上限の値は公開されていない。時期によって変わることがあるため、とされている</li>
+ <li>アイドル時のタイムアウト、VMの最長稼働時間、使えるGPUの種類も時期によって変わる</li>
+ <li>ノートブックの実行は、一般に最長12時間。空き状況や使い方によってはもっと短くなる</li>
+ <li>Colabは、ノートブックで実際にコードを書いて操作しているユーザーを優先する</li>
+ </ul>
+ <p>つまり「1日○時間まで」のような固定の枠があるわけではありません。同じ使い方をしても、日によって上限に当たるタイミングが違うことがあります。</p>
+
+ <h3>上限に当たりやすくなる使い方</h3>
+ <p>公式FAQは、作業が終わったらColabのタブを閉じること、必要がないときにGPUや大きなメモリを選ばないことを勧めています。そうすれば上限に当たりにくくなる、という説明です。裏を返すと、次のような使い方は枠を早く減らします。</p>
+ <ul>
+ <li>GPUのランタイムにつないだまま、長時間何もしない</li>
+ <li>GPUが不要なコード修正やデータ整理まで、GPUのランタイムで行う</li>
+ <li>複数のタブやノートブックで、同時にGPUのセッションを開いている</li>
+ <li>長時間の学習を何度も回す</li>
+ </ul>
+ <p>また、公式FAQは無料版で制限している使い方も挙げています。たとえばSSHやリモートデスクトップでの操作、ノートブックを介さずWeb UIを主に操作する使い方などです。こうした使い方はそもそも無料版の対象外なので、上限とは別に切断の原因になります。</p>
+
+ <h3>有料ユーザーでも起きる</h3>
+ <p>Colab Pro、Pro+、Pay As You Goを使っていても、コンピューティングユニットを使い切ると無料版と同じ扱いに戻ると公式FAQに書かれています。有料なのに同じメッセージが出た場合は、まずユニットの残高を確認してください。</p>
+
+ <h2 id="fix">今すぐできる対処</h2>
+ <h3>対処1. GPUなしで接続して作業を続ける</h3>
+ <p>ダイアログの「GPUなしで接続」を押すか、メニューの「ランタイム」→「ランタイムのタイプを変更」でハードウェアアクセラレータを「CPU」にして保存します。</p>
+ <p>CPUでもできる作業は意外と多くあります。</p>
+ <ul>
+ <li>コードの書き直しやエラーの修正</li>
+ <li>データの読み込み、前処理、可視化</li>
+ <li>ごく小さなデータでの動作確認</li>
+ </ul>
+ <p>ここまで済ませておけば、GPUが戻ったときに重い処理だけをまとめて実行できます。GPUの枠の節約にもなります。</p>
+
+ <h3>対処2. 残っているセッションを終了する</h3>
+ <p>別のタブや別のノートブックでGPUのセッションが動いたままになっていることがあります。メニューの「ランタイム」→「セッションの管理」を開き、使っていないセッションを終了してください。タブを閉じただけでは、すぐにはセッションが消えないことがあります。</p>
+
+ <h3>対処3. 時間を置いて再接続する</h3>
+ <p>上限による制限は、時間が経てば解除されます。何度も接続ボタンを押しても早く戻るわけではないので、いったんGPUの接続はあきらめて、時間を空けてから試してください。どれくらい待つかは次の章で説明します。</p>
+
+ <h3>対処4. ユニットを買う（Pay As You Go・Colab Pro）</h3>
+ <p>締め切りがあって待てないなら、有料のコンピューティングユニットを使います。公式FAQでも、上限に当たった場合はPay As You Goで追加のコンピューティングを買えると案内されています。2026年12月5日に<a href="https://colab.research.google.com/signup" target="_blank" rel="noopener">Colab公式の料金ページ</a>で確認した内容（日本向け・円表示）は次のとおりです。</p>
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">プラン</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">料金</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている人</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Pay As You Go</td><td style="padding:10px;border:1px solid #e2e8f0;">100ユニット 1,179円<br>500ユニット 5,767円</td><td style="padding:10px;border:1px solid #e2e8f0;">今だけGPUが必要な人。月額なし</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Colab Pro</td><td style="padding:10px;border:1px solid #e2e8f0;">月1,179円（毎月100ユニット）</td><td style="padding:10px;border:1px solid #e2e8f0;">毎月ある程度GPUを使う人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Colab Pro+</td><td style="padding:10px;border:1px solid #e2e8f0;">月5,767円</td><td style="padding:10px;border:1px solid #e2e8f0;">長時間の実行やバックグラウンド実行が必要な人</td></tr>
+ </table>
+ <p style="font-size:0.88em;color:#64748b;">※料金は改定されることがあります。申し込む前に公式ページで最新の金額を確認してください。</p>
+ <p>1ユニットで何時間GPUを使えるかは、GPUの種類などで変わり、公式には一覧が出ていません。ユニットには有効期限もあるので、一度に大量に買うより、まず少なめに買って減り方を見るのが無難です。プランごとの違いやユニットの仕組みは<a href="colab-pro-pricing">Google Colab Proの料金と無料版との違い</a>で詳しく説明しています。</p>
+
+ <h3>GPU以外のエラーと見分ける</h3>
+ <p>Colabのトラブルは、メッセージが似ていて混同しやすいです。上限以外のよくある症状はそれぞれ別の記事にまとめています。</p>
+ <ul>
+ <li>「使用可能なRAMをすべて使用した後で、セッションがクラッシュしました」と出る：<a href="colab-ram-crash">ColabでRAM不足によりセッションがクラッシュするときの対処</a></li>
+ <li>処理の途中でランタイムが切れる：<a href="colab-disconnect">Colabのランタイムが切断される原因と対処</a></li>
+ <li>「バックエンドを割り当てられませんでした」と出る：<a href="colab-backend-error">Colabのバックエンド割り当てエラーの対処</a></li>
+ </ul>
+
+ <h2 id="when">いつ使えるようになるか</h2>
+ <p>いちばん知りたいところですが、<strong>公式は解除までの時間を公表していません</strong>。公式FAQにあるのは「上限は変動し、値は公開していない」という説明だけです。</p>
+ <p>参考として、海外のフォーラムや利用者向けのまとめでは「12〜24時間ほど待ったら戻った」「翌日には使えた」という報告がよく見られます。一方で、もっと長くかかったという報告もあります。これらは個人の体験談で、公式の基準ではありません。目安として「少なくとも半日、長ければ1日以上」と考えておくと予定を立てやすいです。</p>
+ <p>待っている間にできることをまとめます。</p>
+ <ul>
+ <li>CPUのランタイムでコードを整えておく</li>
+ <li>学習の途中結果（チェックポイント）をGoogleドライブに保存する仕組みを入れておく</li>
+ <li>GPUで実行するセルを絞り込んで、次に接続したときに短時間で終わるようにしておく</li>
+ </ul>
+ <p>解除されたかどうかは、ランタイムのタイプをGPUにして接続してみるまで分かりません。接続を何度も試すのではなく、半日おきくらいに1回試す程度で十分です。</p>
+
+ <h2 id="prevent">上限に当たりにくい使い方</h2>
+ <p>無料版の枠は非公開ですが、公式FAQの勧めに沿って使えば、上限に当たるまでの時間を延ばせます。</p>
+ <ul>
+ <li>作業が終わったら「ランタイム」→「ランタイムを接続解除して削除」で切る。タブを閉じるだけで済ませない</li>
+ <li>GPUが必要なセルを実行するときだけGPUのランタイムにする。準備作業はCPUで行う</li>
+ <li>GPUにつないだまま席を離れない。何もしていない時間も枠を使う</li>
+ <li>同じノートブックを複数のタブで開かない</li>
+ <li>「ハイメモリ」など大きな設定は、必要なときだけ選ぶ</li>
+ <li>結果やモデルはGoogleドライブに保存し、切断されても最初からやり直さずに済むようにする</li>
+ </ul>
+ <p>とくに最後の点は大事です。途中で切れて最初からやり直すと、同じ処理に2回分の枠を使うことになります。長い学習は区切りごとに保存しておくと、上限に当たったときの損も小さくなります。</p>
+
+ <h2 id="sd">Stable Diffusionを動かしたい人へ</h2>
+ <p>このメッセージで検索する人には、ColabでStable Diffusionを動かそうとしている人も多いです。画像生成はGPUを長く使うので、無料版の枠をすぐに使い切ってしまいます。さらに公式FAQでは、ノートブックを介さずWeb UIを主に操作する使い方が無料版の制限対象になっています。AUTOMATIC1111などのWebUIをColabで立ち上げる使い方は、これに当たりやすいと考えてください。</p>
+ <p>画像を作ること自体が目的なら、選択肢は次の3つです。</p>
+ <ul>
+ <li>Colabの有料ユニットを使う（ノートブックを自分で触りたい人向け）</li>
+ <li>GPU付きのPCでローカルに動かす（<a href="stable-diffusion-guide">Stable Diffusionの使い方ガイド</a>で手順を説明しています）</li>
+ <li>ブラウザで使える画像生成サービスを使う</li>
+ </ul>
+ <p>3つ目の例が<strong>ConoHa AI Canvas</strong>です。ブラウザからStable DiffusionのWebUIを使えるサービスで、ColabのようにノートブックやGPUの割り当てを気にする必要はありません。料金はエントリープランが月1,100円で10時間分、超過分は1分6.6円です。無料プランはありません。</p>
+
+ <div class="cta-block-orange">
+ <h3>【PR】ColabのGPU待ちをせずにStable Diffusionを使う</h3>
+ <p><strong>ConoHa AI Canvas</strong>は、ブラウザでStable DiffusionのWebUIを使えるサービスです。エントリープランは月1,100円で10時間分、超過は1分6.6円。無料プランはありません。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-lg">ConoHa AI Canvasの料金を見る →</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" alt="">
+ <div class="cta-note">※ 本リンクはアフィリエイトリンクです</div>
+ </div>
+
+ <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
+ <tr style="background:#f1f5f9;"><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">方法</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">費用</th><th style="padding:10px;border:1px solid #e2e8f0;text-align:left;">向いている人</th></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">無料版Colab</td><td style="padding:10px;border:1px solid #e2e8f0;">無料</td><td style="padding:10px;border:1px solid #e2e8f0;">Pythonの学習や軽い処理。WebUI中心の使い方は制限あり</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">Colabの有料ユニット</td><td style="padding:10px;border:1px solid #e2e8f0;">100ユニット1,179円〜</td><td style="padding:10px;border:1px solid #e2e8f0;">ノートブックで自由に処理を書きたい人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ConoHa AI Canvas</td><td style="padding:10px;border:1px solid #e2e8f0;">月1,100円〜</td><td style="padding:10px;border:1px solid #e2e8f0;">設定なしで画像生成だけしたい人</td></tr>
+ <tr><td style="padding:10px;border:1px solid #e2e8f0;">ローカル環境</td><td style="padding:10px;border:1px solid #e2e8f0;">GPU付きPCがあれば電気代のみ</td><td style="padding:10px;border:1px solid #e2e8f0;">NVIDIA製GPUを積んだPCを持っている人</td></tr>
+ </table>
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. 使用量上限は何時間で解除されますか？</div><div class="faq-a">Googleは上限の値も解除までの時間も公表していません。利用者の報告では半日から1日ほどで戻った例が多いものの、もっと長くかかったという声もあり、決まった時間はありません。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. アカウントが停止されたのですか？</div><div class="faq-a">いいえ。今の時点でGPUを割り当てられないという意味で、アカウントの停止ではありません。GPUなしのランタイムなら、そのまま接続してノートブックを使えます。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 別のGoogleアカウントで使ってもいいですか？</div><div class="faq-a">上限を避ける目的で複数のアカウントを使い回すのはおすすめしません。公式は上限の判定方法を明かしておらず、どう扱われるかが分からないためです。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Colab Proにすれば上限はなくなりますか？</div><div class="faq-a">なくなりません。有料プランではコンピューティングユニットの残高に応じてGPUを使えますが、ユニットを使い切ると無料版と同じ扱いに戻ります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 上限中でもGPUが必要な作業はどうすればいいですか？</div><div class="faq-a">Pay As You Goでユニットを買えば、月額契約なしでGPUを使えます。画像生成が目的なら、ブラウザで使える画像生成サービスやGPU付きPCでのローカル実行も選択肢です。</div></div>
+
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="colab-backend-error">Colab「バックエンドを割り当てられませんでした」の原因と対処法</a></li>
+ <li><a href="colab-ram-crash">ColabでRAM不足によりセッションがクラッシュするときの対処</a></li>
+ <li><a href="colab-disconnect">Colabのランタイムが切断される原因と対処</a></li>
+ <li><a href="colab-pro-pricing">Google Colab Proの料金と無料版との違い</a></li>
+ <li><a href="stable-diffusion-guide">Stable Diffusionの使い方ガイド（ローカル・Colab・クラウド）</a></li>
+ </ul>
+ </div>
+
+ </div>
+
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/stable-diffusion-guide">Stable Diffusion</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>
