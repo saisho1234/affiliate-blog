@@ -18,6 +18,7 @@
     millen:     { name: 'MillenVPN', desc: 'AIツール用セキュアVPN', cta: '30日保証', color: '#2563eb', label: '月286円〜 →', url: 'https://px.a8.net/svt/ejp?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR', px: 'https://www19.a8.net/0.gif?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR' },
     conoha:     { name: 'ConoHa AI Canvas', desc: 'AIでHP・LP自動生成', cta: '初月無料', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ' },
     bunken:     { name: '文賢', desc: 'AI文章校正｜プロ品質の仕上がり', cta: '日本語特化', color: '#059669', label: '公式サイトを見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY' },
+    dmm:        { name: 'DMM 生成AI CAMP', desc: '生成AIを仕事に活かす講座', cta: '無料セミナー', color: '#1d4ed8', label: '無料セミナーの日程を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4BGUE3+13W2B6+5VEK+5YRHE', px: 'https://www19.a8.net/0.gif?a8mat=4BGUE3+13W2B6+5VEK+5YRHE' },
     valueai:    { name: 'Value AI Writer', desc: 'AI記事生成｜月1,100円〜', cta: '5000文字無料', color: '#7c3aed', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X', px: 'https://www12.a8.net/0.gif?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X' },
   };
 
@@ -79,8 +80,9 @@
     main_a8 = A8.awarefy; sub_a8 = A8.miricanvas; amz = null;
   } else if (path.includes('vpn') || path.includes('ablenet')) {
     main_a8 = A8.millen; sub_a8 = A8.notta; amz = null;
-  } else if (path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity') || path.includes('notebooklm') || path.includes('ai-writing') || path.includes('ai-tools') || path.includes('free-ai') || path.includes('ai-free') || path.includes('ai-side') || path.includes('ai-business')) {
-    main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.book;
+  } else if (path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity') || path.includes('notebooklm') || path.includes('ai-writing') || path.includes('ai-tools') || path.includes('free-ai') || path.includes('ai-free') || path.includes('ai-side') || path.includes('ai-business') || path.includes('genai') || path.includes('generative-ai') || path.includes('dmm')) {
+    // 2026-12-21: 無料セミナー予約2,257円のDMM 生成AI CAMPを先頭に（MiriCanvasは無料登録300円）
+    main_a8 = A8.dmm; sub_a8 = A8.miricanvas; amz = AMZ.book;
   } else if (path.includes('image') || path.includes('midjourney') || path.includes('stable-diffusion') || path.includes('aiarty') || path.includes('firefly')) {
     main_a8 = A8.miricanvas; sub_a8 = A8.irusiru; amz = AMZ.book;
   } else if (path.includes('ai-books')) {
