@@ -1980,3 +1980,12 @@ details > ol, details > ul { padding-left: 1.4em; }
   body > .article-wrap { max-width: 780px; margin-left: calc(50% - 570px); margin-right: auto; }
   #sidebar-layout .article-wrap { margin-left: 0; margin-right: 0; }
 }
+/* --- INP対策(2026-12-21): 画面外の大きなブロックは描画を後回しにする（ページ末尾へのジャンプ時の描画987msを軽くする） --- */
+.article-body > section, main article > section, .article-wrap > section,
+.related-articles, footer, .faq-section, #faq {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+/* --- FAQは常に開いた表示のため、押せるように見える「＋」と指カーソルを消す(2026-12-21: Clarityで無反応クリックあり) --- */
+.faq-q { cursor: default; padding-right: 16px !important; }
+.faq-q::after { content: none !important; }
