@@ -165,3 +165,26 @@
   mainEl.style.padding = '0';
   mainEl.style.maxWidth = 'none';
 })();
+
+// ─── コードのコピーボタン（全端末・2026-12-20: Clarityでコード部分のクリックが多かったため） ───
+(function () {
+  var blocks = document.querySelectorAll('article pre, article .code-block, article code[style*="display:block"]');
+  blocks.forEach(function (el) {
+    if (el.closest('.code-copy-wrap') || (el.tagName === 'CODE' && el.closest('pre'))) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'code-copy-wrap';
+    el.parentNode.insertBefore(wrap, el);
+    wrap.appendChild(el);
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'code-copy-btn';
+    btn.textContent = 'コピー';
+    btn.addEventListener('click', function () {
+      var text = el.innerText;
+      var done = function () { btn.textContent = 'コピーしました'; setTimeout(function () { btn.textContent = 'コピー'; }, 1500); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done, function () {}); }
+      else { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} t.remove(); }
+    });
+    wrap.appendChild(btn);
+  });
+})();
