@@ -133,11 +133,14 @@
   `;
 
   // ─── DOM構造を組み替えてサイドバーを注入 ─────────────
-  const mainEl = document.querySelector('main');
-  if (!mainEl) return;
-
-  const article = mainEl.querySelector('article');
-  if (!article) return;
+  // 2026-12-20: <main><article>型(18記事)に加え、body直下の .article-wrap 型(106記事)にも対応
+  let mainEl = document.querySelector('main');
+  let article = mainEl ? mainEl.querySelector(':scope > article') : null;
+  if (!article) {
+    article = document.querySelector('body > .article-wrap');
+    if (!article) return;
+    mainEl = article.parentElement;
+  }
 
   // ラッパー作成
   const wrapper = document.createElement('div');
@@ -162,13 +165,15 @@
   wrapper.appendChild(sidebarEl);
 
   // main の余分なpaddingをリセット
-  mainEl.style.padding = '0';
-  mainEl.style.maxWidth = 'none';
+  if (mainEl.tagName === 'MAIN') {
+    mainEl.style.padding = '0';
+    mainEl.style.maxWidth = 'none';
+  }
 })();
 
 // ─── コードのコピーボタン（全端末・2026-12-20: Clarityでコード部分のクリックが多かったため） ───
 (function () {
-  var blocks = document.querySelectorAll('article pre, article .code-block, article code[style*="display:block"]');
+  var blocks = document.querySelectorAll('pre, .code-block, code[style*="display:block"]');
   blocks.forEach(function (el) {
     if (el.closest('.code-copy-wrap') || (el.tagName === 'CODE' && el.closest('pre'))) return;
     var wrap = document.createElement('div');

@@ -1975,3 +1975,8 @@ details > ol, details > ul { padding-left: 1.4em; }
 .code-copy-wrap { position: relative; }
 .code-copy-btn { position: absolute; top: 6px; right: 6px; z-index: 2; background: #334155; color: #fff; border: 0; border-radius: 6px; padding: 4px 10px; font-size: 12px; cursor: pointer; opacity: .9; }
 .code-copy-btn:hover { opacity: 1; }
+@media (min-width: 1200px) {
+  /* .article-wrap 型ページ(106記事): sidebar.js の組替え後と同じ位置・幅（左端 = 50% - 570px、幅780px）に最初から置く */
+  body > .article-wrap { max-width: 780px; margin-left: calc(50% - 570px); margin-right: auto; }
+  #sidebar-layout .article-wrap { margin-left: 0; margin-right: 0; }
+}
