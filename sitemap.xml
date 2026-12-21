@@ -63,7 +63,7 @@
 
   <!-- DeepL関連 -->
   <url><loc>https://ai-navi.app/articles/deepl-vs-google</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/deepl-alternatives</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/deepl-alternatives</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-file-limit</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-free-vs-pro</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-pro-cancel</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -71,19 +71,19 @@
   <!-- ChatGPT関連 -->
   <url><loc>https://ai-navi.app/articles/chatgpt-howto</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/chatgpt-freelance-guide</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/chatgpt-free-limit</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/chatgpt-free-limit</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/chatgpt-free-guide</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/chatgpt-tips-ranking</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
   <!-- Claude関連 -->
   <url><loc>https://ai-navi.app/articles/claude-howto</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ai-navi.app/articles/claude-pricing</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai-navi.app/articles/claude-pricing</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/claude-vs-chatgpt</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/claude-free-limit</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/claude-message-limit</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
   <!-- Gemini関連 -->
-  <url><loc>https://ai-navi.app/articles/gemini-free-limit</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/gemini-free-limit</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
   <!-- イルシル関連 -->
   <url><loc>https://ai-navi.app/articles/irusiru-howto</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -102,7 +102,7 @@
   <url><loc>https://ai-navi.app/articles/ai-side-job</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/ai-summarize-tools</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/ai-transcription-compare</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/ai-free-ranking</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/ai-free-ranking</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/ai-proofreading-tools</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/ai-gijiroku-tools</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
@@ -152,10 +152,10 @@
   <url><loc>https://ai-navi.app/articles/deepl-pro-price</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-pro-trial</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/ai-gadget-recommend</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/deepl-how-to-use</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/deepl-how-to-use</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-word-pdf</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-api</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/deepl-write</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/deepl-write</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/deepl-accuracy</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://ai-navi.app/articles/ai-eikaiwa-app</loc>
