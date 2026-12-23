@@ -10,16 +10,17 @@
 
   // ─── A8プログラム定義 ───────────────────────────────
   const A8 = {
-    miricanvas: { name: 'MiriCanvas', desc: 'AIが自動デザイン｜テンプレ10万点', cta: '完全無料', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE', px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE' },
-    notta:      { name: 'Notta', desc: '録音→AI議事録｜42言語・月3時間無料', cta: '月3時間無料', color: '#0ea5e9', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+7FX302+5988+5YJRM', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+7FX302+5988+5YJRM' },
+    miricanvas: { name: 'MiriCanvas', desc: 'AIが自動デザイン｜テンプレ10万点', cta: '無料プランあり', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE', px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE' },
+    notta:      { name: 'Notta', desc: '録音→AI議事録｜月120分まで無料', cta: '月120分無料', color: '#0ea5e9', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+7FX302+5988+5YJRM', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+7FX302+5988+5YJRM' },
     awarefy:    { name: 'Awarefy', desc: '精神科医監修AIメンタルケア', cta: '7日間全機能無料', color: '#16a34a', label: '7日間無料 →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+5OT4VM+5CBW+5YZ75', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+5OT4VM+5CBW+5YZ75' },
-    irusiru:    { name: 'イルシル', desc: 'AI資料自動生成｜月1,680円〜', cta: 'クレカ不要3日間', color: '#ea580c', label: '3日間無料 →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75', px: 'https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75' },
+    irusiru:    { name: 'イルシル', desc: 'AI資料自動生成｜月1,848円〜', cta: '無料は資料3個まで', color: '#ea580c', label: '公式を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75', px: 'https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75' },
     plaud:      { name: 'PLAUD NOTE', desc: 'ボタン1つで議事録完成', cta: '月300分無料', color: '#b45309', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+691VG2+5J4W+5YRHE', px: 'https://www13.a8.net/0.gif?a8mat=4B7ROU+691VG2+5J4W+5YRHE' },
     millen:     { name: 'MillenVPN', desc: 'AIツール用セキュアVPN', cta: '30日保証', color: '#2563eb', label: '月286円〜 →', url: 'https://px.a8.net/svt/ejp?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR', px: 'https://www19.a8.net/0.gif?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR' },
-    conoha:     { name: 'ConoHa AI Canvas', desc: 'AIでHP・LP自動生成', cta: '初月無料', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ' },
+    conoha:     { name: 'ConoHa AI Canvas', desc: 'Colabなしで画像生成｜月1,100円〜', cta: '10時間分込み', color: '#c2410c', label: '料金を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ' },
     bunken:     { name: '文賢', desc: 'AI文章校正｜プロ品質の仕上がり', cta: '日本語特化', color: '#059669', label: '公式サイトを見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY' },
     kimisuka:   { name: 'キミスカ', desc: 'スカウト型就活サービス｜学生無料', cta: '無料登録', color: '#0f766e', label: 'キミスカに無料登録する →', url: 'https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6', px: 'https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6' },
     dmm:        { name: 'DMM 生成AI CAMP', desc: '生成AIを仕事に活かす講座', cta: '無料セミナー', color: '#1d4ed8', label: '無料セミナーの日程を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4BGUE3+13W2B6+5VEK+5YRHE', px: 'https://www19.a8.net/0.gif?a8mat=4BGUE3+13W2B6+5VEK+5YRHE' },
+    yaraku:     { name: 'ヤラク翻訳', desc: 'DeepLとは別枠で月5万字まで無料', cta: '無料登録', color: '#15803d', label: '無料登録する →', url: 'https://px.a8.net/svt/ejp?a8mat=4BIINN+3ZHHKI+5O74+5YJRM', px: 'https://www19.a8.net/0.gif?a8mat=4BIINN+3ZHHKI+5O74+5YJRM' },
     valueai:    { name: 'Value AI Writer', desc: 'AI記事生成｜月1,100円〜', cta: '5000文字無料', color: '#7c3aed', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X', px: 'https://www12.a8.net/0.gif?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X' },
   };
 
@@ -46,8 +47,12 @@
   if (path.includes('shukatsu') || path.includes('kimisuka')) {
     // 2026-12-21: 就活記事はキミスカ(無料登録700円・EPC442円)を先頭に
     main_a8 = A8.kimisuka; sub_a8 = A8.dmm; amz = null;
-  } else if (path.includes('deepl')) {
-    main_a8 = A8.notta; sub_a8 = A8.miricanvas; amz = AMZ.book;
+  } else if (path.includes('deepl') || path.includes('translate')) {
+    // 2026-12-24: Nottaは12月64クリックで成果0。翻訳の読者向けに無料登録で報酬のヤラク翻訳へ
+    main_a8 = A8.yaraku; sub_a8 = A8.miricanvas; amz = AMZ.book;
+  } else if (/colab|stable-diffusion|lora-training|comfyui|conoha/.test(path)) {
+    // 2026-12-24: バナーと同じくGPUで詰まった読者向けのConoHa AI Canvas
+    main_a8 = A8.conoha; sub_a8 = A8.miricanvas; amz = null;
   } else if (path.includes('notta') || path.includes('gijiroku') || path.includes('meeting-minutes') || path.includes('english-meeting') || path.includes('transcri') || path.includes('zenchord') || path.includes('twomi')) {
     main_a8 = A8.notta; sub_a8 = A8.plaud; amz = AMZ.ic;
   } else if (path.includes('plaud')) {
@@ -70,9 +75,10 @@
     main_a8 = A8.notta; sub_a8 = A8.miricanvas; amz = AMZ.desk;
   } else if (path.includes('smart-speaker')) {
     main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.speaker;
-  } else if (path.includes('irusiru') || path.includes('presentation') || path.includes('slide') || path.includes('design')) {
+  } else if (path.includes('irusiru')) {
     main_a8 = A8.irusiru; sub_a8 = A8.miricanvas; amz = null;
-  } else if (path.includes('canva') || path.includes('miricanvas')) {
+  } else if (path.includes('presentation') || path.includes('slide') || path.includes('design') || path.includes('canva') || path.includes('miricanvas')) {
+    // 2026-12-24: 資料・デザイン系は成果の出ているMiriCanvasを先頭に(12月 MiriCanvas 52クリック5件 / イルシル 41クリック0件)
     main_a8 = A8.miricanvas; sub_a8 = A8.irusiru; amz = null;
   } else if (path.includes('conoha')) {
     main_a8 = A8.conoha; sub_a8 = A8.irusiru; amz = null;

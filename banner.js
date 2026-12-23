@@ -127,7 +127,7 @@
   else if (path.includes('plaud') || path.includes('ic-recorder')) idx = 4;
   else if (path.includes('notta') || path.includes('transcri') || path.includes('memo') || path.includes('voice') || path.includes('record') || path.includes('zenchord') || path.includes('meeting-minutes') || path.includes('english-meeting')) idx = 1;
   else if (path.includes('awarefy') || path.includes('mental')) idx = 2;
-  else if (path.includes('irusiru') || path.includes('slide') || path.includes('presentation')) idx = 3;
+  else if (path.includes('irusiru')) idx = 3; // 資料系のほかの記事は下のdefault(MiriCanvas)へ(2026-12-24)
   // デザイン系(無料ツールを探す読者)は有料前提のイルシルではなく、成約実績のあるMiriCanvasへ(2026-11-24)
   else if (path.includes('design-tools')) idx = 0;
   else if (path.includes('stable-diffusion') || path.includes('image') || path.includes('conoha') || path.includes('midjourney') || path.includes('firefly') || path.includes('ai-image')) idx = 0;
