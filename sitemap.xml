@@ -197,4 +197,6 @@
     <loc>https://ai-navi.app/articles/chatgpt-eikaiwa</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
+  <url><loc>https://ai-navi.app/articles/ai-no-login</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/copilot-chat-migration</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

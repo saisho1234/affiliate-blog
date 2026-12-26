@@ -149,7 +149,8 @@
   let mainEl = document.querySelector('main');
   let article = mainEl ? mainEl.querySelector(':scope > article') : null;
   if (!article) {
-    article = document.querySelector('body > .article-wrap');
+    // 2026-12-26: main内に.article-wrapがある型(ai-business-tools / ai-presentation-tools)にも対応
+    article = document.querySelector('body > .article-wrap, main.container > .article-wrap, main.main-content > .container > .article-wrap');
     if (!article) return;
     mainEl = article.parentElement;
   }
