@@ -12,7 +12,7 @@
   const programs = [
     {
       name: 'MiriCanvas',
-      desc: 'AIデザインツール｜無料プランあり',
+      desc: 'スライド・チラシ・SNS画像を無料で作成',
       url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE',
       px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE',
       color: '#7c3aed',
@@ -120,7 +120,7 @@
   const path = location.pathname;
   // 就活カテゴリ: キミスカ（A8承認済み・無料登録700円）を表示（2026-12-10）
   let idx = 0;
-  if (path.includes('shukatsu')) idx = 11;
+  if (path.includes('shukatsu') || path.includes('kimisuka')) idx = 11;
   if (idx === 11) { /* 就活 */ }
   // Colab・Stable Diffusion系: GPUで詰まった読者向けにConoHa AI Canvas(2026-12-11)
   else if (/colab|stable-diffusion|lora-training|comfyui|conoha/.test(path)) idx = 12;
@@ -139,7 +139,8 @@
   // 英会話系: 無料体験で報酬のクラウティ(2026-11-28)
   else if (path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) idx = 8;
   else if (path.includes('design') || path.includes('canva') || path.includes('miri') || path.includes('gamma') || path.includes('free-ai')) idx = 0;
-  else if (path.includes('chatgpt') || path.includes('claude') || path.includes('gemini') || path.includes('copilot') || path.includes('perplexity') || path.includes('generative-ai') || path.includes('genai')) idx = 10; // DMM 生成AI CAMP（無料セミナー予約2,257円）。旧: Notta（有料契約のみ・11月成果0）
+  // 学び直し系だけDMM。AIチャットのレビューは無料ツールを探す読者なので、12月に登録率11%のMiriCanvasへ(2026-12-27)
+  else if (path.includes('generative-ai') || path.includes('genai')) idx = 10; // DMM 生成AI CAMP（無料セミナー予約2,257円）
   else if (path.includes('writing')) idx = 0;
   else idx = 0; // デフォルト: MiriCanvas
 

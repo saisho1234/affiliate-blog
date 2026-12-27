@@ -10,7 +10,8 @@
 
   // ─── A8プログラム定義 ───────────────────────────────
   const A8 = {
-    miricanvas: { name: 'MiriCanvas', desc: 'AIが自動デザイン｜テンプレ10万点', cta: '無料プランあり', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE', px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE' },
+    miricanvas: { name: 'MiriCanvas', desc: 'スライド・チラシ・SNS画像を作成｜無料テンプレ5万点以上', cta: '無料プランあり', color: '#7c3aed', label: '無料で始める →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE', px: 'https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE' },
+    slide:      { name: 'MiriCanvas AIプレゼン', desc: 'テーマを入れるとAIがスライドを作成｜PPTX保存可', cta: '無料会員で使える', color: '#7c3aed', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROQ+F75DPU+5EX8+BWVTE', px: 'https://www11.a8.net/0.gif?a8mat=4B7ROQ+F75DPU+5EX8+BWVTE' },
     notta:      { name: 'Notta', desc: '録音→AI議事録｜月120分まで無料', cta: '月120分無料', color: '#0ea5e9', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+7FX302+5988+5YJRM', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+7FX302+5988+5YJRM' },
     awarefy:    { name: 'Awarefy', desc: '精神科医監修AIメンタルケア', cta: '7日間全機能無料', color: '#16a34a', label: '7日間無料 →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+5OT4VM+5CBW+5YZ75', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+5OT4VM+5CBW+5YZ75' },
     irusiru:    { name: 'イルシル', desc: 'AI資料自動生成｜月1,848円〜', cta: '無料は資料3個まで', color: '#ea580c', label: '公式を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75', px: 'https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75' },
@@ -47,6 +48,11 @@
   if (path.includes('shukatsu') || path.includes('kimisuka')) {
     // 2026-12-21: 就活記事はキミスカ(無料登録700円・EPC442円)を先頭に
     main_a8 = A8.kimisuka; sub_a8 = A8.dmm; amz = null;
+  } else if (/presentation|gamma-howto/.test(path)) {
+    // 2026-12-27: スライド作成の読者には、同じ無料登録300円でAIプレゼンのページへ直接進むリンク
+    main_a8 = A8.slide; sub_a8 = A8.irusiru; amz = null;
+  } else if (/^\/articles\/(chatgpt-miricanvas|ai-flyer-free)/.test(path)) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.dmm; amz = null;
   } else if (path.includes('deepl') || path.includes('translate')) {
     // 2026-12-24: Nottaは12月64クリックで成果0。翻訳の読者向けに無料登録で報酬のヤラク翻訳へ
     main_a8 = A8.yaraku; sub_a8 = A8.miricanvas; amz = AMZ.book;

@@ -90,8 +90,8 @@
 - [Google Colab Proの料金【2026年】無料版との違いとユニットの仕組み](https://ai-navi.app/articles/colab-pro-pricing): Google Colabの料金を公式ページで確認して整理。Colab Pro月1,179円・Pro+月5,767円・従量課金の違い、コンピューティングユニットの仕組み、無料版の制限
 - [LoRAの作り方【2026年】Stable Diffusion学習の手順と注意点](https://ai-navi.app/articles/lora-training): Stable DiffusionのLoRAの作り方を入門者向けに解説。ローカルGPU・Colab・クラウドの環境選び、kohya_ssでの学習手順、画像枚数とタグ付け、学習率など設
 - [Colab「バックエンドを割り当てられませんでした」の原因と対処法6つ【2026年】](https://ai-navi.app/articles/colab-backend-error): Google Colabで「GPUバックエンドを割り当てられませんでした」と出る原因は、無料版のGPU利用上限と混雑です。今すぐ作業を続ける方法、待つ時間の目安、Stable Di
-- [MiriCanvas商用利用はどこまでOK？評判も【2026年】](https://ai-navi.app/articles/miricanvas-review): MiriCanvasで作ったデザインは広告・SNS・チラシ・名刺など宣伝目的なら無料版でも商用利用OK。一方、販売用Tシャツなど商品化や素材としての再販は不可。OK・NG例の表と、
-- [Canva Proの評判・口コミ｜無料版との違い5つと料金【2026年】](https://ai-navi.app/articles/canva-pro-review): Canva Proの評判・口コミを整理。無料版との違い（背景削除・Magic Resize・素材数・AI機能など）、料金プラン、デメリット、学生向けの無料プラン、30日間無料トライ
+- [MiriCanvas（ミリキャンバス）の商用利用と無料プランの範囲](https://ai-navi.app/articles/miricanvas-review): MiriCanvasで作ったデザインは、無料プランでもチラシ・SNS・広告などの宣伝に使えます。販売する商品には使えません。無料で使えるテンプレート数、透かしが出る条件、Pro（月980円）との違いを公式情報で整理しました。
+- [Canva無料版とProの違い｜月1,180円を払う前の確認点](https://ai-navi.app/articles/canva-pro-review): Canvaプロは月1,180円、無料版は0円です。テンプレート数、素材、背景透過、保存容量の違いを公式の料金ページで比較し、無料のままで足りる人とProにしたほうがよい人を整理しました（2026年12月確認）。
 - [AIデザイン自動生成ツール無料おすすめ7選【2026年】商用利用も比較](https://ai-navi.app/articles/ai-design-tools-free): AIでデザインを自動生成できる無料ツール7選を比較。MiriCanvas・Canva・Adobe Express・イルシルなどの無料枠と商用利用、文字を入れるだけでポスターやSNS
 - [Midjourney評判・料金・使い方【2026年】v7やDALL-E 3比較も](https://ai-navi.app/articles/midjourney-review): Midjourneyの評判・料金プラン4種の比較・v7最新情報・DALL-E 3との違いを徹底解説。初心者向けプロンプトの書き方ガイド付き。
 - [img2imgを無料で使えるAI｜写真から画像生成【2026年】](https://ai-navi.app/articles/ai-image-generation): img2imgを無料で試すなら、ChatGPT・Geminiに画像を添付して指示するのが最短。細かく調整したいならStable Diffusionのimg2img。やり方3ステップ
@@ -146,3 +146,7 @@
 - [Anker PowerConf H700の後継機は？販売終了後の代わり5選](https://ai-navi.app/articles/anker-powerconf-h700-successor): Anker PowerConf H700は公式ストアで販売終了です。2026年12月時点で後継機の発表は見つかりません。H700のマイクブーム・ノイズキャンセリング・USB接続のどれを残したいかで、代わりの機種を選べるように比較しました。
 - [文字起こし機能付きICレコーダー比較｜2年間の総額で選ぶ](https://ai-navi.app/articles/ic-recorder-transcription): 自動文字起こし機能付きICレコーダー5機種を、本体価格と毎月の無料時間、2年間の総額で比較。録音が月1時間・4時間・10時間の場合に、AutoMemo・Notta Memo・PLAUD NOTEのどれが安いかを計算しました。
 - [PLAUD NOTEの付属品一覧｜ケース・ケーブルは買い足すべき？](https://ai-navi.app/articles/plaud-note-accessories): PLAUD NOTEの箱に入っているものと、別売りケース・充電ケーブル・MagSafeリングの公式価格をまとめました。ケースは最初から付属するため、買い足しが必要なのはなくしたときや2台のスマホで使うときです。
+- [ミリキャンバスのAIプレゼンの使い方｜PPTX保存の注意点](https://ai-navi.app/articles/miricanvas-ai-presentation): ミリキャンバスのAIプレゼンは、テーマを入力すると6〜30枚のスライドを構成から作ります。2026年12月時点の手順、無料プランでできないこと、PowerPoint形式で保存するときの共有ルールを公式ヘルプをもとに説明します。
+- [ChatGPTやClaudeで資料・ポスターを作る｜ミリキャンバス連携](https://ai-navi.app/articles/chatgpt-miricanvas): ミリキャンバスのAIコネクターを使うと、ChatGPTやClaudeとの会話からプレゼン資料・SNS投稿・ポスターを作れます。無料会員も作成回数の制限なし。できること、流れ、送られる情報、頼み方の例をまとめました。
+- [チラシをAIで無料作成する手順｜プロンプト例と印刷の注意](https://ai-navi.app/articles/ai-flyer-free): チラシを無料で作るなら、文章はChatGPT、デザインはテンプレートに任せるのが確実です。文字化けや「AIっぽさ」を防ぐ手順、そのまま使えるプロンプト、MiriCanvasとCanvaの選び方、印刷に出す前の確認点をまとめました。
+- [就活で使うAIのおすすめ｜課金は必要？作業別の選び方](https://ai-navi.app/articles/shukatsu-ai-osusume): 就活で使うAIは、まずChatGPTなどの無料版で足ります。自己分析、ES、企業研究、面接練習ごとに向くAIと、無料版の上限で困ったときの対処、課金するなら月いくらかを学生向けに整理しました。
