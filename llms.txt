@@ -143,3 +143,6 @@
 - [Gammaクレジットがなくなったら？無料枠と使い方【2026年】](https://ai-navi.app/articles/gamma-howto): Gammaの無料クレジットは登録時の400のみで補充なし。使い切っても手動編集と共有は続けられ、追加は紹介（1件200）か有料プランだけです。無料ユーザーは購入不可。節約のコツと5
 - [登録なし・ログイン不要で使えるAI 8選｜無料【2026年】](https://ai-navi.app/articles/ai-no-login): 登録なし・ログイン不要で使える無料AIは、ChatGPT・Gemini・Perplexity・Duck.aiなど8つ。2026年12月に未ログインの画面と公式ヘルプを確認し、できることと制限を表にまとめました。Copilotは現在サインインが必要です。
 - [Copilotのチャット履歴が消えた？移行は12月31日まで](https://ai-navi.app/articles/copilot-chat-migration): 個人用Copilotのチャット履歴を残すには、2026年12月31日までに新しいCopilotアプリへサインインが必要です。移行の手順、履歴が表示されないときの確認点、引き継がれない機能をMicrosoft公式の情報で説明します。
+- [Anker PowerConf H700の後継機は？販売終了後の代わり5選](https://ai-navi.app/articles/anker-powerconf-h700-successor): Anker PowerConf H700は公式ストアで販売終了です。2026年12月時点で後継機の発表は見つかりません。H700のマイクブーム・ノイズキャンセリング・USB接続のどれを残したいかで、代わりの機種を選べるように比較しました。
+- [文字起こし機能付きICレコーダー比較｜2年間の総額で選ぶ](https://ai-navi.app/articles/ic-recorder-transcription): 自動文字起こし機能付きICレコーダー5機種を、本体価格と毎月の無料時間、2年間の総額で比較。録音が月1時間・4時間・10時間の場合に、AutoMemo・Notta Memo・PLAUD NOTEのどれが安いかを計算しました。
+- [PLAUD NOTEの付属品一覧｜ケース・ケーブルは買い足すべき？](https://ai-navi.app/articles/plaud-note-accessories): PLAUD NOTEの箱に入っているものと、別売りケース・充電ケーブル・MagSafeリングの公式価格をまとめました。ケースは最初から付属するため、買い足しが必要なのはなくしたときや2台のスマホで使うときです。
