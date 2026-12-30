@@ -1995,3 +1995,8 @@ details > ol, details > ul { padding-left: 1.4em; }
   content-visibility: auto;
   contain-intrinsic-size: auto 120px;
 }
+
+/* 列の少ない表がスマホで右側に余白を残さないようにする(2026-12-30) */
+@media (max-width: 768px) {
+  :is(main, article, .article-wrap) table:not(:has(thead)) > tbody { display: table; width: 100%; }
+}
