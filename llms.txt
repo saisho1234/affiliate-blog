@@ -149,6 +149,9 @@
 - [ミリキャンバスのAIプレゼンの使い方｜PPTX保存の注意点](https://ai-navi.app/articles/miricanvas-ai-presentation): ミリキャンバスのAIプレゼンは、テーマを入力すると6〜30枚のスライドを構成から作ります。2026年12月時点の手順、無料プランでできないこと、PowerPoint形式で保存するときの共有ルールを公式ヘルプをもとに説明します。
 - [ChatGPTやClaudeで資料・ポスターを作る｜ミリキャンバス連携](https://ai-navi.app/articles/chatgpt-miricanvas): ミリキャンバスのAIコネクターを使うと、ChatGPTやClaudeとの会話からプレゼン資料・SNS投稿・ポスターを作れます。無料会員も作成回数の制限なし。できること、流れ、送られる情報、頼み方の例をまとめました。
 - [チラシをAIで無料作成する手順｜プロンプト例と印刷の注意](https://ai-navi.app/articles/ai-flyer-free): チラシを無料で作るなら、文章はChatGPT、デザインはテンプレートに任せるのが確実です。文字化けや「AIっぽさ」を防ぐ手順、そのまま使えるプロンプト、MiriCanvasとCanvaの選び方、印刷に出す前の確認点をまとめました。
+- [AIポスターを無料で作る方法｜例文とA3・A2に印刷する手順](https://ai-navi.app/articles/ai-poster-free): AIでポスターを無料で作る手順です。文章はChatGPT、レイアウトはテンプレートに分けると、日時や場所をあとから直せます。イベント・店舗・注意書きの例文と、A3より大きく印刷する方法もまとめました。
+- [無料のAI検索おすすめ5選｜登録なしで使えるものと回数制限](https://ai-navi.app/articles/ai-search-free): 無料で使えるAI検索を5つ比較しました。Google AIモード、ChatGPT検索、Perplexity、Felo、Gensparkについて、登録の要否、無料の回数、向いている調べものを公式情報で整理しています。
+- [パソコンで使える無料AIソフト4選｜必要スペックと選び方](https://ai-navi.app/articles/ai-pc-software-free): WindowsやMacに入れて無料で使えるAIソフトを4つ紹介します。ChatGPT、Claude、Copilot、LM Studioの必要スペックと違いを公式情報で確認。旧ChatGPTアプリが2027年1月30日で終わる件も説明します。
 - [飲食店のメニュー表を無料で作る方法｜2027年4月の消費税1%対応](https://ai-navi.app/articles/restaurant-menu-free): 2027年4月から飲食料品の消費税が1%になり、テイクアウトの価格表示を直す必要があります。店内飲食は10%のままです。直す場所の見分け方、税込価格の計算例、ChatGPTと無料テンプレートでメニュー表を作る手順をまとめました。
 - [新歓チラシの作り方｜載せる内容・サイズ・例文と無料テンプレート](https://ai-navi.app/articles/shinkan-flyer): 新歓チラシに載せる項目、A4・A5・B5の選び方、ChatGPTに頼む例文、無料テンプレートで作る手順をまとめました。新入生が知りたい費用や活動日を先に書くと、QRコードを開いてもらいやすくなります。
 - [YouTubeサムネイルをAIで無料作成する方法｜サイズと例文](https://ai-navi.app/articles/youtube-thumbnail-ai): YouTubeのサムネイルをAIで無料で作る手順です。公式が勧めるサイズは3,840×2,160ピクセル。文言はChatGPT、文字入れはテンプレートに分けると、文字化けせず後から直せます。そのまま使える例文つき。
