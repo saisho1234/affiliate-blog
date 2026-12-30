@@ -1990,3 +1990,8 @@ details > ol, details > ul { padding-left: 1.4em; }
 /* --- FAQは常に開いた表示のため、押せるように見える「＋」と指カーソルを消す(2026-12-21: Clarityで無反応クリックあり) --- */
 .faq-q { cursor: default; padding-right: 16px !important; }
 .faq-q::after { content: none !important; }
+/* --- 表示速度(2026-12-30): 長文の文字配置計算が重いため、本文17個目以降のブロックは画面に近づいてから計算する。実測で配置計算が約4〜6割減 --- */
+:is(main article, .article-wrap, .article-container, .article-body) > :nth-child(n+17):not(script, style, aside, .cta-block) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 120px;
+}

@@ -212,3 +212,30 @@
     wrap.appendChild(btn);
   });
 })();
+
+// ─── 目次などのページ内リンク: 後から計算されるブロックの高さで着地点がずれないよう、位置が落ち着くまで合わせ直す(2026-12-30) ───
+(function () {
+  function jump(el) {
+    var n = 0, last = null;
+    (function step() {
+      el.scrollIntoView({ behavior: 'instant', block: 'start' });
+      var y = Math.round(el.getBoundingClientRect().top);
+      if (++n < 12 && (n < 4 || y !== last)) { last = y; requestAnimationFrame(step); }
+    })();
+  }
+  function target(hash) {
+    if (!hash || hash.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return null; }
+  }
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    var el = a && target(a.getAttribute('href'));
+    if (!el) return;
+    e.preventDefault();
+    history.pushState(null, '', a.getAttribute('href'));
+    jump(el);
+  });
+  var first = target(location.hash);
+  if (first) jump(first);
+})();
