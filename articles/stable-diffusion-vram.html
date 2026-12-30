@@ -159,7 +159,7 @@
   <h3 style="font-size:1.1em;margin:0 0 12px;">【実際に検証】GTX 1660 Super（6GB）でStable Diffusionを動かしてみた</h3>
   <p>筆者は当初、GTX 1660 Super（VRAM 6GB）でStable Diffusion WebUI（AUTOMATIC1111）を起動しようとして、いきなり「CUDA out of memory」エラーに遭遇しました。SDXLモデルを読み込んだ時点でVRAMが溢れ、画像生成どころかUIの起動すら安定しませんでした。</p>
 <p>しかし<code>--medvram</code>と<code>--xformers</code>をwebui-user.batに追加したところ、SD1.5モデルで512x512の画像がおよそ8秒で生成できるようになりました。さらにWebUI Forgeに乗り換えたところ、同じGPUでもSDXLが動作するようになり、768x768の画像を約25秒で生成できています。「低スペックだから無理」と諦める前に、この記事の設定を一つずつ試してみてください。大半のケースは設定変更だけで解決します。</p>
-  <p style="font-size:0.85em;color:#666;margin:12px 0 0;">― 小田 健真（AIツール歴3年・画像生成歴2年）</p>
+  <p style="font-size:0.85em;color:#666;margin:12px 0 0;">― 小田 健真（筆者）</p>
 </section>
 
     <h2 id="cause">VRAM不足エラーが出る原因</h2>
@@ -337,7 +337,7 @@
     <p>もしxformersのインストールに失敗する場合は、代わりに<code>--opt-split-attention</code>を使用してください。xformersほどではありませんが、VRAM削減効果があります。</p>
 
     <h3 id="sol3">方法3：WebUI Forgeに乗り換える【強く推奨】</h3>
-    <p>2024年にリリースされた<strong>WebUI Forge</strong>は、AUTOMATIC1111をベースにメモリ管理を根本から最適化したフォーク版です。同じGPUでも<strong>VRAM使用量が30〜50%削減</strong>され、特に6〜8GBのGPUで劇的な効果を発揮します。</p>
+    <p>2024年にリリースされた<strong>WebUI Forge</strong>は、AUTOMATIC1111をベースにメモリ管理を根本から最適化したフォーク版です。同じGPUでも<strong>VRAM使用量が30〜50%削減</strong>され、特に6〜8GBのGPUで効果が大きいです。</p>
 
     <div class="summary-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;">
       <h3 style="margin-top:0;">Forgeに乗り換えるメリット</h3>
@@ -513,7 +513,7 @@
     </div>
 
     <div class="summary-box">
-      <h3>コスパ最強GPU：RTX 3060 12GB</h3>
+      <h3>価格と性能のバランスがよいGPU：RTX 3060 12GB</h3>
       <p>Stable Diffusion用途でコストパフォーマンスが最も高いのは<strong>RTX 3060 12GB</strong>です。新品で3〜4万円、中古なら2〜3万円で入手でき、12GBのVRAMでSDXL・Flux.1を含む全モデルに対応できます。GPU選びで迷ったらこれを選んでおけば大きな失敗はしにくいです。</p>
     </div>
 

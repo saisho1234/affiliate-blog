@@ -325,11 +325,11 @@
     <p>最大の特徴は<strong>完全無料でローカル環境（自分のPC）にインストールできる</strong>こと。MidjourneyやDALL-Eのような有料クラウドサービスと異なり、一度環境を構築すれば生成コストがかからず、画像枚数の制限もありません。</p>
     <p>ソースコードとモデルの重みが公開されているので、第三者が作った派生モデルや拡張機能が大量にあります。CivitaiやHugging Faceでモデルを差し替えるだけで、写真風・アニメ塗り・水彩風と画風を切り替えられます。</p>
     <ul>
-      <li><strong>オープンソース</strong> -- 無料・商用利用可（モデルによる）</li>
-      <li><strong>ローカル動作</strong> -- インターネット接続なしで利用可能</li>
-      <li><strong>高いカスタマイズ性</strong> -- モデル・LoRA・拡張機能を自由に追加</li>
-      <li><strong>無制限生成</strong> -- 枚数制限・課金制限なし（ローカル環境の場合）</li>
-      <li><strong>Google Colabで無料利用可</strong> -- PCスペック不問で誰でも試せる</li>
+      <li><strong>オープンソース</strong>：無料・商用利用可（モデルによる）</li>
+      <li><strong>ローカル動作</strong>：インターネット接続なしで利用可能</li>
+      <li><strong>高いカスタマイズ性</strong>：モデル・LoRA・拡張機能を自由に追加</li>
+      <li><strong>無制限生成</strong>：枚数制限・課金制限なし（ローカル環境の場合）</li>
+      <li><strong>Google Colabで無料利用可</strong>：PCスペック不問で誰でも試せる</li>
     </ul>
 
     <!-- ===== 2. Colabで使えない問題と解決策（最重要クエリ対策） ===== -->
@@ -705,9 +705,9 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
       <span class="step-number">1</span>
       <h4>前提ソフトウェアのインストール</h4>
       <ul>
-        <li><strong>Python 3.10.x</strong> -- python.orgからダウンロード。インストーラー最初の画面で「Add Python to PATH」にチェック。3.11以降を入れると起動時に依存ライブラリのエラーが出やすいので、3.10系を選びます。</li>
-        <li><strong>Git</strong> -- git-scm.comからダウンロードしてインストール。</li>
-        <li><strong>NVIDIAドライバ</strong> -- GeForce Experienceまたは公式サイトから最新版を適用。</li>
+        <li><strong>Python 3.10.x</strong>：python.orgからダウンロード。インストーラー最初の画面で「Add Python to PATH」にチェック。3.11以降を入れると起動時に依存ライブラリのエラーが出やすいので、3.10系を選びます。</li>
+        <li><strong>Git</strong>：git-scm.comからダウンロードしてインストール。</li>
+        <li><strong>NVIDIAドライバ</strong>：GeForce Experienceまたは公式サイトから最新版を適用。</li>
       </ul>
     </div>
 
@@ -749,19 +749,19 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <h3>プロンプトのコツ</h3>
     <ul>
-      <li><strong>英語で書く</strong> -- 基本的に英語が精度高い。日本語から<a href="../articles/deepl-review">DeepL</a>やChatGPTで翻訳して使うと効果的。</li>
-      <li><strong>品質キーワードを加える</strong> -- 「masterpiece」「best quality」「ultra-detailed」「8k」など。</li>
-      <li><strong>重要な要素を前に書く</strong> -- モデルは前半のワードを優先しやすい。</li>
-      <li><strong>ネガティブプロンプトを活用</strong> -- 不要な要素を除外する。例: 「lowres, bad anatomy, blurry, worst quality」。</li>
-      <li><strong>重み付けを使う</strong> -- 強調したいワードは <code>(word:1.2)</code> 、弱めたいワードは <code>(word:0.8)</code> で制御できる。</li>
+      <li><strong>英語で書く</strong>：基本的に英語が精度高い。日本語から<a href="../articles/deepl-review">DeepL</a>やChatGPTで翻訳して使うと効果的。</li>
+      <li><strong>品質キーワードを加える</strong>：「masterpiece」「best quality」「ultra-detailed」「8k」など。</li>
+      <li><strong>重要な要素を前に書く</strong>：モデルは前半のワードを優先しやすい。</li>
+      <li><strong>ネガティブプロンプトを活用</strong>：不要な要素を除外する。例: 「lowres, bad anatomy, blurry, worst quality」。</li>
+      <li><strong>重み付けを使う</strong>：強調したいワードは <code>(word:1.2)</code> 、弱めたいワードは <code>(word:0.8)</code> で制御できる。</li>
     </ul>
 
     <h3>主要な生成パラメータ</h3>
     <ul>
-      <li><strong>Sampling Steps</strong> -- 生成ステップ数。20〜30が品質と速度のバランスが良い。</li>
-      <li><strong>CFG Scale</strong> -- プロンプトへの忠実度。7〜12が一般的。高いほどプロンプト通りになるが不自然になりやすい。</li>
-      <li><strong>Seed</strong> -- 乱数シード。同じシードと設定で同じ画像を再現できる。</li>
-      <li><strong>Sampling Method</strong> -- 迷ったらDPM++ 2M Karras。Euler aはステップ数を変えるたびに絵が変わるので、試し生成向き。</li>
+      <li><strong>Sampling Steps</strong>：生成ステップ数。20〜30が品質と速度のバランスが良い。</li>
+      <li><strong>CFG Scale</strong>：プロンプトへの忠実度。7〜12が一般的。高いほどプロンプト通りになるが不自然になりやすい。</li>
+      <li><strong>Seed</strong>：乱数シード。同じシードと設定で同じ画像を再現できる。</li>
+      <li><strong>Sampling Method</strong>：迷ったらDPM++ 2M Karras。Euler aはステップ数を変えるたびに絵が変わるので、試し生成向き。</li>
     </ul>
     <p>気に入った1枚が出たら、その画像のSeed値を固定してプロンプトの一部だけ変えると、構図を保ったまま服や背景だけを差し替えられます。</p>
 
@@ -799,11 +799,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="info-box">
       <strong>変換のポイント:</strong>
       <ul style="margin-top:8px;">
-        <li><strong>具体的に描写する</strong> -- 「きれいな女の子」→「beautiful young woman with long black hair, wearing white dress」</li>
-        <li><strong>カメラ・構図を指定</strong> -- 「アップ」→「close-up portrait, face focus」</li>
-        <li><strong>光と雰囲気を指定</strong> -- 「夕方のきれいな光」→「golden hour lighting, warm tone, soft shadows」</li>
-        <li><strong>画風を明示</strong> -- 「油絵風」→「oil painting style, impressionist」</li>
-        <li><strong>翻訳ツールを活用</strong> -- <a href="../articles/deepl-review">DeepL（評判・料金レビュー）</a>・ChatGPT・Google翻訳で下書きを作り、SD用語に調整</li>
+        <li><strong>具体的に描写する</strong>：「きれいな女の子」→「beautiful young woman with long black hair, wearing white dress」</li>
+        <li><strong>カメラ・構図を指定</strong>：「アップ」→「close-up portrait, face focus」</li>
+        <li><strong>光と雰囲気を指定</strong>：「夕方のきれいな光」→「golden hour lighting, warm tone, soft shadows」</li>
+        <li><strong>画風を明示</strong>：「油絵風」→「oil painting style, impressionist」</li>
+        <li><strong>翻訳ツールを活用</strong>：<a href="../articles/deepl-review">DeepL（評判・料金レビュー）</a>・ChatGPT・Google翻訳で下書きを作り、SD用語に調整</li>
       </ul>
     </div>
 
@@ -880,9 +880,9 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <h3>img2imgの使い方 3ステップ</h3>
     <ol>
-      <li><strong>画像をアップロード</strong> -- WebUIの「img2img」タブを開き、ベースとなる画像をドラッグ&ドロップします。</li>
-      <li><strong>プロンプトを入力</strong> -- 生成したい画像のイメージをテキストで指示します。元画像に写っているものも書いておかないと、別物に置き換わりやすくなります。</li>
-      <li><strong>Denoising Strengthを調整</strong> -- この値が生成結果を大きく左右します。値が低いほど元画像に近く、高いほど大きく変化します。</li>
+      <li><strong>画像をアップロード</strong>：WebUIの「img2img」タブを開き、ベースとなる画像をドラッグ&ドロップします。</li>
+      <li><strong>プロンプトを入力</strong>：生成したい画像のイメージをテキストで指示します。元画像に写っているものも書いておかないと、別物に置き換わりやすくなります。</li>
+      <li><strong>Denoising Strengthを調整</strong>：この値が生成結果を大きく左右します。値が低いほど元画像に近く、高いほど大きく変化します。</li>
     </ol>
 
     <h3>Denoising Strength値の目安</h3>
@@ -901,10 +901,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 
     <h3>img2imgの活用例</h3>
     <ul>
-      <li><strong>スケッチからリアル画像生成</strong> -- 手描きのラフスケッチをアップロードし、Denoising Strength 0.6〜0.8で高品質な画像に変換</li>
-      <li><strong>写真のスタイル変換</strong> -- 実写の風景写真をアニメ調・水彩画調・油絵調に変換</li>
-      <li><strong>色味の変更</strong> -- 昼の写真を夕焼け・夜景に変換するなど、雰囲気を大きく変える</li>
-      <li><strong>画像のアップスケール</strong> -- 低解像度の画像を高解像度に変換（Denoising Strength 0.2〜0.4で元画像を保持）</li>
+      <li><strong>スケッチからリアル画像生成</strong>：手描きのラフスケッチをアップロードし、Denoising Strength 0.6〜0.8で高品質な画像に変換</li>
+      <li><strong>写真のスタイル変換</strong>：実写の風景写真をアニメ調・水彩画調・油絵調に変換</li>
+      <li><strong>色味の変更</strong>：昼の写真を夕焼け・夜景に変換するなど、雰囲気を大きく変える</li>
+      <li><strong>画像のアップスケール</strong>：低解像度の画像を高解像度に変換（Denoising Strength 0.2〜0.4で元画像を保持）</li>
     </ul>
 
     <h3>inpainting（部分修正）でピンポイント編集</h3>
@@ -930,10 +930,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <h3>MacでStable Diffusionを使う場合の注意点</h3>
     <p>Apple Silicon（M1/M2/M3/M4）搭載のMacでもStable Diffusionは動作しますが、以下の点に注意が必要です。</p>
     <ul>
-      <li><strong>速度はNVIDIA GPUよりかなり遅い</strong> -- Apple SiliconはPyTorch MPSバックエンドで動作しますが、CUDA対応のNVIDIA GPUと比べて大幅に遅くなります</li>
-      <li><strong>ローカルよりクラウドGPUの利用を推奨</strong> -- 数枚試すだけならMacで十分。SDXLで何十枚も回すなら、Colab ProやConoHa AI Canvasに任せたほうが待ち時間が短く済みます</li>
-      <li><strong>インストール手順が異なる</strong> -- Mac用のインストールではPyTorch MPSバックエンドの設定が必要で、通常のWindows向け手順とは異なります。AUTOMATIC1111の公式WikiにMac用の手順が記載されています</li>
-      <li><strong>一部の拡張機能が非対応</strong> -- CUDA専用の拡張機能はMacでは動作しない場合があります</li>
+      <li><strong>速度はNVIDIA GPUよりかなり遅い</strong>：Apple SiliconはPyTorch MPSバックエンドで動作しますが、CUDA対応のNVIDIA GPUと比べて大幅に遅くなります</li>
+      <li><strong>ローカルよりクラウドGPUの利用を推奨</strong>：数枚試すだけならMacで十分。SDXLで何十枚も回すなら、Colab ProやConoHa AI Canvasに任せたほうが待ち時間が短く済みます</li>
+      <li><strong>インストール手順が異なる</strong>：Mac用のインストールではPyTorch MPSバックエンドの設定が必要で、通常のWindows向け手順とは異なります。AUTOMATIC1111の公式WikiにMac用の手順が記載されています</li>
+      <li><strong>一部の拡張機能が非対応</strong>：CUDA専用の拡張機能はMacでは動作しない場合があります</li>
     </ul>
 
     <!-- ===== 9. おすすめモデル・拡張機能 ===== -->
@@ -1057,10 +1057,10 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <div class="info-box">
       <strong>2026年8月 最新まとめ:</strong>
       <ul style="margin-top:8px;">
-        <li><strong>SDXL</strong> — LoRA・派生モデルの数が最多の定番。T4 GPUで動作（2026年8月確認）。</li>
-        <li><strong>SD 3.5 Medium</strong> — 画像内の文字や位置指定がSDXLより通りやすい。T4 GPUで動作（2026年8月確認）。</li>
-        <li><strong>SDXL Turbo</strong> — 1〜4ステップで生成。構図やプロンプトの当たりをつける用途向き。</li>
-        <li><strong>FLUX.1 schnell</strong> — Apache 2.0で商用利用OK。ComfyUIで利用可能。</li>
+        <li><strong>SDXL</strong>：LoRA・派生モデルの数が最多の定番。T4 GPUで動作（2026年8月確認）。</li>
+        <li><strong>SD 3.5 Medium</strong>：画像内の文字や位置指定がSDXLより通りやすい。T4 GPUで動作（2026年8月確認）。</li>
+        <li><strong>SDXL Turbo</strong>：1〜4ステップで生成。構図やプロンプトの当たりをつける用途向き。</li>
+        <li><strong>FLUX.1 schnell</strong>：Apache 2.0で商用利用OK。ComfyUIで利用可能。</li>
       </ul>
     </div>
 
@@ -1074,7 +1074,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <li>2026年時点でも「安定の定番」として最も広く使われている</li>
     </ul>
 
-    <h3>SDXL Turbo -- 超高速リアルタイム生成</h3>
+    <h3>SDXL Turbo：超高速リアルタイム生成</h3>
     <p>SDXL TurboはStability AIが開発した高速版SDXLモデルです。Adversarial Diffusion Distillation（ADD）技術により、わずか<strong>1〜4ステップで画像を生成</strong>できます。通常のSDXLが20〜30ステップ必要なのに対し、ステップ数が1桁で済みます。その代わり細部の描き込みは通常版に劣るので、仕上げには使いません。</p>
     <ul>
       <li><strong>生成速度:</strong> 1〜4ステップで画像生成完了</li>
@@ -1088,7 +1088,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <strong>使い方:</strong> ComfyUIまたはAUTOMATIC1111でSDXL Turboモデルを読み込み、Sampling Stepsを1〜4、CFG Scaleを1〜2に設定します。ネガティブプロンプトは不要（効果がほぼないため）。Hugging FaceやCivitaiからモデルファイルをダウンロードできます。
     </div>
 
-    <h3>Stable Diffusion 3.5 -- 次世代の高精度モデル</h3>
+    <h3>Stable Diffusion 3.5：次世代の高精度モデル</h3>
     <p>Stability AIが2024年にリリースしたSD 3の改良版です。2026年8月現在はSD 3.5 Medium・SD 3.5 Large・SD 3.5 Large Turboの3バリアントが公開されており、Hugging Faceからダウンロードできます。動かすならComfyUIかForgeが確実で、AUTOMATIC1111は対応が限定的です。</p>
     <div class="compare-table-wrap">
       <table class="compare-table">
@@ -1109,7 +1109,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
       <li>ライセンス: Stability AI Community License（年間売上$100万未満は無料）</li>
     </ul>
 
-    <h3>FLUX.1 -- Black Forest Labs発の注目モデル</h3>
+    <h3>FLUX.1：Black Forest Labs発の注目モデル</h3>
     <p>FLUX.1はStability AIの元メンバーが設立したBlack Forest Labsが2024年に公開したオープンソースモデルです。手や文字の描写が安定しており、SDXLで指が崩れて困っている人の乗り換え先になっています。ただしバリアントごとにライセンスが違うので、商用で使うならschnellを選びます。</p>
     <ul>
       <li><strong>FLUX.1 [schnell]:</strong> 高速版。1〜4ステップで生成可能。Apache 2.0ライセンスで完全に商用利用可能</li>
@@ -1305,7 +1305,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <p>APIベースのクラウドGPUサービス。生成1回ごとの従量課金です。画面操作ではなくコードから呼び出す前提なので、自作アプリやスクリプトに画像生成を組み込みたい開発者向けです。</p>
 
     <div class="cta-block-orange" style="margin: 32px 0;">
-      <h3>Google Colabに疲れた方へ — ConoHa AI Canvasなら月1,100円〜、GPUの設定なしで使える</h3>
+      <h3>Google Colabに疲れた方へ：ConoHa AI Canvasなら月1,100円〜、GPUの設定なしで使える</h3>
       <p>「生成の途中でまた切れた」「GPUの割り当て待ち」が続くなら。ConoHa AI Canvasはブラウザだけで安定してAI画像生成できるクラウドサービス。GPUなし・インストール不要・商用利用OK・日本語サポートあり。月10時間までの利用料込みです。</p>
       <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-pulse">ConoHa AI Canvasの料金を見る →</a>
       <div class="cta-note">※ 広告を含みます。無料プランはありません</div>
@@ -1524,11 +1524,11 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <h2 id="summary">まとめ</h2>
     <p>Stable Diffusionは、モデルとLoRAを差し替えて絵柄を作り込める画像生成AIです。どこで動かすかは手元のGPUで決まります。</p>
     <ul>
-      <li><strong>NVIDIA GPU（VRAM 8GB以上）がある</strong> -- ローカルにAUTOMATIC1111かForgeを入れる。電気代以外は無料で枚数無制限</li>
-      <li><strong>GPUがなく、ときどき試すだけ</strong> -- Colab。ただし無料版はWebUI実行が制限対象なので、続けるならColab Pro</li>
-      <li><strong>GPUがなく、毎週使う・設定に時間をかけたくない</strong> -- ConoHa AI Canvasなどのクラウドサービス</li>
-      <li><strong>SD 3.5・FLUX.1を使いたい</strong> -- ComfyUIかForgeを選ぶ</li>
-      <li><strong>仕事で使う</strong> -- モデルとLoRAの両方のライセンスを確認してから</li>
+      <li><strong>NVIDIA GPU（VRAM 8GB以上）がある</strong>：ローカルにAUTOMATIC1111かForgeを入れる。電気代以外は無料で枚数無制限</li>
+      <li><strong>GPUがなく、ときどき試すだけ</strong>：Colab。ただし無料版はWebUI実行が制限対象なので、続けるならColab Pro</li>
+      <li><strong>GPUがなく、毎週使う・設定に時間をかけたくない</strong>：ConoHa AI Canvasなどのクラウドサービス</li>
+      <li><strong>SD 3.5・FLUX.1を使いたい</strong>：ComfyUIかForgeを選ぶ</li>
+      <li><strong>仕事で使う</strong>：モデルとLoRAの両方のライセンスを確認してから</li>
     </ul>
     <p>最初の1枚はSDXL＋ネガティブプロンプト「lowres, bad anatomy, blurry」から始めると、失敗作が減ります。Stable Diffusion以外にも無料で使えるAIツールは多数あります。<a href="../articles/free-ai-tools">無料AIツールおすすめ20選まとめ</a>で翻訳・文章作成・検索など用途別に比較しているので、あわせてチェックしてみてください。</p>
 
