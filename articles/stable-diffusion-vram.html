@@ -96,10 +96,6 @@
 <div class="article-wrap">
   <div class="article-header">
     <h1>【2026年最新】Stable DiffusionのVRAM不足エラーを解決する7つの方法｜低スペックPCでも動かすコツ</h1>
-    <div class="author-experience" style="background:#f8f9fa;border-left:4px solid #4a90e2;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0;">
-      <p style="margin:0 0 8px;font-size:0.85em;color:#4a90e2;font-weight:bold;">筆者の体験（小田健真）</p>
-      <p style="margin:0;line-height:1.8;">VRAM 6GBのGTX 1660 SUPERでStable Diffusionを動かそうとして、何度もメモリ不足エラーに泣かされました。--medvramオプションの追加やxFormersの導入、生成サイズの調整など、試行錯誤の末にたどり着いた解決策を7つに整理しています。低スペックPCでも諦めずに済んだ実体験なので、同じ悩みを抱えている方の参考になるはずです。</p>
-    </div>
     <div class="article-meta">
       <span>2026年8月15日</span>
       <span>最終更新: 2026年11月30日</span>
@@ -153,14 +149,6 @@
   </div>
 
   <div class="article-body">
-
-<section class="experience-box" style="background:#f0f7ff;border-left:4px solid #2563eb;padding:20px 24px;margin:24px 0;border-radius:0 8px 8px 0;">
-  <p style="font-size:0.85em;color:#2563eb;font-weight:bold;margin:0 0 8px;">編集部の実体験レポート</p>
-  <h3 style="font-size:1.1em;margin:0 0 12px;">【実際に検証】GTX 1660 Super（6GB）でStable Diffusionを動かしてみた</h3>
-  <p>筆者は当初、GTX 1660 Super（VRAM 6GB）でStable Diffusion WebUI（AUTOMATIC1111）を起動しようとして、いきなり「CUDA out of memory」エラーに遭遇しました。SDXLモデルを読み込んだ時点でVRAMが溢れ、画像生成どころかUIの起動すら安定しませんでした。</p>
-<p>しかし<code>--medvram</code>と<code>--xformers</code>をwebui-user.batに追加したところ、SD1.5モデルで512x512の画像がおよそ8秒で生成できるようになりました。さらにWebUI Forgeに乗り換えたところ、同じGPUでもSDXLが動作するようになり、768x768の画像を約25秒で生成できています。「低スペックだから無理」と諦める前に、この記事の設定を一つずつ試してみてください。大半のケースは設定変更だけで解決します。</p>
-  <p style="font-size:0.85em;color:#666;margin:12px 0 0;">― 小田 健真（筆者）</p>
-</section>
 
     <h2 id="cause">VRAM不足エラーが出る原因</h2>
     <p>Stable Diffusionは画像生成のプロセス全体をGPU上で処理します。そのため、GPUに搭載されたVRAM（ビデオメモリ）の容量が足りないと「<strong>CUDA out of memory</strong>」というエラーが発生し、画像を生成できません。</p>
