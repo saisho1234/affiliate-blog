@@ -18,11 +18,11 @@
     plaud:      { name: 'PLAUD NOTE', desc: 'ボタン1つで議事録完成', cta: '月300分無料', color: '#b45309', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+691VG2+5J4W+5YRHE', px: 'https://www13.a8.net/0.gif?a8mat=4B7ROU+691VG2+5J4W+5YRHE' },
     millen:     { name: 'MillenVPN', desc: 'AIツール用セキュアVPN', cta: '30日保証', color: '#2563eb', label: '月396円〜 →', url: 'https://px.a8.net/svt/ejp?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR', px: 'https://www19.a8.net/0.gif?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR' },
     conoha:     { name: 'ConoHa AI Canvas', desc: 'Colabなしで画像生成｜月1,100円〜', cta: '10時間分込み', color: '#c2410c', label: '料金を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWV+8D9CVM+50+7RUDGZ', px: 'https://www19.a8.net/0.gif?a8mat=4B7QWV+8D9CVM+50+7RUDGZ' },
-    bunken:     { name: '文賢', desc: 'AI文章校正｜プロ品質の仕上がり', cta: '日本語特化', color: '#059669', label: '公式サイトを見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY' },
+    bunken:     { name: '文賢', desc: '日本語の文章校正・推敲', cta: '日本語特化', color: '#059669', label: '公式サイトを見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY', px: 'https://www12.a8.net/0.gif?a8mat=4B7ROU+6JROC2+3Q2O+HVFKY' },
     kimisuka:   { name: 'キミスカ', desc: 'スカウト型就活サービス｜学生無料', cta: '無料登録', color: '#0f766e', label: 'キミスカに無料登録する →', url: 'https://px.a8.net/svt/ejp?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6', px: 'https://www19.a8.net/0.gif?a8mat=4BGXIC+FTRUPE+24ZO+HV7V6' },
     dmm:        { name: 'DMM 生成AI CAMP', desc: '生成AIを仕事に活かす講座', cta: '無料セミナー', color: '#1d4ed8', label: '無料セミナーの日程を見る →', url: 'https://px.a8.net/svt/ejp?a8mat=4BGUE3+13W2B6+5VEK+5YRHE', px: 'https://www19.a8.net/0.gif?a8mat=4BGUE3+13W2B6+5VEK+5YRHE' },
     yaraku:     { name: 'ヤラク翻訳', desc: 'DeepLとは別枠で月5万字まで無料', cta: '無料登録', color: '#15803d', label: '無料登録する →', url: 'https://px.a8.net/svt/ejp?a8mat=4BIINN+3ZHHKI+5O74+5YJRM', px: 'https://www19.a8.net/0.gif?a8mat=4BIINN+3ZHHKI+5O74+5YJRM' },
-    valueai:    { name: 'Value AI Writer', desc: 'AI記事生成｜月1,100円〜', cta: '5000文字無料', color: '#7c3aed', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X', px: 'https://www12.a8.net/0.gif?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X' },
+    valueai:    { name: 'Value AI Writer', desc: 'SEO記事の下書き作成｜月840円〜', cta: '毎月1記事無料', color: '#7c3aed', label: '無料で試す →', url: 'https://px.a8.net/svt/ejp?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X', px: 'https://www12.a8.net/0.gif?a8mat=4B7QWY+6KYJJM+1JUK+1HM30X' },
   };
 
   // ─── Amazonリンク定義 ─────────────────────────────

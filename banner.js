@@ -59,7 +59,7 @@
     },
     {
       name: 'MillenVPN',
-      desc: 'AIツール利用時のプライバシー保護｜月額286円〜',
+      desc: 'AIツール利用時のプライバシー保護｜30日間返金保証',
       url: 'https://px.a8.net/svt/ejp?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR',
       px: 'https://www19.a8.net/0.gif?a8mat=4BAITO+6XGN8Y+3JTE+HVNAR',
       color: '#2563eb',

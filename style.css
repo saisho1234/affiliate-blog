@@ -1905,6 +1905,8 @@ main img, article img, .article-wrap img { border-radius: 6px; }
 }
 
 /* --- ② 目次: 項目が多くても高さを抑え、中でスクロール（PC 420px / スマホ 260px） --- */
+/* 2桁の番号の左が切れないように、番号の幅を確保する */
+.article-toc > ol, .toc > ol { padding-left: 34px !important; }
 .article-toc > ol, .article-toc > ul, .toc > ol, .toc > ul {
   max-height: 420px; overflow-y: auto; overscroll-behavior: contain;
   /* 下に続きがあることを示す影（スクロールしきると消える） */
