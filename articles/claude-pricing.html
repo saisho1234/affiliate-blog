@@ -1,741 +1,206 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Claude料金プラン比較【2026年】Pro・Max・Teamの月額と無料版の違い | AI navi</title>
-  <meta name="robots" content="index, follow">
-<meta name="description" content="Claude AIの料金を4プラン比較表で解説。無料版・Pro（月20ドル、1ドル150円なら約3,000円）・Max・Teamの違いと、ChatGPT Plusとの比較、どのプランを選ぶかの目安をまとめました。">
-  <link rel="canonical" href="https://ai-navi.app/articles/claude-pricing">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Claude料金プラン比較【2026年】Pro・Max・Teamの月額と無料版の違い | AI navi">
-  <meta property="og:description" content="Claude AIの料金を4プラン比較表で解説。無料版・Pro（月20ドル、1ドル150円なら約3,000円）・Max・Teamの違いと、ChatGPT Plusとの比較、どのプランを選ぶかの目安をまとめました。">
-  <meta property="og:url" content="https://ai-navi.app/articles/claude-pricing">
-  <meta property="og:image" content="https://ai-navi.app/images/og/claude-pricing.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="AI navi">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://ai-navi.app/images/og/claude-pricing.png">
-
-  <!-- Google AdSense -->
-<!-- Article JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Claude料金プラン比較【2026年】Pro・Max・Teamの月額と無料版の違い",
-    "image": "https://ai-navi.app/images/og/claude-pricing.png",
-    "datePublished": "2026-07-26",
-    "dateModified": "2026-12-21",
-    "author": {
-      "@type": "Person",
-      "name": "小田 健真",
-      "url": "https://ai-navi.app/about"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "AI navi",
-      "url": "https://ai-navi.app"
-    }
-  }
-  </script>
-
-  <!-- FAQPage JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Claudeは無料で使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、Claudeには無料プランがあります。クレジットカード不要で登録でき、Claude Sonnet 5.5をテキスト生成・ファイルアップロード・Artifacts機能などで利用できます。ただし5時間ごとの利用量に上限があります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Proは月いくらですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Claude Proは月額$20（約3,000円）です。Claude Sonnet・Claude OpusなどのProモデルへの優先アクセス・利用制限の大幅緩和・Projects機能・Artifacts機能のフル活用・優先応答が含まれます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ClaudeとChatGPT Plusはどちらがお得ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "料金はClaude Proが月額$20、ChatGPT Plusが月3,000円でほぼ同水準です。Claudeは自然な日本語・最大200,000トークンの長文処理・Artifactsによるコードプレビューが強み。ChatGPT Plusは画像生成・GPTs・豊富なプラグインが強み。文章作成・長文処理ならClaude、画像生成・多機能ならChatGPTという選び方になります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude無料版の制限は何ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "無料版は直近5時間の利用量に上限があり、時間が経つと順次回復します。Projectsは5個まで、最上位モデルのOpus 5.5とClaude Codeは使えません。毎日大量に使う場合はProプランへの移行を検討しましょう。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Proで使えるモデルは何ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "2026年12月時点で、Claude ProではClaude Sonnet 5.5・Claude Opus 5.5・Claude Haiku 5.5が利用できます。無料版はSonnet 5.5とHaiku 5.5のみで、Opus 5.5はProプラン以上が必要です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Teamプランとは何ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Claude Teamは複数人でClaudeを使うチーム向けプランで、月額$25/人（年払い）です。Proの全機能に加え、チームメンバーの管理・チームデータがAIの学習に使われないプライバシー保護・チーム専用ワークスペースが利用できます。最小5名から契約可能です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ClaudeのMaxプランとは何ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "ClaudeのMaxプランはProより大幅に利用制限を緩和したヘビーユーザー向けプランです。Max（5倍）は月$100、Max（20倍）は月$200で、それぞれProプランの5倍・20倍の利用量が利用できます。AIを1日何十回も使う超ヘビーユーザーに向いています。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ClaudeはどんなタスクでChatGPTより優れていますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Claudeが特に優れているのは長文の日本語テキスト生成・編集、長文文書の要約・分析（最大200,000トークン対応）、コードのプレビュー確認（Artifacts機能）です。ブログ記事・ビジネス文書では、敬語の統一や文体の指定をよく守る点も評価されています。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Proはいつでも解約できますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、いつでも解約できます。解約後も請求期間が終わるまでProの機能が使えます。claude.aiの設定画面から「プランを管理」でキャンセルが可能で、違約金は一切かかりません。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ClaudeとChatGPTは両方使うべきですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "用途によって両方使い分けるのが理想です。長文作成・コーディング支援・ファイル分析はClaude、画像生成・最新情報検索・GPTs活用はChatGPTというように分けると生産性が高まります。まずは両方の無料版を試して、自分に合った方に課金するのが最もリスクが少ないアプローチです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude ProとAPIは別料金ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、別です。Proなどのサブスクリプションはclaude.aiやアプリでClaudeと会話するためのもので、APIの利用料は含まれません。APIは開発者向けの管理画面で別途支払いを設定し、入力・出力の量に応じた従量課金になります。会話で使うだけならAPIの契約は不要です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Proは年払いと月払いのどちらがお得ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "1年間使い続けるなら、月あたりの料金が下がる年払いが割安です。ただし一括払いになるため、途中で使わなくなる可能性があるなら、まず月払いで数か月使ってから年払いに切り替えるほうが安全です。最新の価格は公式の料金ページで確認してください。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Proで上限に達したらどうすればいいですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "上限は一定時間が経つとリセットされるため、急ぎでなければ待つのが基本です。話題ごとに新しいチャットを始める、何度も使う資料はProjectsにまとめるといった工夫で消費量を抑えられることもあります。それでも作業が頻繁に止まるなら、Maxプランへの切り替えを検討しましょう。"
-        }
-      }
-    ]
-  }
-  </script>
-
-  <!-- BreadcrumbList JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai-navi.app/"},
-      {"@type": "ListItem", "position": 2, "name": "AIツール比較", "item": "https://ai-navi.app/"},
-      {"@type": "ListItem", "position": 3, "name": "Claude 料金プラン完全解説【2026年】", "item": "https://ai-navi.app/articles/claude-pricing"}
-    ]
-  }
-  </script>
-
-  <link rel="stylesheet" href="../style.css?v=2026122701">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】 | AI navi</title>
+ <meta name="description" content="Claudeの料金は、無料、Pro月20ドル、Max月100ドル、Ultra月200ドルです。Max 20xから名前が変わったUltra、2人から使えるTeamも含め、2026年12月の公式ページで違いと選び方を整理しました。">
+ <meta property="og:title" content="Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】">
+ <meta property="og:description" content="Claudeの料金は、無料、Pro月20ドル、Max月100ドル、Ultra月200ドルです。Max 20xから名前が変わったUltra、2人から使えるTeamも含め、2026年12月の公式ページで違いと選び方を整理しました。">
+ <meta property="og:url" content="https://ai-navi.app/articles/claude-pricing">
+ <meta property="og:image" content="https://ai-navi.app/images/og/claude-pricing.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/claude-pricing.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/claude-pricing">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css?v=2026122701">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】",
+ "image": "https://ai-navi.app/images/og/claude-pricing.png",
+ "datePublished": "2026-07-26",
+ "dateModified": "2026-12-31",
+ "author": {
+  "@type": "Person",
+  "name": "小田 健真",
+  "url": "https://ai-navi.app/about"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AI navi",
+  "url": "https://ai-navi.app"
+ }
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"無料AIツール","item":"https://ai-navi.app/articles/free-ai-tools"},{"@type":"ListItem","position":3,"name":"Claudeの料金","item":"https://ai-navi.app/articles/claude-pricing"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claudeは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。クレジットカードを登録しなくても始められます。使える量には、5時間ごとと1週間ごとの上限があります。"}},{"@type":"Question","name":"Claude Proは日本円でいくらですか？","acceptedAnswer":{"@type":"Answer","text":"月20ドルです。1ドル150円なら約3,000円で、別に税がかかることがあります。"}},{"@type":"Question","name":"ChatGPT Plusとどちらが安いですか？","acceptedAnswer":{"@type":"Answer","text":"ほとんど同じです。ChatGPT Plusは月3,000円、Claude Proは月20ドルなので、円安のときはClaudeのほうが高くなります。"}},{"@type":"Question","name":"Max 20xはなくなったのですか？","acceptedAnswer":{"@type":"Answer","text":"名前がUltraに変わりました。料金は月200ドルのままです。"}}]}
+</script>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
-<!-- ===== HEADER ===== -->
-<header class="site-header">
-  <div class="header-inner">
-    <a href="https://ai-navi.app/" class="site-logo">AI navi</a>
-    <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="global-nav">
-      <ul>
-        <li><a href="https://ai-navi.app/#ranking">ランキング</a></li>
-        <li><a href="https://ai-navi.app/#compare">比較表</a></li>
-        <li><a href="claude-review">Claude</a></li>
-        <li><a href="chatgpt-review">ChatGPT</a></li>
-        <li><a href="../diagnosis">AI診断</a></li>
-      </ul>
-    </nav>
-  </div>
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
 </header>
 
-<!-- ===== BREADCRUMB ===== -->
-<nav class="breadcrumb" aria-label="パンくずリスト">
-  <ol>
-    <li><a href="https://ai-navi.app/">ホーム</a></li>
-    <li><a href="https://ai-navi.app/#compare">AIツール比較</a></li>
-    <li>Claude料金プラン解説</li>
-  </ol>
-</nav>
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/free-ai-tools">無料AIツール</a> &gt; Claudeの料金
+</div>
 
-<!-- ===== MAIN ===== -->
-<main class="article-wrap">
-  <article>
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】</h1>
+ <div class="article-meta">
+ <span>最終更新：2026年12月31日</span>
+ <span>約1,700字</span>
+ </div>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
+ <div class="affiliate-disc" style="background:#f1f5f9;color:#475569;">【PR】本記事にはプロモーションが含まれます。記事内のリンクからサービスに申し込むと、当サイトに報酬が発生する場合があります。</div>
 
-    <!-- 記事ヘッダー -->
-    <header class="article-header">
-      <p style="font-size:0.8em;color:#6b7280;margin:0 0 8px;">※この記事には広告（アフィリエイトリンク）が含まれます</p>
-<h1>Claude 料金プラン完全解説【2026年】｜無料版・Pro・TeamとChatGPTとの比較</h1>
-      <div class="article-meta">
-        <time datetime="2026-12-14">最終更新：2026年12月14日</time>
-        <span class="article-category">Claude AI</span>
-      </div>
-    </header>
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <ul>
+ <li>無料版で上限に当たらないなら<strong>0円のままでよい</strong></li>
+ <li>毎日使う人やClaude Codeを使う人は<strong>Pro（月20ドル、年払いなら月17ドル）</strong></li>
+ <li>月200ドルの「Max 20x」は、いまは<strong>Ultra</strong>という名前になっている</li>
+ </ul>
+ </div>
 
-    <!-- 著者ボックス -->
-    <div class="author-box">
-      <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
-      <div class="author-info">
-        <div class="author-name">小田 健真</div>
-        <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
-      </div>
-    </div>
 
-    <div class="article-hero-img">
-      <img width="640" height="213" src="../images/photos/ai-brain.jpg" alt="Claude料金プラン比較のイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
-    </div>
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#compare">Claudeの料金プラン一覧</a></li>
+ <li><a href="#yen">日本円だといくら？</a></li>
+ <li><a href="#diff">無料版とProの違い</a></li>
+ <li><a href="#choose">どのプランを選ぶ？</a></li>
+ <li><a href="#ultra">Max 20xからUltraに変わった点</a></li>
+ <li><a href="#caution">申し込む前に確認すること</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
 
-        <!-- この記事でわかること -->
-    <div class="summary-box">
-      <h2 class="summary-box__title">この記事でわかること</h2>
-      <ul>
-        <li>Claude全料金プラン（Free/Pro/Max/Team/Enterprise）の違い</li>
-        <li>無料版でできること・制限</li>
-        <li>Claude Pro（$20/月）の価値・おすすめな人</li>
-        <li>ChatGPT Plusとの比較</li>
-        <li>Claudeが向いているユーザー・向いていないユーザー</li>
-      </ul>
-    </div>
+ <h2 id="compare">Claudeの料金プラン一覧</h2>
+<table>
+<tr><th>プラン</th><th>月払い</th><th>年払い（月あたり）</th><th>使える量</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>なし</td><td>少なめ（非公表）</td></tr>
+<tr><td>Pro</td><td>20ドル</td><td>17ドル</td><td>基準</td></tr>
+<tr><td>Max</td><td>100ドル</td><td>なし</td><td>Proの5倍</td></tr>
+<tr><td>Ultra</td><td>200ドル</td><td>なし</td><td>週にProの10倍</td></tr>
+<tr><td>Team</td><td>1人25ドル</td><td>1人20ドル</td><td>Proより多い</td></tr>
+<tr><td>Enterprise</td><td>なし</td><td>1人20ドル＋使った分</td><td>使った分を支払う</td></tr>
+</table>
+ <p style="font-size:0.88em;color:#64748b;">出典：<a href="https://claude.com/pricing" target="_blank" rel="nofollow noopener">Claude公式の料金ページ</a>（2026年12月31日確認）</p>
+<p>金額はどれも税別です。Teamは2人から150人まで、Enterpriseは20人分から契約できます。Teamには、使える量が5倍になる席（月払い125ドル、年払い100ドル）もあります。</p>
 
-    <!-- 結論ボックス -->
-    <div style="background:#fffbeb;border:1px solid #fcd34d;border-radius:12px;padding:18px 22px;margin:20px 0;">
-      <p style="font-weight:bold;margin:0 0 10px;color:#92400e;">結論：あなたに合うClaudeのプラン</p>
-      <ul style="margin:0;padding-left:1.2em;line-height:1.85;">
-        <li><strong>週に数回、短い文章の相談や要約に使う人</strong> → Free（無料）で十分</li>
-        <li><strong>仕事で毎日使い、無料版の上限に当たる人</strong> → Pro（月20ドル）</li>
-        <li><strong>Proでも上限に頻繁に当たる・長時間使い続ける人</strong> → Max（月100ドル〜）</li>
-        <li><strong>会社やチームで管理しながら使いたい人</strong> → Team / Enterprise</li>
-        <li><strong>自社のアプリやシステムに組み込みたい開発者</strong> → API（使った分だけの従量課金）</li>
-      </ul>
-    </div>
+ <h2 id="yen">日本円だといくら？</h2>
+<p>1ドル150円で計算すると、次のようになります。税は含みません。</p>
+<table>
+<tr><th>プラン</th><th>1か月</th><th>1年</th></tr>
+<tr><td>Pro（月払い）</td><td>約3,000円</td><td>約36,000円</td></tr>
+<tr><td>Pro（年払い）</td><td>約2,500円</td><td>約30,000円（200ドル）</td></tr>
+<tr><td>Max</td><td>約15,000円</td><td>約180,000円</td></tr>
+<tr><td>Ultra</td><td>約30,000円</td><td>約360,000円</td></tr>
+</table>
+<p>実際の請求額は為替と税で変わります。地域によって価格や税の表示が違い、スマホのアプリから申し込むとWebと金額が違うこともあります。申し込みの画面に出る合計を見てから決めてください。</p>
 
-    <!-- 冒頭CTA -->
-    <div class="cta-block">
-      <p>AIを活用して資料作成も効率化。<strong>イルシル</strong>はテキスト入力だけで日本語プレゼン資料を自動生成する国産AIツールです。</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" target="_blank" rel="nofollow noopener" class="cta-btn">イルシルを無料で試す</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" alt="">
-    </div>
+ <h2 id="diff">無料版とProの違い</h2>
+<table>
+<tr><th>項目</th><th>Free</th><th>Pro</th></tr>
+<tr><td>モデル</td><td>Sonnet、Haiku</td><td>左に加えてOpus</td></tr>
+<tr><td>Projects</td><td>5個まで</td><td>使える</td></tr>
+<tr><td>Claude Code</td><td>使えない</td><td>使える</td></tr>
+<tr><td>Research（詳しい調査）</td><td>使えない</td><td>使える</td></tr>
+<tr><td>上限に当たったとき</td><td>待つ</td><td>待つか、追加の枠を買う</td></tr>
+</table>
+ <p style="font-size:0.88em;color:#64748b;">出典：<a href="https://claude.com/pricing" target="_blank" rel="nofollow noopener">Claude公式の料金ページ</a>（2026年12月31日確認）</p>
+<p>文章の相談や短い要約だけなら、無料版でも困りません。無料版で止まる条件は<a href="/articles/claude-free-limit">Claude無料版の制限</a>にまとめています。</p>
 
-    <!-- 目次 -->
-    <div class="article-toc">
-      <h2 class="article-toc__title">目次</h2>
-      <ol>
-        <li><a href="#overview">Claude料金プラン一覧</a></li>
-        <li><a href="#free">無料版でできること・制限</a></li>
-        <li><a href="#pro">Claude Pro（$20/月）の価値・おすすめな人</a></li>
-        <li><a href="#vs-chatgpt">ChatGPT Plusとの比較</a></li>
-        <li><a href="#who">Claudeが向いているユーザー・向いていないユーザー</a></li>
-        <li><a href="#how-to-choose">プランの選び方</a></li>
-        <li><a href="#billing">支払い方法・利用形態別の料金比較</a></li>
-        <li><a href="#tips">Claudeの料金で損しないためのポイント</a></li>
-        <li><a href="#faq">よくある質問（FAQ）</a></li>
-        <li><a href="#summary">まとめ</a></li>
-      </ol>
-    </div>
+ <h2 id="choose">どのプランを選ぶ？</h2>
+<ul>
+ <li><strong>週に数回、短い相談をする：</strong>Free</li>
+ <li><strong>週に2回以上、無料版の上限で止まる：</strong>Pro。最初は月払いで試す</li>
+ <li><strong>Claude Codeで開発する：</strong>まずPro。毎日止まるようになったらMax</li>
+ <li><strong>5時間ごとの中断をなくしたい：</strong>Ultra。認証済みのアカウントなら5時間の上限がない</li>
+ <li><strong>会社で2人以上が使う：</strong>Team。請求と利用者をまとめて管理できる</li>
+ </ul>
+<p>ProからMaxへ上げると、月80ドル増えます。長い会話を分けるだけで足りることもあるので、先に<a href="/articles/claude-message-limit">上限に当たりにくくする使い方</a>を試してください。</p>
 
-    <!-- 本文 -->
-    <div class="article-body">
+ <h2 id="ultra">Max 20xからUltraに変わった点</h2>
+<p>以前のMaxは、5倍（100ドル）と20倍（200ドル）の2段階でした。いまは200ドルのほうがUltraになり、Maxは100ドルの1種類です。前からMax 20xを使っていた人は、同じ料金のまま自動でUltraに移ります。</p>
+<p>Ultraの週の上限は、Proの10倍です。名前が「20x」だったころの印象で契約すると、思ったより少なく感じるかもしれません。</p>
+ <p style="font-size:0.88em;color:#64748b;">出典：<a href="https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan" target="_blank" rel="nofollow noopener">Claudeヘルプ「Ultraプラン」</a>（2026年12月31日確認）</p>
 
-      <!-- 1. 料金プラン一覧 -->
-      <section id="overview">
-        <h2>1. Claude料金プラン一覧</h2>
+ <h2 id="caution">申し込む前に確認すること</h2>
+<ul>
+ <li>年払いがあるのは、個人向けではProだけ。200ドルをまとめて払う</li>
+ <li>プログラムから使うAPIは別料金。Proに入っても、APIの料金は含まれない</li>
+ <li>App StoreやGoogle Playで申し込むと、解約も同じストアで行う</li>
+ <li>Claudeは写真のような画像を作るのが得意ではない。画像が目的なら別のAIを選ぶ</li>
+ </ul>
 
-        <div style="border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;margin:24px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);">
-          <div style="background:#f8fafc;padding:10px 16px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #e2e8f0;">
-            <div style="display:flex;gap:5px;"><div style="width:12px;height:12px;border-radius:50%;background:#ff5f57;"></div><div style="width:12px;height:12px;border-radius:50%;background:#febc2e;"></div><div style="width:12px;height:12px;border-radius:50%;background:#28c840;"></div></div>
-            <div style="background:#fff;border-radius:4px;padding:3px 10px;font-size:0.75em;color:#94a3b8;flex:1;border:1px solid #e2e8f0;"><a href="https://claude.ai/" rel="nofollow noopener" target="_blank" style="color:#64748b;text-decoration:none;">claude.ai</a></div>
-          </div>
-          <div style="background:#fff;padding:24px;">
-            <a href="https://claude.ai/" rel="nofollow noopener" target="_blank" style="display:flex;align-items:center;gap:16px;margin-bottom:16px;color:inherit;text-decoration:none;">
-              <div style="width:56px;height:56px;background:#d97706;border-radius:12px;display:flex;align-items:center;justify-content:center;">
-                <span style="color:#fff;font-size:1.5em;font-weight:800;">C</span>
-              </div>
-              <div><div style="font-size:1.2em;font-weight:700;color:#1d4ed8;text-decoration:underline;">Claude 料金プラン</div><div style="font-size:0.85em;color:#64748b;">Free / Pro / Max / Team / Enterprise</div></div>
-            </a>
-            <div style="background:#f8fafc;border-radius:8px;padding:12px 16px;font-size:0.9em;line-height:1.8;">✓ 無料版：クレジットカード不要・Sonnet利用可<br>✓ Pro：月$20（約3,000円）・Opus含む全モデル利用可<br>✓ Team：月$25/人・データ非学習・チーム管理機能付き</div>
-          </div>
-        </div>
+ <div class="cta-block-orange">
+ <h3>【PR】Claudeで作った文章を資料にするなら</h3>
+ <p>テンプレートに文章を入れるだけで、スライドやチラシになります。無料プランあり（会員登録が必要）。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" rel="nofollow noopener" target="_blank" class="btn btn-primary btn-lg">MiriCanvasに無料登録する →</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" alt="">
+ <div class="cta-note">※広告を含みます</div>
+ </div>
 
-        <p>個人向けはFree・Pro・Max、組織向けはTeam・Enterpriseの5段階です。個人で迷うのは実質「FreeかProか」の二択になります。</p>
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. Claudeは無料で使えますか？</div><div class="faq-a">使えます。クレジットカードを登録しなくても始められます。使える量には、5時間ごとと1週間ごとの上限があります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Claude Proは日本円でいくらですか？</div><div class="faq-a">月20ドルです。1ドル150円なら約3,000円で、別に税がかかることがあります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. ChatGPT Plusとどちらが安いですか？</div><div class="faq-a">ほとんど同じです。ChatGPT Plusは月3,000円、Claude Proは月20ドルなので、円安のときはClaudeのほうが高くなります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. Max 20xはなくなったのですか？</div><div class="faq-a">名前がUltraに変わりました。料金は月200ドルのままです。</div></div>
 
-        <div class="table-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>プラン</th>
-                <th>月額</th>
-                <th>主なモデル</th>
-                <th>主な機能</th>
-                <th>おすすめ対象</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Free</strong></td>
-                <td>$0（無料）</td>
-                <td>Sonnet（制限あり）</td>
-                <td>テキスト生成・ファイル分析・基本Artifacts</td>
-                <td>試しに使いたい人</td>
-              </tr>
-              <tr class="highlight">
-                <td><strong>Pro</strong></td>
-                <td>$20/月</td>
-                <td>Sonnet・Opus（優先）</td>
-                <td>Projects・Artifacts フル機能・優先アクセス</td>
-                <td>個人ヘビーユーザー</td>
-              </tr>
-              <tr>
-                <td><strong>Max（5倍）</strong></td>
-                <td>$100/月</td>
-                <td>全モデル</td>
-                <td>Proの5倍の利用量</td>
-                <td>超ヘビーユーザー</td>
-              </tr>
-              <tr>
-                <td><strong>Max（20倍）</strong></td>
-                <td>$200/月</td>
-                <td>全モデル</td>
-                <td>Proの20倍の利用量</td>
-                <td>プロフェッショナル</td>
-              </tr>
-              <tr>
-                <td><strong>Team</strong></td>
-                <td>$25/人/月（年払い）</td>
-                <td>Sonnet・Opus（優先）</td>
-                <td>Proの全機能＋チーム管理・データ非学習</td>
-                <td>5名以上のチーム</td>
-              </tr>
-              <tr>
-                <td><strong>Enterprise</strong></td>
-                <td>要見積もり</td>
-                <td>全モデル</td>
-                <td>SSO・高度なセキュリティ・カスタム統合</td>
-                <td>大企業・高セキュリティ要件</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="claude-message-limit">Claudeの上限リセットはいつ？</a></li>
+ <li><a href="claude-free-limit">Claude無料版の制限</a></li>
+ <li><a href="claude-vs-chatgpt">ClaudeとChatGPTの比較</a></li>
+ <li><a href="chatgpt-miricanvas">ChatGPTやClaudeで資料・ポスターを作る</a></li>
+ </ul>
+ </div>
 
-        <p>ClaudeはUS$建て決済です。1ドル150円なら月$20は約3,000円ですが、為替で上下します。有料プランの支払いにはクレジットカード（またはアプリストア決済）が必要です。</p>
+ </div>
 
-        <h3>Claudeの現行モデルラインナップ（2026年）</h3>
-        <ul>
-          <li><strong>Claude Sonnet 5.5</strong>：標準モデル。無料版でも利用可</li>
-          <li><strong>Claude Opus 5.5</strong>：最上位モデル。複雑な分析や大きなコードの扱いに強い（Pro以上）</li>
-          <li><strong>Claude Haiku 5.5</strong>：軽量高速モデル・コスト効率重視</li>
-        </ul>
-        <p>Pro以上ではSonnetとOpusを切り替えられます。Opusは利用枠の減りが早いので、普段はSonnet、難しい依頼だけOpusという使い方が枠を長持ちさせるコツです。</p>
-      </section>
-
-      <!-- 2. 無料版 -->
-      <section id="free">
-        <h2>2. 無料版でできること・制限</h2>
-        <p>無料版はクレジットカード不要で、Web検索やArtifactsまで使えます。有料との差は「機能」より「量」です。</p>
-
-        <h3>無料版でできること</h3>
-        <ul>
-          <li><strong>Claude Sonnet 5.5によるテキスト生成</strong>（5時間ごとの利用量に上限あり）</li>
-          <li><strong>ファイル・PDF・画像のアップロード</strong>と分析</li>
-          <li><strong>Artifacts機能</strong>（コード・HTML・文書のプレビュー）</li>
-          <li><strong>Projects機能</strong>（最大5個まで）</li>
-          <li><strong>日本語での会話</strong></li>
-          <li><strong>Web検索</strong>（最新情報へのアクセス）</li>
-        </ul>
-
-        <h3>無料版の制限・できないこと</h3>
-        <ul>
-          <li><strong>利用量の上限</strong>：直近5時間の利用量で管理され、時間が経つと順次回復</li>
-          <li><strong>Claude Opus 5.5</strong>は使えない（Pro以上）</li>
-          <li><strong>Claude Code・Cowork</strong>は使えない</li>
-          <li>ピーク時の応答速度が遅くなる場合あり</li>
-        </ul>
-
-        <div class="summary-box">
-          <p><strong>結論：</strong>週に数回程度の利用なら無料版で十分です。毎日業務で使う、長いPDFを何本も読ませる、Opusが必要、のどれかに当てはまったらProを検討する段階です。</p>
-        </div>
-      </section>
-
-      <!-- 中間CTA -->
-      <div class="cta-block">
-        <p>プレゼン資料の作成にも時間がかかっていませんか？<strong>イルシル</strong>なら、テキストを入力するだけでAIが日本語スライドを自動生成します。</p>
-        <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" target="_blank" rel="nofollow noopener" class="cta-btn">イルシルを無料で試す</a>
-      </div>
-
-      <!-- 3. Claude Pro -->
-      <section id="pro">
-        <h2>3. Claude Pro（$20/月）の価値・おすすめな人</h2>
-        <p>Claude Proは月額$20（約3,000円、年払いなら月$17相当）。無料版から変わる点と、その差に月3,000円を払う意味があるかを見ていきます。</p>
-
-        <h3>Proプランで追加される主な機能・優遇</h3>
-        <ul>
-          <li><strong>利用制限の大幅緩和</strong>：無料版の約5倍の利用量が目安</li>
-          <li><strong>Claude Opus（最上位モデル）へのアクセス</strong>：最高品質のAI出力が利用可能</li>
-          <li><strong>Projectsの上限拡張</strong>：無料版の5個を超えて、案件ごとに資料と指示を保存できる</li>
-          <li><strong>Artifactsのフル機能</strong>：HTMLアプリ・Reactコンポーネントのプレビュー</li>
-          <li><strong>優先応答</strong>：ピーク時でも高速レスポンス</li>
-          <li><strong>Claude Code・Coworkの利用</strong>：ターミナルからのコード作業や、複数ステップの作業を任せられる</li>
-        </ul>
-
-        <h3>Claude Proが向いている人</h3>
-        <ul>
-          <li>毎日ブログ記事・ビジネス文書・レポートを作成するライター・ビジネスパーソン</li>
-          <li>長文の契約書・論文・マニュアルを要約・分析したい人</li>
-          <li>プログラミング・コードレビューを頻繁に行うエンジニア（Artifacts機能活用）</li>
-          <li>締め切り前に「上限で止まる」と困る仕事をしている人</li>
-          <li>複数のプロジェクトを並行して管理し、AIに文脈を記憶させたい人</li>
-        </ul>
-
-        <h3>Claude Proが向いていない人</h3>
-        <ul>
-          <li>月に数回しかAIを使わない人（無料版で十分）</li>
-          <li>AI画像生成が主な目的の人（Claudeは画像生成非対応 → ChatGPT Plusが適切）</li>
-          <li>チームで使う場合（Teamプランがより適切）</li>
-        </ul>
-
-        <p>Claudeの詳しい使い方は<a href="/articles/claude-review">Claudeレビュー記事</a>・<a href="/articles/claude-howto">Claude使い方ガイド</a>もあわせてご参照ください。</p>
-      </section>
-
-      <!-- 4. ChatGPT Plusとの比較 -->
-      <section id="vs-chatgpt">
-        <h2>4. ChatGPT Plusとの比較</h2>
-        <p>どちらも月3,000円前後。選ぶ基準は「画像生成が必要か」と「長い資料を読ませるか」の2点にほぼ集約されます。</p>
-
-        <div class="table-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>比較項目</th>
-                <th>Claude Pro</th>
-                <th>ChatGPT Plus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>料金</td><td>$20/月</td><td>月3,000円</td></tr>
-              <tr><td>日本語品質</td><td>自然で読みやすい</td><td>高品質</td></tr>
-              <tr><td>最大コンテキスト長</td><td>200,000トークン（約15万字）</td><td>128,000トークン</td></tr>
-              <tr><td>画像生成</td><td>非対応</td><td>対応</td></tr>
-              <tr><td>コードプレビュー</td><td>Artifacts機能あり</td><td>Canvasで一部対応</td></tr>
-              <tr><td>プラグイン・拡張</td><td>限定的</td><td>GPTs・豊富なプラグイン</td></tr>
-              <tr><td>ファイルアップロード</td><td>対応（大容量PDF可）</td><td>対応</td></tr>
-              <tr><td>Web検索</td><td>対応</td><td>対応</td></tr>
-              <tr><td>安全性・誠実さ</td><td>Constitutional AI設計</td><td>独自の安全対策</td></tr>
-              <tr><td>向いている用途</td><td>長文作成・文書分析・コーディング</td><td>画像生成・多機能活用・GPTs</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>どちらを選ぶべきか？</h3>
-        <ul>
-          <li><strong>長文の日本語文章作成・編集が多い</strong> → Claude Pro</li>
-          <li><strong>長大なPDF・文書を丸ごと分析したい</strong> → Claude Pro（200,000トークン）</li>
-          <li><strong>コードをブラウザ上でプレビューしたい</strong> → Claude Pro（Artifacts）</li>
-          <li><strong>AI画像生成も使いたい</strong> → ChatGPT Plus</li>
-          <li><strong>カスタムAIツール（GPTs）を活用したい</strong> → ChatGPT Plus</li>
-          <li><strong>どちらか迷う</strong> → まず両方の無料版を試してから決める</li>
-        </ul>
-
-        <p>詳しい比較は<a href="/articles/claude-vs-chatgpt">Claude vs ChatGPT 比較記事</a>・<a href="/articles/chatgpt-free-limit">ChatGPT料金プラン解説</a>もご参照ください。</p>
-      </section>
-
-      <!-- 5. 向いているユーザー -->
-      <section id="who">
-        <h2>5. Claudeが向いているユーザー・向いていないユーザー</h2>
-
-        <div class="recommend-grid">
-          <div class="recommend-card recommend-good">
-            <h3>Claudeが向いているユーザー</h3>
-            <ul>
-              <li>日本語で長文の文章を毎日作成するライター・ブロガー</li>
-              <li>契約書・論文・報告書など長文文書を分析・要約したい人</li>
-              <li>コードをリアルタイムでプレビューしながら開発したいエンジニア</li>
-              <li>AI安全性・倫理設計を重視する企業・研究者</li>
-              <li>複数プロジェクトを長期にわたってAIに管理させたい人</li>
-              <li>日本語の自然さにこだわりたいコンテンツクリエイター</li>
-            </ul>
-          </div>
-          <div class="recommend-card recommend-bad">
-            <h3>他ツールを検討した方がいいユーザー</h3>
-            <ul>
-              <li>AI画像生成を多用したい（→ ChatGPT Plus / Midjourney）</li>
-              <li>最新ニュース・リアルタイム情報を重視（→ Perplexity / ChatGPT）</li>
-              <li>Googleドキュメント・スプレッドシートと連携したい（→ Gemini）</li>
-              <li>プラグイン・GPTsを活用したい（→ ChatGPT Plus）</li>
-              <li>無料で無制限に使いたい（→ Geminiの無料枠が大きい）</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. プランの選び方 -->
-      <section id="how-to-choose">
-        <h2>6. プランの選び方</h2>
-
-        <h3>あなたはどのプランが向いている？</h3>
-        <ul>
-          <li><strong>週1〜2回程度の利用</strong> → Freeプランで十分</li>
-          <li><strong>毎日業務でAIを使う個人</strong> → Claude Pro（$20/月）</li>
-          <li><strong>AIを1日中使うヘビーユーザー</strong> → Claude Max（月約1.5万〜3万円）</li>
-          <li><strong>5名以上のチームで会社データを扱う</strong> → Teamプラン（$25/人/月）</li>
-          <li><strong>大企業・コンプライアンス要件が厳しい</strong> → Enterprise（要見積もり）</li>
-        </ul>
-
-        <div class="summary-box">
-          <h3>迷ったら無料版で2週間</h3>
-          <p>無料版とProで使えるモデル（Sonnet 5.5）は同じなので、日本語の品質は無料版で確かめられます。2週間使って上限に何回当たったかを数え、週2回以上ならProへ。Proは「設定 → 請求」からいつでも解約でき、次の請求日まで使えます。</p>
-        </div>
-      </section>
-
-      <!-- 支払い方法別の比較 -->
-      <section id="billing">
-        <h2>支払い方法・利用形態別の料金比較</h2>
-        <p>Claudeの料金は「どのプランか」に加えて「月払いか年払いか」「チャットで使うかAPIで使うか」によっても変わります。料金・無料枠・特徴を一覧にしました。</p>
-        <div class="table-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>利用形態</th>
-                <th>料金</th>
-                <th>無料枠・利用量</th>
-                <th>特徴</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Free</strong></td>
-                <td>0ドル</td>
-                <td>5時間ごと・週ごとの利用量に上限（具体的な量は非公表）</td>
-                <td>クレジットカード不要。まず試すならここから</td>
-              </tr>
-              <tr>
-                <td><strong>Pro（月払い）</strong></td>
-                <td>月20ドル</td>
-                <td>無料版より多い利用量（目安は公式で要確認）</td>
-                <td>いつでも解約しやすい</td>
-              </tr>
-              <tr>
-                <td><strong>Pro（年払い）</strong></td>
-                <td>月17ドル相当（一括払い。公式で要確認）</td>
-                <td>月払いと同じ</td>
-                <td>1年使い続けるなら割安</td>
-              </tr>
-              <tr>
-                <td><strong>Max</strong></td>
-                <td>月100ドル〜</td>
-                <td>Proより大幅に多い利用量</td>
-                <td>長時間・高負荷の利用向け</td>
-              </tr>
-              <tr>
-                <td><strong>Team / Enterprise</strong></td>
-                <td>席数・契約内容で変動（公式で要確認）</td>
-                <td>プランにより異なる</td>
-                <td>メンバー管理・組織向けの管理機能</td>
-              </tr>
-              <tr>
-                <td><strong>API</strong></td>
-                <td>使った分だけの従量課金（モデルごとの単価は公式で要確認）</td>
-                <td>サブスクとは別契約</td>
-                <td>自社のアプリやシステムに組み込む開発者向け</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p style="font-size:0.85em;color:#666;">※ 料金・プラン名・利用量は改定されることがあります。最新情報はAnthropicの公式料金ページで確認してください。</p>
-
-        <h3>チャット（claude.ai）とAPIは料金体系が別</h3>
-        <p>混同しやすいのが、claude.aiのサブスクリプション（Free・Pro・Maxなど）と、開発者向けのAPIの違いです。Proに課金してもAPIの利用料は含まれず、APIは開発者向けの管理画面から別途支払いを設定します。</p>
-<p>APIは「入力した文字量」と「出力された文字量」に応じて課金される仕組みで、使い方次第で月額が大きく変わります。ブラウザやアプリでClaudeと会話したいだけなら、APIを契約する必要はありません。</p>
-      </section>
-
-      <!-- 損しないポイント -->
-      <section id="tips">
-        <h2>Claudeの料金で損しないためのポイント</h2>
-        <div class="point-box">
-          <p class="box-label">4つのポイント</p>
-          <ol>
-            <li>無料版で「上限に当たるパターン」を確認してから課金する</li>
-            <li>年払いは「1年使う」と決めてから</li>
-            <li>ドル建て・支払い経路による差に注意する</li>
-            <li>上位プランに上げる前に使い方を見直す</li>
-          </ol>
-        </div>
-        <h3>1. 無料版で「上限に当たるパターン」を確認してから課金する</h3>
-        <p>Claudeの無料版は、回数ではなく処理した量で上限が決まります。長い資料を何度も読み込ませると早く上限に達し、短い質問中心なら長く使えます。まずは1〜2週間無料版を使い、どんな作業で上限に当たるのかを把握してからProを検討すると、本当に課金が必要かを判断できます。上限の仕組みは<a href="/articles/claude-message-limit">Claudeのメッセージ上限とリセットの仕組み</a>で詳しく解説しています。</p>
-
-        <h3>2. 年払いは「1年使う」と決めてから</h3>
-        <p>年払いは月あたりの料金が下がりますが、一括で支払うことになります。途中で使わなくなる可能性があるなら、まず月払いで数か月使い、使い続けると確信が持ててから年払いに切り替えるほうが安全です。</p>
-
-        <h3>3. ドル建て・支払い経路による差に注意する</h3>
-        <p>Claudeの料金はドル建てのため、円安のときは円での請求額が上がります。また、スマホアプリのアプリ内課金で契約すると、Webから契約した場合と価格が異なる場合があります。iPhoneアプリから契約した場合は解約もApp Store側で行う必要があるため、Webから契約しておくほうが管理は楽です。</p>
-
-        <h3>4. 上位プランに上げる前に使い方を見直す</h3>
-        <p>Proで上限に当たる場合、すぐにMaxへ上げる前に使い方を見直す余地があります。長い会話を続けるより、話題ごとに新しいチャットを始める、何度も使う資料はProjectsにまとめる、といった工夫で消費量を抑えられることがあります。それでも作業が止まる頻度が高いなら、Maxを検討するタイミングです。</p>
-
-        <h3>Claudeで作った文章を資料にまとめるなら</h3>
-        <p>Claudeで企画書や報告書の本文を作ったあと、スライドにまとめる作業に時間がかかる人も多いはずです。文章作成はClaude、スライド化は資料作成ツール、と役割を分けると、料金を上げずに作業時間を短縮できます。</p>
-        <div class="cta-block">
-          <p>Claudeで作った文章を、そのままスライドに。<strong>イルシル</strong>はテキストを入力するだけで日本語のプレゼン資料を自動生成する国産AIツールです。</p>
-          <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" target="_blank" rel="nofollow noopener" class="cta-btn">イルシルを無料で試す</a>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section id="faq">
-        <h2>7. よくある質問（FAQ）</h2>
-
-        <dl class="faq-list">
-          <dt>Q1. Claudeは無料で使えますか？</dt>
-          <dd>はい、Claudeには無料プランがあります。クレジットカード不要で登録でき、Claude Sonnet 5.5をテキスト生成・ファイルアップロード・Artifacts機能などで利用できます。ただし5時間ごとの利用量に上限があります。</dd>
-
-          <dt>Q2. Claude Proは月いくらですか？</dt>
-          <dd>Claude Proは月額$20（約3,000円）です。Claude Sonnet・Claude OpusなどのProモデルへの優先アクセス・利用制限の大幅緩和・Projects機能・Artifacts機能のフル活用・優先応答が含まれます。</dd>
-
-          <dt>Q3. ClaudeとChatGPT Plusはどちらがお得ですか？</dt>
-          <dd>料金はClaude Proが月額$20、ChatGPT Plusが月3,000円でほぼ同水準です。Claudeは自然な日本語・最大200,000トークンの長文処理・Artifactsによるコードプレビューが強み。ChatGPT Plusは画像生成・GPTs・豊富なプラグインが強み。文章作成・長文処理ならClaude、画像生成・多機能ならChatGPTという選び方になります。</dd>
-
-          <dt>Q4. Claude無料版の制限は何ですか？</dt>
-          <dd>無料版は直近5時間の利用量に上限があり、時間が経つと順次回復します。Projectsは5個まで、最上位モデルのOpus 5.5とClaude Codeは使えません。毎日大量に使う場合はProプランへの移行を検討しましょう。</dd>
-
-          <dt>Q5. Claude Proで使えるモデルは何ですか？</dt>
-          <dd>2026年12月時点で、Claude ProではClaude Sonnet 5.5・Claude Opus 5.5・Claude Haiku 5.5が利用できます。無料版はSonnet 5.5とHaiku 5.5のみで、Opus 5.5はProプラン以上が必要です。</dd>
-
-          <dt>Q6. Claude Teamプランとは何ですか？</dt>
-          <dd>Claude Teamは複数人でClaudeを使うチーム向けプランで、月額$25/人（年払い）です。Proの全機能に加え、チームメンバーの管理・チームデータがAIの学習に使われないプライバシー保護・チーム専用ワークスペースが利用できます。最小5名から契約可能です。</dd>
-
-          <dt>Q7. ClaudeのMaxプランとは何ですか？</dt>
-          <dd>ClaudeのMaxプランはProより大幅に利用制限を緩和したヘビーユーザー向けプランです。Max（5倍）は月$100、Max（20倍）は月$200で、それぞれProプランの5倍・20倍の利用量が利用できます。AIを1日何十回も使う超ヘビーユーザーに向いています。</dd>
-
-          <dt>Q8. ClaudeはどんなタスクでChatGPTより優れていますか？</dt>
-          <dd>Claudeが特に優れているのは長文の日本語テキスト生成・編集、長文文書の要約・分析（最大200,000トークン対応）、コードのプレビュー確認（Artifacts機能）です。ブログ記事・ビジネス文書では、敬語の統一や文体の指定をよく守る点も評価されています。</dd>
-
-          <dt>Q9. Claude Proはいつでも解約できますか？</dt>
-          <dd>はい、いつでも解約できます。解約後も請求期間が終わるまでProの機能が使えます。claude.aiの設定画面から「プランを管理」でキャンセルが可能で、違約金は一切かかりません。</dd>
-
-          <dt>Q10. ClaudeとChatGPTは両方使うべきですか？</dt>
-          <dd>用途によって両方使い分けるのが理想です。長文作成・コーディング支援・ファイル分析はClaude、画像生成・最新情報検索・GPTs活用はChatGPTというように分けると生産性が高まります。まずは両方の無料版を試して、自分に合った方に課金するのが最もリスクが少ないアプローチです。</dd>
-
-          <dt>Q11. Claude ProとAPIは別料金ですか？</dt>
-          <dd>はい、別です。Proなどのサブスクリプションはclaude.aiやアプリでClaudeと会話するためのもので、APIの利用料は含まれません。APIは開発者向けの管理画面で別途支払いを設定し、入力・出力の量に応じた従量課金になります。会話で使うだけならAPIの契約は不要です。</dd>
-
-          <dt>Q12. Claude Proは年払いと月払いのどちらがお得ですか？</dt>
-          <dd>1年間使い続けるなら、月あたりの料金が下がる年払いが割安です。ただし一括払いになるため、途中で使わなくなる可能性があるなら、まず月払いで数か月使ってから年払いに切り替えるほうが安全です。最新の価格は公式の料金ページで確認してください。</dd>
-
-          <dt>Q13. Proで上限に達したらどうすればいいですか？</dt>
-          <dd>上限は一定時間が経つとリセットされるため、急ぎでなければ待つのが基本です。話題ごとに新しいチャットを始める、何度も使う資料はProjectsにまとめるといった工夫で消費量を抑えられることもあります。それでも作業が頻繁に止まるなら、Maxプランへの切り替えを検討しましょう。</dd>
-        </dl>
-      </section>
-
-      <!-- まとめ -->
-      <section id="summary">
-        <h2>8. まとめ</h2>
-        <p>プランごとの位置づけを1行ずつ。</p>
-        <ul>
-          <li><strong>Free（無料）</strong>：Sonnet 5.5が使える。5時間ごとの利用量に上限</li>
-          <li><strong>Pro（$20/月）</strong>：個人ヘビーユーザー向け・Opus・Projects・Artifactsフル活用</li>
-          <li><strong>Max（月約1.5万〜3万円）</strong>：超ヘビーユーザー・プロ向け大容量利用</li>
-          <li><strong>Team（$25/人/月）</strong>：チーム利用・データ非学習・管理機能</li>
-          <li><strong>Enterprise（要見積もり）</strong>：大企業・高セキュリティ要件</li>
-        </ul>
-        <p>Claudeの強みは<strong>日本語の文章作成・長文文書の処理・コーディング支援</strong>。画像生成が必要ならChatGPT、それ以外ならまずClaude無料版で、上限に週2回以上当たるようになったらProへ。この順番なら無駄な課金をせずに済みます。</p>
-        <p>他のAIツールとも比較したい方は<a href="/articles/claude-review">Claudeレビュー記事</a>・<a href="/articles/chatgpt-review">ChatGPTレビュー記事</a>・<a href="/articles/gemini-review">Geminiレビュー記事</a>もあわせてご覧ください。</p>
-
-        <!-- 関連記事ボックス -->
-        <div class="related-articles" style="background:#f8f9fc;border-radius:10px;padding:20px 24px;margin:32px 0;">
-          <p style="font-weight:700;margin:0 0 12px;font-size:1em;">関連記事</p>
-          <ul style="margin:0;padding-left:1.4em;line-height:2;">
-            <li><a href="/articles/claude-review">Claude AI レビュー｜使い方・料金・機能を解説</a></li>
-            <li><a href="/articles/claude-howto">Claudeの使い方ガイド【初心者向け】</a></li>
-            <li><a href="/articles/claude-vs-chatgpt">Claude vs ChatGPT｜どちらを選ぶべきか比較</a></li>
-            <li><a href="/articles/chatgpt-review">ChatGPT レビュー｜使い方・料金・機能を解説</a></li>
-            <li><a href="/articles/chatgpt-free-limit">ChatGPT 料金プラン完全解説【2026年】</a></li>
-            <li><a href="/articles/gemini-review">Google Geminiレビュー｜無料版・Advancedを比較</a></li>
-            <li><a href="/articles/claude-free-limit">Claude無料版の制限まとめ｜Pro版との違い</a></li>
-            <li><a href="/articles/claude-message-limit">Claudeメッセージ上限リセットはいつ？5時間制の仕組み</a></li>
-            <li><a href="/articles/chatgpt-vs-gemini-vs-claude">ChatGPT・Gemini・Claude比較｜目的別おすすめ</a></li>
-            <li><a href="/articles/gemini-free-limit">Gemini無料版の制限まとめ</a></li>
-            <li><a href="/articles/irusiru-pricing">イルシル料金プラン比較｜無料と有料の違い</a></li>
-          <li><a href="/articles/perplexity-cancel">Perplexity Pro解約方法【2026年】30秒で完了する手順</a></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- 末尾CTA -->
-      <div class="cta-block">
-        <p>AIで資料作成も効率化。<strong>イルシル</strong>ならテキスト入力だけでプロ品質の日本語スライドが自動生成されます。無料トライアルを試してみましょう。</p>
-        <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" target="_blank" rel="nofollow noopener" class="cta-btn">イルシルを無料で試してみる</a>
-      </div>
-
-  <!-- MiriCanvas CTA -->
-  <div style="background:#f0f7ff;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
-    <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】MiriCanvas｜AIで資料・画像を3分で作成</p>
-    <p style="font-size:0.9em;color:#555;margin-bottom:16px;">テンプレート30,000点以上。プレゼン・SNS画像・チラシをAIが自動生成。無料で始められます。</p>
-    <a href="https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" rel="nofollow noopener" target="_blank"
-       style="display:inline-block;background:#2563eb;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">
-      今すぐ無料で試す →
-    </a>
-    <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" alt="">
-    <p style="font-size:0.8em;color:#888;margin-top:8px;">※広告を含みます</p>
-  </div>
-
-    </div><!-- /.article-body -->
-  </article>
-</main>
-
-<!-- ===== FOOTER ===== -->
-
-<footer class="site-footer">
-  <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。</div>
-  <div class="footer-nav">
-    <a href="/">ホーム</a>
-    <a href="claude-review">Claudeレビュー</a>
-    <a href="chatgpt-review">ChatGPTレビュー</a>
-    <a href="/privacy-policy">プライバシーポリシー</a>
-  </div>
-  <p>&copy; 2026 AI navi</p>
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/free-ai-tools">無料AIツール</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
 </footer>
 
 <script src="../banner.js"></script>

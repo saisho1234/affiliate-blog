@@ -1,704 +1,195 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Claudeの上限リセットはいつ？5時間制の仕組みと対処法【2026年】 | AI navi</title>
-  <meta name="description" content="Claudeの使用上限は深夜0時の一括リセットではなく、5時間のスライディングウィンドウ制で順次回復します。プラン別の制限比較、残り時間の確認方法、上限に達した時の対処法5つ、エラー一覧を解説。">
-  <meta name="keywords" content="Claude メッセージ上限, Claude 上限 リセット いつ, Claude 制限 解除, Claude メッセージ制限, Claude Pro 上限, Claude 5時間">
-  <meta property="og:title" content="Claudeの上限リセットはいつ？5時間制の仕組みと対処法【2026年】">
-  <meta property="og:url" content="https://ai-navi.app/articles/claude-message-limit">
-  <meta property="og:image" content="https://ai-navi.app/images/og/claude-message-limit.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="AI navi">
-  <meta property="og:description" content="Claudeの使用上限は深夜0時の一括リセットではなく、5時間のスライディングウィンドウ制で順次回復します。プラン別の制限比較、残り時間の確認方法、上限に達した時の対処法5つ、エラー一覧を解説。">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://ai-navi.app/images/og/claude-message-limit.png">
-  <link rel="canonical" href="https://ai-navi.app/articles/claude-message-limit">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../style.css?v=2026122701">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Claudeの上限リセットはいつ？5時間制と週の上限【2026年】 | AI navi</title>
+ <meta name="description" content="Claudeの上限は、最初のメッセージを送ってから5時間後に全量リセットされます。週の上限が戻る日時、残りの確認方法、待てないときの対処法を、2026年12月の公式ヘルプをもとにまとめました。">
+ <meta property="og:title" content="Claudeの上限リセットはいつ？5時間制と週の上限【2026年】">
+ <meta property="og:description" content="Claudeの上限は、最初のメッセージを送ってから5時間後に全量リセットされます。週の上限が戻る日時、残りの確認方法、待てないときの対処法を、2026年12月の公式ヘルプをもとにまとめました。">
+ <meta property="og:url" content="https://ai-navi.app/articles/claude-message-limit">
+ <meta property="og:image" content="https://ai-navi.app/images/og/claude-message-limit.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Claudeの上限リセットはいつ？5時間制と週の上限【2026年】">
+ <meta name="twitter:image" content="https://ai-navi.app/images/og/claude-message-limit.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/claude-message-limit">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css?v=2026122701">
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Claudeの上限リセットはいつ？5時間制の仕組みと対処法【2026年】",
-    "image": "https://ai-navi.app/images/og/claude-message-limit.png",
-    "datePublished": "2026-08-15",
-    "dateModified": "2026-11-30",
-    "author": {
-      "@type": "Person",
-      "name": "小田 健真",
-      "url": "https://ai-navi.app/about"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "AI navi",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://ai-navi.app/og-image.png"
-      }
-    }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai-navi.app/"},
-      {"@type": "ListItem", "position": 2, "name": "AIツール比較", "item": "https://ai-navi.app/"},
-      {"@type": "ListItem", "position": 3, "name": "Claudeのメッセージ上限とリセット時間", "item": "https://ai-navi.app/articles/claude-message-limit"}
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claudeのメッセージ上限はいつリセットされますか？","acceptedAnswer":{"@type":"Answer","text":"Claudeのメッセージ上限は「5時間のスライディングウィンドウ制」でリセットされます。最初のメッセージを送った時点から5時間後に上限が回復し始めます。深夜0時など固定時刻でのリセットではなく、ユーザーごとに異なるタイミングでリセットされます。"}},
-    {"@type":"Question","name":"Claudeの無料版は1日何回まで使えますか？","acceptedAnswer":{"@type":"Answer","text":"Claudeの無料版には「1日○回」という固定の回数制限は公表されていません。5時間のスライディングウィンドウ内でのトークン消費量に基づいて制限されるため、短いメッセージなら多く送れ、長いメッセージや長い会話では少なくなります。"}},
-    {"@type":"Question","name":"Claude Proにすれば上限はなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"完全に無制限にはなりませんが、無料版の約5倍の容量が利用できます。2026年5月に上限が約2倍に引き上げられており、通常の業務利用であれば上限に達することは少なくなりました。さらに上限を増やしたい場合はMax（$100/月 or $200/月）プランがあります。"}},
-    {"@type":"Question","name":"「You've hit your limit」と表示されたらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"エラーメッセージに表示された時刻まで待つのが基本です。すぐに使いたい場合は、ChatGPTやGeminiなど他のAIに一時的に切り替えるか、Claude Proへのアップグレードを検討してください。詳しくは本記事の「対処法5つ」をご覧ください。"}},
-    {"@type":"Question","name":"Claudeの上限に達しやすい使い方はありますか？","acceptedAnswer":{"@type":"Answer","text":"長い会話を1つのスレッドで続ける使い方は上限に達しやすくなります。Claudeは毎回会話全体を読み直すため、会話が長くなるほど1メッセージあたりのトークン消費が増えます。こまめに新しい会話を始めることで消費を大幅に抑えられます。"}},
-    {"@type":"Question","name":"Claudeのスライディングウィンドウとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"スライディングウィンドウとは、過去5時間以内に使ったトークン量で利用制限を管理する仕組みです。5時間前に使ったトークンは順次「期限切れ」となり、その分だけ新たに使えるようになります。一括リセットではなく、連続的に回復していくのが特徴です。"}},
-    {"@type":"Question","name":"Claude ProとMaxの違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Proは月額$20で無料版の約5倍の容量です。上位にはMax（月約1.5万〜3万円）があり、月$100プランでProの5倍、月$200プランで20倍の容量が利用できます。長時間のコーディングや大量のドキュメント処理など、Pro上限に頻繁に達する方向けのプランです。"}},
-    {"@type":"Question","name":"Claudeの残り使用量を確認する方法はありますか？","acceptedAnswer":{"@type":"Answer","text":"Claude.aiの「設定（Settings）」→「使用量（Usage）」画面で現在の使用状況と次のリセット時刻を確認できます。上限に達した際のエラーメッセージにも、再開可能な時刻が表示されます。"}},
-    {"@type":"Question","name":"Claudeの上限はメッセージ数で決まりますか？トークン数ですか？","acceptedAnswer":{"@type":"Answer","text":"トークン数で管理されています。送受信するメッセージの文字量（トークン数）が計算され、5時間ウィンドウ内の累積トークン消費量が上限に達すると制限がかかります。短いメッセージなら多く送れますが、長い会話では少ないメッセージ数で上限に達します。"}},
-    {"@type":"Question","name":"Claude無料版でも十分に使えますか？","acceptedAnswer":{"@type":"Answer","text":"軽い質問や短い会話であれば無料版でも十分です。ただし、長文の作成・コード生成・長い会話を頻繁に行う場合はすぐに上限に達します。日常的にClaudeを活用するなら、Pro（$20/月）へのアップグレードが現実的な選択肢です。"}}]}
-  </script>
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Claudeの上限リセットはいつ？5時間制と週の上限【2026年】",
+ "image": "https://ai-navi.app/images/og/claude-message-limit.png",
+ "datePublished": "2026-08-15",
+ "dateModified": "2026-12-31",
+ "author": {
+  "@type": "Person",
+  "name": "小田 健真",
+  "url": "https://ai-navi.app/about"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AI navi",
+  "url": "https://ai-navi.app"
+ }
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"無料AIツール","item":"https://ai-navi.app/articles/free-ai-tools"},{"@type":"ListItem","position":3,"name":"Claudeの上限リセット","item":"https://ai-navi.app/articles/claude-message-limit"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claudeの上限は深夜0時に戻りますか？","acceptedAnswer":{"@type":"Answer","text":"戻りません。最初のメッセージを送ってから5時間後です。22時に使い始めたら、翌日の3時に戻ります。"}},{"@type":"Question","name":"5時間待っても使えないのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"週の上限に当たっている可能性があります。設定の「使用量」で、週の上限が戻る日時を確かめてください。"}},{"@type":"Question","name":"無料版は1日に何回使えますか？","acceptedAnswer":{"@type":"Answer","text":"回数は公表されていません。文章の長さ、添付ファイル、混み具合で変わります。"}},{"@type":"Question","name":"有料にすれば上限はなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"なくなりません。Ultraでも週の上限があります。5時間の上限がないのは、認証済みのUltraだけです。"}}]}
+</script>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
 </head>
 <body>
 
 <header>
-  <nav>
-    <a class="logo" href="/">AI <span>navi</span></a>
-    <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
-      <span></span><span></span><span></span>
-    </button>
-    <ul>
-      <li><a href="/#ranking">ランキング</a></li>
-      <li><a href="/#compare">比較表</a></li>
-      <li><a href="claude-review">Claude</a></li>
-      <li><a href="chatgpt-review">ChatGPT</a></li>
-      <li><a href="../diagnosis">AI診断</a></li>
-    </ul>
-  </nav>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="/articles/chatgpt-review">ChatGPT</a></li>
+ <li><a href="/articles/claude-review">Claude</a></li>
+ <li><a href="../diagnosis"> AI診断</a></li>
+ </ul>
+ </nav>
 </header>
 
 <div class="breadcrumb">
-  <a href="/">ホーム</a> &gt; <a href="claude-review">Claudeレビュー</a> &gt; メッセージ上限とリセット時間
+ <a href="/">ホーム</a> &gt; <a href="/articles/free-ai-tools">無料AIツール</a> &gt; Claudeの上限リセット
 </div>
 
 <div class="article-wrap">
-  <div class="article-header">
-    <p style="font-size:0.8em;color:#6b7280;margin:0 0 8px;">※この記事には広告（アフィリエイトリンク）が含まれます</p>
-<h1>【2026年】Claudeのメッセージ上限はいつリセットされる？制限の仕組みと対処法を解説</h1>
-    <div class="article-meta">
-      <span>2026年8月15日</span>
-      <span>最終更新: 2026年11月30日</span>
-      <span>約7,000字</span>
-    </div>
-  </div>
-  <div class="author-box">
-    <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
-    <div class="author-info">
-      <div class="author-name">小田 健真</div>
-      <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
-    </div>
-  </div>
-  <div class="article-hero-img">
-    <img width="640" height="380" src="../images/photos/laptop-work.jpg" alt="Claudeのメッセージ上限について調べるイメージ" loading="lazy" style="width:100%;height:240px;object-fit:cover;border-radius:10px;margin:16px 0;">
-  </div>
+ <div class="article-header">
+ <h1>Claudeの上限リセットはいつ？5時間制と週の上限【2026年】</h1>
+ <div class="article-meta">
+ <span>最終更新：2026年12月31日</span>
+ <span>約1,500字</span>
+ </div>
+ </div>
+ <div class="author-box">
+ <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
+ <div class="author-info">
+ <div class="author-name">小田 健真</div>
+ <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+ </div>
+ </div>
 
-  <div class="summary-box" style="background:#fff3e0;border-left:4px solid #e65100;">
-    <h2 style="margin-top:0;font-size:1.1em;">【結論】Claudeの上限リセットは「5時間のスライディングウィンドウ制」</h2>
-    <ol>
-      <li><strong>リセット時間は固定ではない</strong>：深夜0時ではなく、最初のメッセージから5時間後に上限が回復する</li>
-      <li><strong>一括リセットではなく連続回復</strong>：5時間前に使ったトークンから順次利用可能になる</li>
-      <li><strong>残り時間はSettings > Usageで確認可能</strong>：エラーメッセージにも再開時刻が表示される</li>
-    </ol>
-    <p style="margin-bottom:0;font-size:0.9em;color:#666;">「待つしかない」と思われがちですが、会話の分け方を変えるだけで止まる頻度はかなり変わります。以下、仕組み→プラン比較→対処法の順に見ていきます。</p>
-  </div>
+ <div class="summary-box">
+ <h3>先に結論</h3>
+ <ul>
+ <li><strong>最初のメッセージから5時間後に、全部まとめて回復</strong>する。深夜0時ではない</li>
+ <li>週の上限は別にあり、<strong>アカウントごとに決まった曜日と時刻</strong>に戻る</li>
+ <li>残りと再開時刻は「設定」→「使用量」で見られる</li>
+ </ul>
+ </div>
 
-  <div class="summary-box">
-    <h3>この記事でわかること</h3>
-    <ul>
-      <li>Claudeのメッセージ上限がリセットされる正確なタイミングと仕組み</li>
-      <li>スライディングウィンドウ制とは何か（図解あり）</li>
-      <li>無料版・Pro・Max・Team・Enterpriseのプラン別制限比較</li>
-      <li>上限に達した時の具体的な対処法5つ</li>
-      <li>よくあるエラーメッセージ一覧と意味</li>
-      <li>上限に達しにくくする使い方のコツ</li>
-    </ul>
-  </div>
 
-  <div class="article-toc">
-    <h2>目次</h2>
-    <ol>
-      <li><a href="#conclusion">Claudeのメッセージ上限リセットはいつ？【結論】</a></li>
-      <li><a href="#sliding-window">スライディングウィンドウ制とは？仕組みを図解</a></li>
-      <li><a href="#token-system">メッセージ数ではなくトークン数で管理されている</a></li>
-      <li><a href="#plan-comparison">無料版・Pro・Maxの制限比較表</a></li>
-      <li><a href="#error-messages">よくあるエラーメッセージ一覧と意味</a></li>
-      <li><a href="#solutions">上限に達した時の対処法5つ</a></li>
-      <li><a href="#tips">上限に達しにくくする使い方のコツ</a></li>
-      <li><a href="#should-upgrade">あなたはProにすべき？【かんたん診断】</a></li>
-      <li><a href="#faq">よくある質問（FAQ）10問</a></li>
-      <li><a href="#related">関連記事</a></li>
-    </ol>
-  </div>
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#reset">5時間の上限が戻る時刻</a></li>
+ <li><a href="#week">週の上限はいつ戻る？</a></li>
+ <li><a href="#check">残りの量と再開時刻の確認方法</a></li>
+ <li><a href="#plan">プランごとの違い</a></li>
+ <li><a href="#now">上限に当たったときの対処法</a></li>
+ <li><a href="#save">上限に当たりにくくする使い方</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
 
-  <div class="article-body">
+ <h2 id="reset">5時間の上限が戻る時刻</h2>
+<p>Claudeの5時間は、最初のメッセージを送ったときに始まります。5時間たつと、使った量に関係なく全部元に戻ります。</p>
+<table>
+<tr><th>最初に送った時刻</th><th>リセットされる時刻</th></tr>
+<tr><td>9:00</td><td>14:00</td></tr>
+<tr><td>13:30</td><td>18:30</td></tr>
+<tr><td>22:00</td><td>翌日3:00</td></tr>
+</table>
+<p>9時に始めて11時に上限に当たったら、待つのは14時までの3時間です。11時から5時間ではありません。少しずつ回復する仕組みでもないので、途中で何度も送り直しても早くはなりません。</p>
+ <p style="font-size:0.88em;color:#64748b;">出典：<a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" target="_blank" rel="nofollow noopener">Claudeヘルプ「利用上限の仕組み」</a>（2026年12月31日確認）</p>
 
-    <h2 id="conclusion">Claudeのメッセージ上限リセットはいつ？【結論】</h2>
+ <h2 id="week">週の上限はいつ戻る？</h2>
+<p>有料プランには、5時間とは別に1週間の上限があります。戻る曜日と時刻はアカウントごとに決まっていて、契約した日や使い始めた日を変えても動きません。無料版にも週の上限があります。</p>
+<p>5時間待っても使えないときは、週の上限に当たっている可能性があります。設定の「使用量」で、どちらが上限になっているか確かめてください。</p>
 
-    <div style="border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;margin:24px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);">
-      <div style="background:#f8fafc;padding:10px 16px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #e2e8f0;">
-        <div style="display:flex;gap:5px;"><div style="width:12px;height:12px;border-radius:50%;background:#ff5f57;"></div><div style="width:12px;height:12px;border-radius:50%;background:#febc2e;"></div><div style="width:12px;height:12px;border-radius:50%;background:#28c840;"></div></div>
-        <div style="background:#fff;border-radius:4px;padding:3px 10px;font-size:0.75em;color:#94a3b8;flex:1;border:1px solid #e2e8f0;"><a href="https://claude.ai/" rel="nofollow noopener" target="_blank" style="color:#64748b;text-decoration:none;">claude.ai</a></div>
-      </div>
-      <div style="background:#fff;padding:24px;">
-        <a href="https://claude.ai/" rel="nofollow noopener" target="_blank" style="display:flex;align-items:center;gap:16px;margin-bottom:16px;color:inherit;text-decoration:none;">
-          <div style="width:56px;height:56px;background:#d97706;border-radius:12px;display:flex;align-items:center;justify-content:center;">
-            <span style="color:#fff;font-size:1.5em;font-weight:800;">C</span>
-          </div>
-          <div><div style="font-size:1.2em;font-weight:700;color:#1d4ed8;text-decoration:underline;">Claude メッセージ制限</div><div style="font-size:0.85em;color:#64748b;">5時間スライディングウィンドウ制</div></div>
-        </a>
-        <div style="background:#f8fafc;border-radius:8px;padding:12px 16px;font-size:0.9em;line-height:1.8;">✓ リセットは固定時刻ではなく最初のメッセージから5時間後<br>✓ 一括リセットではなく古いトークンから順次回復<br>✓ Settings &gt; Usageで残量・再開時刻を確認可能</div>
-      </div>
-    </div>
+ <h2 id="check">残りの量と再開時刻の確認方法</h2>
+<ol>
+ <li>Claudeにログインし、左下の自分の名前を押す</li>
+ <li>「設定」（Settings）を開く</li>
+ <li>「使用量」（Usage）で、いまの5時間分と1週間分の残りを見る</li>
+ </ol>
+<p>ブラウザのClaude、パソコンのアプリ、Claude Codeは、同じ上限を分け合っています。Claude Codeで多く使った日は、チャットも早く止まります。</p>
 
-    <p><strong>Claudeのメッセージ上限は「5時間のスライディングウィンドウ制」でリセット</strong>されます。日付が変わっても回復しないのはこのためです。</p>
+ <h2 id="plan">プランごとの違い</h2>
+<table>
+<tr><th>プラン</th><th>月額（税別）</th><th>5時間の上限</th><th>週の上限</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>あり（量は非公表）</td><td>あり（量は非公表）</td></tr>
+<tr><td>Pro</td><td>20ドル</td><td>基準</td><td>基準</td></tr>
+<tr><td>Max</td><td>100ドル</td><td>Proの5倍</td><td>Proの5倍</td></tr>
+<tr><td>Ultra</td><td>200ドル</td><td>なし</td><td>Proの10倍</td></tr>
+</table>
+ <p style="font-size:0.88em;color:#64748b;">出典：<a href="https://claude.com/pricing" target="_blank" rel="nofollow noopener">Claude公式の料金ページ</a>、<a href="https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan" target="_blank" rel="nofollow noopener">Claudeヘルプ「Ultraプラン」</a>（2026年12月31日確認）</p>
+<p>Ultraは、以前「Max 20x」と呼ばれていたプランです。5時間の上限がなくなるのは、認証済みのアカウントに限られます。料金の比べ方は<a href="/articles/claude-pricing">Claudeの料金プラン比較</a>で説明しています。</p>
 
-    <p>これは「深夜0時にリセット」「毎日決まった時間にリセット」といった固定時刻方式ではありません。<strong>あなたが最初のメッセージを送った時点から5時間後</strong>に、利用枠が回復し始める仕組みです。</p>
+ <h2 id="now">上限に当たったときの対処法</h2>
+<ol>
+ <li><strong>再開時刻まで待つ：</strong>画面に出る時刻を見て、別の作業を先に進める</li>
+ <li><strong>別のAIでつなぐ：</strong>登録せずに使えるものは<a href="/articles/ai-no-login">登録なしで使えるAI</a>にまとめています</li>
+ <li><strong>追加の利用枠を買う：</strong>有料プランなら、使った分だけ払う「Usage credits」をオンにして続けられる</li>
+ <li><strong>上のプランに変える：</strong>変更すると、新しい上限がすぐ使える</li>
+ </ol>
+<p>月に1、2回止まる程度なら、待つか別のAIでつなぐほうが安く済みます。</p>
 
-    <div class="summary-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;">
-      <h3 style="margin-top:0;">リセット時間の具体例</h3>
-      <ul>
-        <li>午前9時47分に最初のメッセージを送信 → <strong>午後2時47分</strong>から上限が回復し始める</li>
-        <li>午後3時に最初のメッセージを送信 → <strong>午後8時</strong>から上限が回復し始める</li>
-        <li>深夜1時に最初のメッセージを送信 → <strong>午前6時</strong>から上限が回復し始める</li>
-      </ul>
-    </div>
+ <h2 id="save">上限に当たりにくくする使い方</h2>
+<ul>
+ <li>話題が変わったら新しいチャットを始める。会話が長いほど、1回に使う量が増える</li>
+ <li>質問は小分けにせず、条件をまとめて1回で送る</li>
+ <li>何度も使う資料は、毎回貼り付けずにProjectsへ入れる</li>
+ <li>軽い質問は、Opusより消費の少ないSonnetやHaikuで済ませる</li>
+ <li>使っていない外部ツールの連携はオフにする</li>
+ </ul>
+<p>送る前に指示をまとめておくと、やり直しが減ります。</p>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:0.92em;">次の議事録から、決定事項、担当者、期限を表にしてください。
+不明な項目は「不明」と書いてください。
+表のあとに、確認が必要な点を3つまで挙げてください。</pre>
 
-    <p>重要なのは、リセットは<strong>「一括リセット」ではなく「連続的な回復」</strong>だということです。5時間前に使ったトークンから順番に「期限切れ」となり、その分だけ新しくメッセージを送れるようになります。朝9時に重い作業をまとめて済ませると、昼過ぎまで軽い質問しかできないという状態になりやすいわけです。</p>
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-item"><div class="faq-q">Q. Claudeの上限は深夜0時に戻りますか？</div><div class="faq-a">戻りません。最初のメッセージを送ってから5時間後です。22時に使い始めたら、翌日の3時に戻ります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 5時間待っても使えないのはなぜですか？</div><div class="faq-a">週の上限に当たっている可能性があります。設定の「使用量」で、週の上限が戻る日時を確かめてください。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 無料版は1日に何回使えますか？</div><div class="faq-a">回数は公表されていません。文章の長さ、添付ファイル、混み具合で変わります。</div></div>
+ <div class="faq-item"><div class="faq-q">Q. 有料にすれば上限はなくなりますか？</div><div class="faq-a">なくなりません。Ultraでも週の上限があります。5時間の上限がないのは、認証済みのUltraだけです。</div></div>
 
-    <p>なお、2026年5月にAnthropicはClaudeの5時間あたりの利用上限を<strong>約2倍に引き上げ</strong>ました。以前より制限に達しにくくなりましたが、長時間の連続利用やコード生成などトークン消費が多い用途では今でも上限に達することがあります。</p>
+ <div class="related-articles" style="margin: 40px 0; padding: 24px; background: #f8f9ff; border-radius: 12px;">
+ <h3 style="margin-bottom: 16px; font-size: 1.1rem;">関連記事</h3>
+ <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+ <li><a href="claude-pricing">Claudeの料金プラン比較</a></li>
+ <li><a href="claude-free-limit">Claude無料版の制限</a></li>
+ <li><a href="chatgpt-free-limit">ChatGPT無料版の制限</a></li>
+ <li><a href="ai-no-login">登録なし・ログイン不要で使えるAI 8選</a></li>
+ </ul>
+ </div>
 
-    <h2 id="sliding-window">スライディングウィンドウ制とは？仕組みを図解</h2>
-    <p>「1日○回まで」「月○回まで」という固定リセットとは考え方が違うので、まず流れを時系列で追ってみます。</p>
-
-    <div class="flow-chart" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin: 24px 0; text-align: center;">
-      <h3>スライディングウィンドウの仕組み</h3>
-      <div style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
-        <div style="background: #3b82f6; color: white; padding: 12px 24px; border-radius: 8px; font-weight: bold;">09:00 メッセージ送信（ウィンドウ開始）</div>
-        <div style="font-size: 24px;">↓</div>
-        <div style="background: #fef3c7; padding: 12px 24px; border-radius: 8px; border: 1px solid #f59e0b;">09:00〜14:00 の間に使ったトークンが上限にカウント</div>
-        <div style="font-size: 24px;">↓</div>
-        <div style="display: flex; gap: 40px; margin: 8px 0;">
-          <div style="text-align: center;">
-            <div style="color: #22c55e; font-weight: bold;">14:00以降</div>
-            <div>↓</div>
-            <div style="background: #dcfce7; padding: 8px 16px; border-radius: 8px;">09:00に使った分が回復</div>
-          </div>
-          <div style="text-align: center;">
-            <div style="color: #3b82f6; font-weight: bold;">14:30以降</div>
-            <div>↓</div>
-            <div style="background: #dbeafe; padding: 8px 16px; border-radius: 8px;">09:30に使った分が回復</div>
-          </div>
-          <div style="text-align: center;">
-            <div style="color: #8b5cf6; font-weight: bold;">15:00以降</div>
-            <div>↓</div>
-            <div style="background: #ede9fe; padding: 8px 16px; border-radius: 8px;">10:00に使った分が回復</div>
-          </div>
-        </div>
-        <div style="font-size: 24px;">↓</div>
-        <div style="background: #22c55e; color: white; padding: 12px 24px; border-radius: 8px; font-weight: bold;">連続的にトークンが回復し、再び使えるようになる</div>
-      </div>
-    </div>
-
-    <h3>固定リセット方式との違い</h3>
-    <div class="table-wrapper">
-      <table class="comparison-table">
-        <thead>
-          <tr>
-            <th>項目</th>
-            <th>固定リセット方式（例：ChatGPT旧方式）</th>
-            <th>スライディングウィンドウ方式（Claude）</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>リセット時刻</td>
-            <td>毎日0時など固定</td>
-            <td>最初のメッセージから5時間後</td>
-          </tr>
-          <tr>
-            <td>回復の仕方</td>
-            <td>一括で全量回復</td>
-            <td>5時間前の使用分から順次回復</td>
-          </tr>
-          <tr>
-            <td>最適な使い方</td>
-            <td>リセット直後にまとめて使う</td>
-            <td>時間を分散して使う</td>
-          </tr>
-          <tr>
-            <td>ユーザー間の公平性</td>
-            <td>低い（深夜0時前後に偏る）</td>
-            <td>高い（個人ごとに異なるタイミング）</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>この仕組みにより、Claudeでは「午前中に使い切ったら夕方には回復している」という使い方が可能です。逆に、1時間で一気に使い切ると、その後5時間近くほとんど送れなくなります。締め切りのある作業は、午前と午後に分けて頼むのが安全です。</p>
-
-    <h2 id="token-system">メッセージ数ではなくトークン数で管理されている</h2>
-    <p>もう一つ押さえておきたいのが、<strong>上限は「メッセージの回数」ではなく「トークンの消費量」で管理されている</strong>点。同じ10回でも、中身次第で減り方がまるで違います。</p>
-
-    <h3>トークンとは？</h3>
-    <p>トークンとは、AIが文章を処理する際の最小単位です。英語では1単語が約1〜2トークン、日本語では1文字が約1〜3トークンに相当します。Claudeはメッセージを送受信するたびにトークンを消費し、5時間ウィンドウ内の累積トークン量が上限に達すると制限がかかります。</p>
-
-    <h3>なぜ「○回まで」と明示されていないのか</h3>
-    <p>トークン制のため、1回あたりのメッセージの長さによって送れる回数が大きく変わります。</p>
-
-    <div class="table-wrapper">
-      <table class="comparison-table">
-        <thead>
-          <tr>
-            <th>使い方</th>
-            <th>1メッセージの目安トークン数</th>
-            <th>送れる回数の目安</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>短い質問（「東京の天気は？」など）</td>
-            <td>数十〜数百トークン</td>
-            <td>多い（数十回以上）</td>
-          </tr>
-          <tr>
-            <td>一般的な相談・文章添削</td>
-            <td>数百〜数千トークン</td>
-            <td>中程度（10〜30回程度）</td>
-          </tr>
-          <tr>
-            <td>長文コード生成・論文分析</td>
-            <td>数千〜数万トークン</td>
-            <td>少ない（数回〜10回程度）</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>注意すべきは、<strong>会話が長くなるほど1メッセージあたりの消費トークンが増える</strong>点です。Claudeは毎回会話の全履歴を読み直すため、20往復目のメッセージは1往復目の何倍ものトークンを消費します。添付したPDFも毎回読み直しの対象になるため、「長いPDF＋長い会話」が一番枠を減らす組み合わせです。</p>
-
-    <!-- AdSense広告 -->
-    <div style="margin:32px 0;text-align:center;">
-    </div>
-
-    <h2 id="plan-comparison">無料版・Pro・Maxの制限比較表</h2>
-    <p>2026年11月時点のプラン別の容量です。どのプランも5時間ウィンドウ方式は同じで、違うのは「1ウィンドウで使える量」です。</p>
-
-    <div class="compare-table-wrap">
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th>プラン</th>
-            <th>月額料金</th>
-            <th>メッセージ容量</th>
-            <th>利用可能モデル</th>
-            <th>リセット方式</th>
-            <th>おすすめ用途</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Free（無料）</strong></td>
-            <td>$0</td>
-            <td>基準量</td>
-            <td>Sonnet（高性能モデルは制限あり）</td>
-            <td>5時間スライディングウィンドウ</td>
-            <td>お試し・軽い質問</td>
-          </tr>
-          <tr>
-            <td><strong>Pro</strong></td>
-            <td>$20/月</td>
-            <td>無料版の約5倍</td>
-            <td>全モデル（Opus含む）</td>
-            <td>5時間スライディングウィンドウ</td>
-            <td>日常的な業務利用</td>
-          </tr>
-          <tr>
-            <td><strong>Max 5x</strong></td>
-            <td>$100/月</td>
-            <td>Proの5倍</td>
-            <td>全モデル（Opus含む）</td>
-            <td>5時間スライディングウィンドウ</td>
-            <td>ヘビーユーザー・開発者</td>
-          </tr>
-          <tr>
-            <td><strong>Max 20x</strong></td>
-            <td>$200/月</td>
-            <td>Proの20倍</td>
-            <td>全モデル（Opus含む）</td>
-            <td>5時間スライディングウィンドウ</td>
-            <td>プロ開発者・企業</td>
-          </tr>
-          <tr>
-            <td><strong>Team</strong></td>
-            <td>$25/ユーザー/月〜</td>
-            <td>Proと同等以上</td>
-            <td>全モデル</td>
-            <td>5時間スライディングウィンドウ</td>
-            <td>チーム・小規模企業</td>
-          </tr>
-          <tr>
-            <td><strong>Enterprise</strong></td>
-            <td>要問合せ</td>
-            <td>カスタム</td>
-            <td>全モデル</td>
-            <td>カスタム</td>
-            <td>大企業・セキュリティ重視</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>※ 上記は2026年11月時点の情報です。最新の料金・制限は必ず<a href="https://claude.ai/settings" target="_blank" rel="noopener">Claude公式サイト</a>でご確認ください。</p>
-
-    <h3>どのプランを選ぶか</h3>
-    <ul>
-      <li><strong>Free</strong>：Claudeを試してみたい方、週に数回の軽い質問程度の方</li>
-      <li><strong>Pro（$20/月）</strong>：毎日Claudeを使う方に最もコスパが良い。Opusモデルも使える</li>
-      <li><strong>Max 5x（$100/月）</strong>：Pro上限に頻繁に達する開発者やライターに。Proの5倍の容量</li>
-      <li><strong>Max 20x（$200/月）</strong>：Claude Codeでの長時間コーディングや、大量ドキュメント処理向け</li>
-    </ul>
-
-    <div class="summary-box">
-      <h3>多くのユーザーにとってのベストプラン</h3>
-      <p><strong>Pro（$20/月 = 約3,000円）が最もバランスが良い</strong>選択肢です。無料版の約5倍の容量があり、メール・資料作成程度の業務利用ならまず止まりません。Maxが必要になるのは、Claude Codeで数時間続けてコーディングするような使い方をする人。Proで2週間使い、週に何度も止まるようならMax 5xを検討、という順番で十分です。</p>
-    </div>
-
-    <h2 id="error-messages">よくあるエラーメッセージ一覧と意味</h2>
-    <p>表示される英語メッセージによって、待つべきか、すぐ再送してよいかが変わります。</p>
-
-    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:20px;margin:20px 0;text-align:center;">
-      <div style="font-size:2em;margin-bottom:8px;">&#x26A0;&#xFE0F;</div>
-      <p style="font-size:1.1em;font-weight:bold;margin:0 0 8px;">You've hit your limit for Claude messages.</p>
-      <p style="font-size:0.9em;color:#666;margin:0;">Please wait before trying again, or upgrade to Pro.</p>
-    </div>
-
-    <div class="table-wrapper">
-      <table class="comparison-table">
-        <thead>
-          <tr>
-            <th>エラーメッセージ</th>
-            <th>意味</th>
-            <th>対処法</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>"You've hit your limit for Claude messages."</strong></td>
-            <td>5時間ウィンドウ内の上限に到達</td>
-            <td>表示された時刻まで待つ or Pro/Maxにアップグレード</td>
-          </tr>
-          <tr>
-            <td><strong>"You can continue at [時刻]"</strong></td>
-            <td>上限到達＋再開可能時刻の通知</td>
-            <td>指定時刻まで待てばメッセージ送信が再開できる</td>
-          </tr>
-          <tr>
-            <td><strong>"Claude is at capacity right now"</strong></td>
-            <td>サーバー側の混雑（個人の上限ではない）</td>
-            <td>数分待ってからリトライ。Proユーザーは優先アクセスあり</td>
-          </tr>
-          <tr>
-            <td><strong>"Rate limit exceeded"</strong></td>
-            <td>API利用時のレート制限</td>
-            <td>APIの場合はリトライ間隔を空ける。exponential backoffを実装</td>
-          </tr>
-          <tr>
-            <td><strong>"Usage limit reached for this billing period"</strong></td>
-            <td>API従量課金の月間上限に到達</td>
-            <td>Anthropicダッシュボードで上限を引き上げる</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>最も多いのは「You've hit your limit」メッセージです。これが表示された場合、<strong>エラーメッセージに記載されている時刻まで待つのが最も確実</strong>です。なお「Claude is at capacity」はサーバー側の問題であり、個人の利用制限とは異なります。数分待てば解消されることがほとんどです。</p>
-
-    <!-- AdSense広告 -->
-    <div style="margin:32px 0;text-align:center;">
-    </div>
-
-    <h2 id="solutions">上限に達した時の対処法5つ</h2>
-    <p>上限に達したときの選択肢を、お金がかからない順に並べました。</p>
-
-    <h3>対処法1：エラーメッセージの時刻まで待つ（最もシンプル）</h3>
-    <p>上限に達した際のエラーメッセージには「You can continue at 15:00」のように再開可能時刻が表示されます。この時刻まで待てばメッセージの送信が再開できます。待っている間に、次に聞きたいことを1つのメッセージにまとめておくと、再開後の枠を節約できます。</p>
-    <p>なお、スライディングウィンドウ制のため、<strong>表示された時刻よりも前に部分的に回復し始める</strong>ケースもあります。少し前に試してみるのも一つの手です。</p>
-
-    <h3>対処法2：新しい会話を始める</h3>
-    <p>Claudeは会話が長くなるほど1メッセージあたりのトークン消費が増えます。長い会話スレッドの途中で上限に達したときは、<strong>新しい会話を開始して必要な情報だけを伝える</strong>と、同じ質問をより少ないトークンで送れます。前の会話の最後に「ここまでの決定事項を箇条書きで」と頼み、その要約だけを新しい会話に貼れば話の流れも保てます。</p>
-
-    <h3>対処法3：他のAIサービスに一時的に切り替える</h3>
-    <p>Claudeの上限待ちの間、以下のAIサービスを代替として活用できます。</p>
-    <div class="table-wrapper">
-      <table class="comparison-table">
-        <thead>
-          <tr>
-            <th>サービス</th>
-            <th>無料利用</th>
-            <th>得意分野</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong><a href="chatgpt-review">ChatGPT</a></strong></td>
-            <td>無料版あり</td>
-            <td>汎用的な質問・文章作成・コード生成</td>
-          </tr>
-          <tr>
-            <td><strong><a href="../articles/gemini-review">Gemini</a></strong></td>
-            <td>無料版あり</td>
-            <td>Google連携・リアルタイム情報</td>
-          </tr>
-          <tr>
-            <td><strong><a href="../articles/copilot-review">Copilot</a></strong></td>
-            <td>無料</td>
-            <td>検索連動・文章要約</td>
-          </tr>
-          <tr>
-            <td><strong><a href="../articles/perplexity-review">Perplexity</a></strong></td>
-            <td>無料版あり</td>
-            <td>リサーチ・情報検索</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>文章の続きを頼むなら、Claudeでの途中までの出力をそのまま貼って「この続きを同じ文体で」と指示すれば引き継げます。各サービスの詳しい比較は「<a href="free-ai-tools">無料AIツールおすすめ20選</a>」をご覧ください。</p>
-
-    <h3>対処法4：Claude Proにアップグレードする（根本的解決）</h3>
-    <p>頻繁に上限に達するなら、<strong>Pro（$20/月 = 約3,000円）へのアップグレードが最もコスパの良い解決策</strong>です。無料版の約5倍の容量が使え、最上位モデルのOpusも利用できます。月単位で解約できるので、忙しい月だけ契約する使い方も可能です。</p>
-    <div class="cta-box" style="text-align:center;margin:24px 0;padding:20px;background:#f3f0ff;border-radius:8px;">
-      <a href="https://claude.ai/upgrade" target="_blank" rel="nofollow noopener" class="btn btn-primary btn-pulse">Claude Proにアップグレードする &rarr;</a>
-      <div style="font-size:0.8em;color:#666;margin-top:8px;">※ claude.ai公式ページへのリンクです</div>
-    </div>
-
-    <h3>対処法5：使い方を見直してトークン消費を抑える</h3>
-    <p>次のセクションで詳しく解説しますが、会話の仕方を工夫するだけで同じ用途でもトークン消費を大幅に削減できます。有料プランにしても上限自体はあるので、使い方の工夫はどのプランでも効いてきます。</p>
-
-    <h2 id="tips">上限に達しにくくする使い方のコツ</h2>
-    <img width="640" height="427" src="../images/photos/reading.jpg" alt="Claudeを効率的に使うイメージ" loading="lazy" style="width:100%;max-width:680px;height:200px;object-fit:cover;border-radius:8px;margin:16px auto;display:block;">
-    <p>トークン制なので、同じプランでも使い方次第で送れる量が変わります。効果が大きい順に6つ挙げます。</p>
-
-    <h3>コツ1：長い会話は避け、こまめに新しい会話を始める</h3>
-    <p>これが<strong>最も効果的なトークン節約法</strong>です。Claudeは毎回会話の全履歴を読み直すため、20往復目のメッセージでは1往復目の10倍以上のトークンを消費することがあります。目安は「話題が変わったら新しい会話」。同じ話題でも10往復を超えたら要約して切り替えると、枠の減りが緩やかになります。</p>
-
-    <h3>コツ2：質問は具体的かつ簡潔にする</h3>
-    <p>「○○について教えて」という漠然とした質問より、「○○の△△の部分を3行で要約して」のように具体的に指示した方が、Claudeの回答も短くなりトークン消費を抑えられます。</p>
-
-    <h3>コツ3：不要なコンテキストを含めない</h3>
-    <p>長い前置きや、質問に関係のない背景情報は削るだけで入力トークンが減ります。長い文書は全文ではなく、該当する章やページだけを貼るのが効果的です。</p>
-
-    <h3>コツ4：出力の長さを指定する</h3>
-    <p>「200文字以内で」「箇条書き3つで」のように出力の長さを指定すると、Claudeの回答が長くなりすぎるのを防ぎ、出力トークンを節約できます。</p>
-
-    <h3>コツ5：利用時間を分散させる</h3>
-    <p>スライディングウィンドウ制のため、朝・昼・夕方と分散して使うと、5時間前のトークンが順次回復するため、常に余裕を持って利用できます。一気に使い切ると5時間待ちになります。</p>
-
-    <h3>コツ6：Settings > Usageで残量を定期的に確認する</h3>
-    <p>Claude.aiの設定画面から使用状況を確認できます。残量が少なくなってきたら、重い依頼を優先し、単語の確認のような軽い質問は軽量モデルのHaikuに回すと長持ちします。</p>
-
-    <h2 id="should-upgrade">あなたはProにすべき？【かんたん診断】</h2>
-    <p>当てはまる項目を数えてみてください。</p>
-
-    <div style="background:#f8f9fa;border-radius:12px;padding:24px;margin:20px 0;">
-      <h3 style="margin-top:0;color:#e65100;">Proにすべき人（3つ以上該当で推奨）</h3>
-      <ul style="list-style:none;padding:0;">
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; 週に3回以上「上限に達しました」が表示される</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; Claudeを毎日の仕事で使っている</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; コード生成や長文作成など重い用途で使う</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; 最上位モデル（Opus）を使いたい</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; 上限待ちの時間がもったいないと感じる</li>
-        <li style="padding:8px 0;">&#9744; 月3,000円程度の出費が許容できる</li>
-      </ul>
-      <h3 style="color:#2e7d32;">無料版で十分な人</h3>
-      <ul style="list-style:none;padding:0;">
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; Claudeを使うのは週に数回程度</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; 短い質問がほとんどで、長い会話はしない</li>
-        <li style="padding:8px 0;border-bottom:1px solid #eee;">&#9744; 上限に達しても他のAIで代替できる</li>
-        <li style="padding:8px 0;">&#9744; まだAIツールを試している段階</li>
-      </ul>
-    </div>
-    <p><strong>判定：</strong>上の「Proにすべき人」に3つ以上該当する方は、Proにすると「上限待ち」がほぼなくなります。2つ以下なら、まずは前述のコツを試してからでも遅くありません。</p>
-    <div class="cta-box" style="text-align:center;margin:24px 0;padding:20px;background:#f3f0ff;border-radius:8px;">
-      <a href="https://claude.ai/upgrade" target="_blank" rel="nofollow noopener" class="btn btn-primary btn-pulse">Claude Pro公式ページを見る &rarr;</a>
-      <div style="font-size:0.8em;color:#666;margin-top:8px;">※ claude.ai公式ページへのリンクです</div>
-    </div>
-
-    <p>Claude Proの詳しい料金・機能・レビューは「<a href="claude-review">Claude完全レビュー</a>」、料金プランの詳細比較は「<a href="claude-pricing">Claude料金プラン比較</a>」をご覧ください。</p>
-
-    <!-- AdSense広告 -->
-    <div style="margin:32px 0;text-align:center;">
-    </div>
-
-    <h2 id="faq">よくある質問（FAQ）10問</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <div class="faq-q">Claudeのメッセージ上限はいつリセットされますか？</div>
-        <div class="faq-a">Claudeのメッセージ上限は「5時間のスライディングウィンドウ制」でリセットされます。最初のメッセージを送った時点から5時間後に上限が回復し始めます。深夜0時など固定時刻でのリセットではなく、ユーザーごとに異なるタイミングでリセットされます。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claudeの無料版は1日何回まで使えますか？</div>
-        <div class="faq-a">Claudeの無料版には「1日○回」という固定の回数制限は公表されていません。5時間のスライディングウィンドウ内でのトークン消費量に基づいて制限されるため、短いメッセージなら多く送れ、長いメッセージや長い会話では少なくなります。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claude Proにすれば上限はなくなりますか？</div>
-        <div class="faq-a">完全に無制限にはなりませんが、無料版の約5倍の容量が利用できます。2026年5月に上限が約2倍に引き上げられており、通常の業務利用であれば上限に達することは少なくなりました。さらに上限を増やしたい場合はMax（$100/月 or $200/月）プランがあります。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">「You've hit your limit」と表示されたらどうすればいいですか？</div>
-        <div class="faq-a">エラーメッセージに表示された時刻まで待つのが基本です。すぐに使いたい場合は、ChatGPTやGeminiなど他のAIに一時的に切り替えるか、Claude Proへのアップグレードを検討してください。詳しくは本記事の「<a href="#solutions">対処法5つ</a>」をご覧ください。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claudeの上限に達しやすい使い方はありますか？</div>
-        <div class="faq-a">長い会話を1つのスレッドで続ける使い方は上限に達しやすくなります。Claudeは毎回会話全体を読み直すため、会話が長くなるほど1メッセージあたりのトークン消費が増えます。こまめに新しい会話を始めることで消費を大幅に抑えられます。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claudeのスライディングウィンドウとは何ですか？</div>
-        <div class="faq-a">スライディングウィンドウとは、過去5時間以内に使ったトークン量で利用制限を管理する仕組みです。5時間前に使ったトークンは順次「期限切れ」となり、その分だけ新たに使えるようになります。一括リセットではなく、連続的に回復していくのが特徴です。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claude ProとMaxの違いは何ですか？</div>
-        <div class="faq-a">Proは月額$20で無料版の約5倍の容量です。上位にはMax（月約1.5万〜3万円）があり、月$100プランでProの5倍、月$200プランで20倍の容量が利用できます。長時間のコーディングや大量のドキュメント処理など、Pro上限に頻繁に達する方向けのプランです。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claudeの残り使用量を確認する方法はありますか？</div>
-        <div class="faq-a">Claude.aiの「設定（Settings）」→「使用量（Usage）」画面で現在の使用状況と次のリセット時刻を確認できます。上限に達した際のエラーメッセージにも、再開可能な時刻が表示されます。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claudeの上限はメッセージ数で決まりますか？トークン数ですか？</div>
-        <div class="faq-a">トークン数で管理されています。送受信するメッセージの文字量（トークン数）が計算され、5時間ウィンドウ内の累積トークン消費量が上限に達すると制限がかかります。短いメッセージなら多く送れますが、長い会話では少ないメッセージ数で上限に達します。</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Claude無料版でも十分に使えますか？</div>
-        <div class="faq-a">軽い質問や短い会話であれば無料版でも十分です。ただし、長文の作成・コード生成・長い会話を頻繁に行う場合はすぐに上限に達します。日常的にClaudeを活用するなら、Pro（$20/月）へのアップグレードが現実的な選択肢です。</div>
-      </div>
-    </div>
-
-    <div style="background:#f0ebff;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
-      <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】Claude×イルシルでプレゼン自動生成</p>
-      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">Claudeで作った文章をイルシルに貼るだけで、プロ品質のスライドが完成。無料プランあり。</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" rel="nofollow noopener" target="_blank"
-         style="display:inline-block;background:#6c5ce7;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">
-        イルシルを無料で試す →
-      </a>
-      <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B7QWV+73EZAQ+5UMS+5YZ75" alt="">
-      <p style="font-size:0.8em;color:#888;margin-top:8px;">※広告を含みます</p>
-    </div>
-
-    <h2 id="summary">まとめ</h2>
-    <p>Claudeのメッセージ上限は<strong>「5時間のスライディングウィンドウ制」</strong>でリセットされます。深夜0時のような固定リセットではなく、最初のメッセージから5時間後に使用済みトークンが順次回復します。</p>
-
-    <div class="summary-box">
-      <h3>Claudeメッセージ上限 まとめ</h3>
-      <ul>
-        <li><strong>リセット方式</strong>：5時間のスライディングウィンドウ（最初のメッセージから5時間後に順次回復）</li>
-        <li><strong>管理単位</strong>：メッセージ回数ではなくトークン数</li>
-        <li><strong>残量確認</strong>：Settings > Usageで確認可能</li>
-        <li><strong>上限に達した時</strong>：表示された時刻まで待つ or Pro/Maxにアップグレード or 他AIに一時切替</li>
-        <li><strong>節約のコツ</strong>：こまめに新しい会話を始める・質問を簡潔にする・利用時間を分散させる</li>
-        <li><strong>おすすめプラン</strong>：毎日使うならPro（$20/月）が最もコスパ良い</li>
-      </ul>
-    </div>
-
-    <p>上限に達したときは、本記事の「<a href="#solutions">対処法5つ</a>」と「<a href="#tips">使い方のコツ</a>」を試してみてください。まずは「話題ごとに新しい会話」から始めるのが、最も手間がかからず効果が出やすい方法です。</p>
-
-    <p>また、Claudeには画像生成機能がないため、デザイン作業には別ツールの併用がおすすめです。</p>
-
-    <div style="background:#f0f7ff;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">
-      <p style="font-weight:bold;font-size:1.05em;margin-bottom:8px;">【PR】MiriCanvas｜無料で使えるAIデザインツール</p>
-      <p style="font-size:0.9em;color:#555;margin-bottom:16px;">Claudeで文章を作り、MiriCanvasでデザインを仕上げる。AIデザイン機能＆テンプレート豊富で、画像もプレゼンも無料で作成可能です。</p>
-      <a href="https://px.a8.net/svt/ejp?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" rel="nofollow noopener" target="_blank"
-         style="display:inline-block;background:#1976d2;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;font-size:1.05em;text-decoration:none;">
-        今すぐ無料で試す →
-      </a>
-      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B7ROU+6NC9YQ+5EX8+5YRHE" alt="">
-      <p style="font-size:0.8em;color:#888;margin-top:8px;">※広告を含みます</p>
-    </div>
-
-    <div class="related-box">
-      <p><strong>関連記事</strong></p>
-      <ul>
-        <li><a href="/articles/chatgpt-free-limit">ChatGPT無料版の制限まとめ｜回数上限・GPT-4oの使い方を解説</a></li>
-        <li><a href="/articles/claude-review">【2026年最新】Claude完全レビュー｜料金・機能・使い方を解説</a></li>
-        <li><a href="/articles/free-ai-tools">無料AIツールおすすめ20選｜文章作成・画像生成・翻訳まで完全無料で使える</a></li>
-      </ul>
-    </div>
-
-    <h2 id="related">関連記事</h2>
-    <ul>
-      <li><a href="claude-review">【2026年最新】Claude完全レビュー｜料金・機能・使い方を解説</a></li>
-      <li><a href="claude-free-limit">Claude無料版の制限まとめ｜どこまで使える？Proとの違いを解説</a></li>
-      <li><a href="claude-pricing">Claude料金プラン比較｜Free・Pro・Max・Teamの違い</a></li>
-      <li><a href="chatgpt-review">ChatGPTは無料で使える？料金・機能を比較</a></li>
-      <li><a href="free-ai-tools">無料AIツールおすすめ20選｜文章作成・画像生成・翻訳まで完全無料</a></li>
-    </ul>
-
-    <!-- CTA 末尾 -->
-    <div class="cta-block-orange">
-      <h3>Claudeのメッセージ上限を気にせず使いたいなら</h3>
-      <p>Pro（$20/月）で無料版の約5倍の容量。最上位モデルOpusも使えます。</p>
-      <a href="https://claude.ai/upgrade" target="_blank" rel="nofollow noopener" class="btn btn-primary btn-pulse btn-lg">Claude Pro公式ページを見る &rarr;</a>
-      <div class="cta-note">※ claude.ai公式ページへのリンクです</div>
-    </div>
-
-    <div class="author-box">
-      <div class="author-avatar"><img loading="lazy" decoding="async" src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
-      <div class="author-info">
-        <div class="author-name">小田 健真</div>
-        <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
-      </div>
-    </div>
-
-    <section class="related-articles" style="background: #f8fafc; border-radius: 12px; padding: 24px; margin: 32px 0;">
-      <h2 style="font-size: 1.2em; margin-bottom: 16px;">この記事を読んだ人におすすめ</h2>
-      <ul style="list-style: none; padding: 0;">
-        <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
-          <a href="claude-review" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">【2026年最新】Claude完全レビュー｜料金・機能・使い方を解説</a>
-        </li>
-        <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
-          <a href="claude-free-limit" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">Claude無料版の制限まとめ｜どこまで使える？Proとの違いを解説</a>
-        </li>
-        <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
-          <a href="chatgpt-review" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">ChatGPT レビュー【2026年最新】できること・料金・使い方まで</a>
-        </li>
-        <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
-          <a href="free-ai-tools" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">無料AIツールおすすめ20選【2026年最新】翻訳・文章作成・画像生成まで比較</a>
-        </li>
-      </ul>
-    </section>
-
-  </div>
-</div>
+ </div>
 
 <footer>
-  <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
-  <div class="footer-nav">
-    <a href="/">ホーム</a>
-    <a href="claude-review">Claudeレビュー</a>
-    <a href="chatgpt-review">ChatGPTレビュー</a>
-    <a href="/privacy-policy">プライバシーポリシー</a>
-    <a href="/contact">お問い合わせ</a>
-  </div>
-  <p>&copy; 2026 AI navi</p>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="/articles/free-ai-tools">無料AIツール</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ </div>
+ <p>© 2026 AI navi</p>
 </footer>
 
 <script src="../banner.js"></script>

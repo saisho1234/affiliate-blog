@@ -23,7 +23,7 @@
 - [DeepLの使い方【2026年】PC・スマホ・アプリ別に解説](https://ai-navi.app/articles/deepl-how-to-use): DeepLの使い方をブラウザ版・デスクトップアプリ・Chrome拡張・スマホアプリ別に手順で解説。スマホでPDF・Wordを翻訳する方法、無料版の上限（月50,000文字・ファイル
 - [DeepLでWord・PDF・PowerPointを翻訳する方法と注意点](https://ai-navi.app/articles/deepl-word-pdf): DeepLのファイル翻訳でWord・PDF・PowerPointを訳す手順を解説。レイアウト崩れやスキャンPDF、無料版のファイル数制限など形式別の注意点と、翻訳後に必ず確認したい
 - [DeepL APIの使い方と料金【2026年】API Freeは終了？Developerプランとの違い](https://ai-navi.app/articles/deepl-api): DeepL API Freeは新規申し込みが終了し、新規は無料のDeveloperプラン（1回限り100万文字）から始める形に変わりました。既存契約者の扱いや有料プランとの違い、A
-- [DeepL Writeとは？使い方・無料範囲・文章校正としての実力](https://ai-navi.app/articles/deepl-write): DeepL Writeの機能と使い方、無料で使える範囲、有料版との違いを解説。英文メールや論文の推敲に向く点、日本語の校正では専用ツールと使い分けたい理由など、文章校正ツールとして
+- [DeepLで文章校正はできる？無料のDeepL Writeを日本語で試した結果](https://ai-navi.app/articles/deepl-write): DeepLの文章校正は「DeepL Write」で、登録なし・無料で使えます。日本語と英語の文を実際に入れて、直ったところと直らなかったところを確かめました。使い方と、ほかの校正ツールとの使い分けも説明します。
 - [DeepLの訳抜け・誤訳の原因と対処｜翻訳精度を上げるコツ](https://ai-navi.app/articles/deepl-accuracy): DeepLの訳抜けは、長い一文・文中の改行・箇条書きの崩れが主な原因です。一文を短く分け、改行を消して訳し直せば多くは直ります。訳抜けの見つけ方、誤訳しやすい7パターン、精度を上げ
 - [AI英会話アプリ 無料でどこまで使える？5つ比較【2026年】](https://ai-navi.app/articles/ai-eikaiwa-app): AI英会話アプリを無料で続けられるのはChatGPT音声モード（上限あり）程度で、スピークは7日間の無料体験のみ、ELSA Speakなどは無料版に機能制限あり。5アプリの無料範囲
 - [スピークの料金はいくら？無料体験後の請求と解約【2026年】](https://ai-navi.app/articles/speak-review): スピークの料金はプレミアム月3,800円・年19,800円、プラス月5,800円・年29,800円（App Store表示）。7日間の無料体験後は自動で有料に切り替わるため、解約は
@@ -42,17 +42,17 @@
 - [ChatGPT無料版でできること15選【2026年】登録3分で今すぐ使える](https://ai-navi.app/articles/chatgpt-free-guide): ChatGPT無料版でできること15個を実例付きで紹介。登録3分・クレカ不要。文章作成・翻訳・画像生成まで無料で使える全機能と制限の対処法を解説 →
 - [ChatGPT使い方コツ15選｜仕事が速くなるプロンプト例と活用術【2026年】](https://ai-navi.app/articles/chatgpt-tips-ranking): ChatGPTの使い方・コツ15選を具体的なプロンプト例つきで解説。議事録・メール・翻訳など仕事で即使える活用術を網羅。今日から実践できるチートシート付き。
 - [Claude AIの使い方【2026年】登録・プロンプト例10選](https://ai-navi.app/articles/claude-howto): Claude AIの登録方法から使い方・プロンプト例10選まで初心者向けに解説。無料版でできること、ChatGPTとの違い、Pro切替タイミングまで分かる完全ガイド。
-- [Claude料金プラン比較【2026年】無料版・Pro・Teamの違いと選び方](https://ai-navi.app/articles/claude-pricing): Claude AIの料金を4プラン比較表で解説。無料版・Pro($20)・Team($25)の違い、ChatGPT Plusとのコスパ比較も。あなたに最適なプランが30秒でわかりま
+- [Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】](https://ai-navi.app/articles/claude-pricing): Claudeの料金は、無料、Pro月20ドル、Max月100ドル、Ultra月200ドルです。Max 20xから名前が変わったUltra、2人から使えるTeamも含め、2026年12月の公式ページで違いと選び方を整理しました。
 - [ClaudeとChatGPTどっちに課金すべき？【2026年】](https://ai-navi.app/articles/claude-vs-chatgpt): 課金するなら、画像生成・音声会話も使う人はChatGPT Plus（月3,000円）、長文の読み込みや日本語の文章作成が中心の人はClaude Pro（月$20）が向いています。料
 - [Claude無料版の制限まとめ｜回数上限・Pro版との違い5つ【2026年】](https://ai-navi.app/articles/claude-free-limit): Claude無料版の制限を解説。回数は5時間で15〜40回・モデルはSonnet 5のみ。Pro版との違い5つと制限の対処法を紹介。無料で最大限活用する方法がわかります。
-- [Claudeの上限リセットはいつ？5時間制の仕組みと対処法【2026年】](https://ai-navi.app/articles/claude-message-limit): Claudeの使用上限は深夜0時の一括リセットではなく、5時間のスライディングウィンドウ制で順次回復します。プラン別の制限比較、残り時間の確認方法、上限に達した時の対処法5つ、エラ
+- [Claudeの上限リセットはいつ？5時間制と週の上限【2026年】](https://ai-navi.app/articles/claude-message-limit): Claudeの上限は、最初のメッセージを送ってから5時間後に全量リセットされます。週の上限が戻る日時、残りの確認方法、待てないときの対処法を、2026年12月の公式ヘルプをもとにまとめました。
 - [Gemini無料版の回数制限・上限【2026年】有料版との違い](https://ai-navi.app/articles/gemini-free-limit): Gemini無料版の回数制限は5時間ごとリセット＋週の上限。具体的な回数は非公開で、Plusは2倍・Proは4倍です。上限の確認方法、Deep Research・画像生成の制限、上
 - [Perplexityが勝手にインストールされた時の削除方法と解約手順【2026年】](https://ai-navi.app/articles/perplexity-cancel): Perplexityが勝手に入った時の確認・削除方法と、Proの解約手順を解説。解約は課金した場所（Web・App Store・Google Play・ソフトバンク等）で行います。
 - [NotebookLM PDF要約｜読み込めない原因と聴く手順](https://ai-navi.app/articles/notebooklm-howto): NotebookLMでPDFが読み込めない原因は、1ソース50万語超・200MB超・コピー防止の3つ（公式ヘルプ）。分割や保護解除での対処に加え、PDFを出典付きで要約し音声概要で
 - [GPT-4oは今使える？提供終了の経緯と代わりのモデル【2026年】](https://ai-navi.app/articles/chatgpt-4o-guide): GPT-4oは2026年2月13日にChatGPTでの提供が終了しました。終了までの経緯、今のChatGPTで画像入力や音声会話を使う方法、無料版と有料版の現在の違いをまとめます。
 - [ChatGPT・Gemini・Claude無料ならどれ？](https://ai-navi.app/articles/chatgpt-vs-gemini-vs-claude): 無料で使うなら、文章のやり取りが中心ならテキスト無制限のChatGPT、長い資料をたまに読ませるならClaude、Google連携や安い有料版（月725円）も視野に入れるならGem
 - [ChatGPTで画像生成できない原因と対処法【2026年】](https://ai-navi.app/articles/chatgpt-image-generation): ChatGPTで画像生成できない原因は、無料版の上限到達・利用ポリシーによる拒否・通信や表示の不具合・未ログインの4つがほとんどです。表示ごとの対処法、無料版の枚数の考え方、作り方
-- [Geminiの使い方と始め方【2026年】スマホ・PC・Gmail連携の手順](https://ai-navi.app/articles/gemini-howto): Geminiの始め方をスマホ・PC別に手順で解説。質問・ファイル要約・音声入力の基本、GmailやGoogleドキュメントとの連携方法、プロンプト例、無料版とGoogle AI P
+- [GeminiをGmailで使う方法｜PCブラウザの手順とスマホ同期【2026年】](https://ai-navi.app/articles/gemini-howto): GmailでGeminiを使う方法は2つあります。無料ならGeminiの画面で「@Gmail」と入力、有料プランならGmailの右上から開けます。PCブラウザでの手順、ボタンや連携が使えないときの設定、スマホと履歴を同期する条件をまとめました。
 - [Genspark無料の上限は？クレジットと使い方【2026年】](https://ai-navi.app/articles/genspark-howto): Gensparkの無料枠は1日100クレジットですが、累計の「生涯上限」に達すると補充が止まります。上限到達時の表示と対処、無料でできないこと（書き出し等）、節約の使い方、Plus
 - [Felo無料版の制限は？回数・クレジットと使い方【2026年】](https://ai-navi.app/articles/felo-howto): Feloの無料版は高速検索が無制限、プロ検索は1日5回まで。スライドやLiveDocはクレジットを消費します。制限にかかったときの対処、Felo Pro（月14.99ドル）で増える
 

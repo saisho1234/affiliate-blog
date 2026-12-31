@@ -58,15 +58,15 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claude無料版のメッセージ回数制限は何回ですか？","acceptedAnswer":{"@type":"Answer","text":"Claude無料版のメッセージ上限は5時間あたり約15〜40回です。短いメッセージなら1日で約30〜100回程度送れますが、長文やファイル添付を含む場合は20〜30回程度に減ります。正確な回数はAnthropicが公式に公表しておらず、サーバー負荷や時間帯によって変動します。"}},
     {"@type":"Question","name":"Claude無料版で使えるモデルは何ですか？","acceptedAnswer":{"@type":"Answer","text":"2026年12月時点で、Claude無料版で使えるモデルはClaude Sonnet 5.5（無料版の標準）とClaude Haiku 5.5（高速応答向け）の2つです。最上位モデルのClaude Opus 5.5はPro・Max・Teamプラン限定で、無料版では利用できません。Fable 5.2も無料版では使えません。"}},
-    {"@type":"Question","name":"Claude無料版の制限はいつリセットされますか？","acceptedAnswer":{"@type":"Answer","text":"Claudeの制限はローリング方式で、直近5時間のウィンドウで利用量が管理されています。一律で「1日〇回まで」と決まっているわけではなく、5時間が経過すると徐々に使えるようになります。混雑時はリセット後も少ない回数で再び制限がかかることがあります。"}},
+    {"@type":"Question","name":"Claude無料版の制限はいつリセットされますか？","acceptedAnswer":{"@type":"Answer","text":"最初のメッセージを送ってから5時間後に、使った分がまとめて元に戻ります。一律の「1日〇回まで」という回数は公表されていません。これとは別に、1週間ごとの上限もあります。"}},
     {"@type":"Question","name":"Claude無料版でファイルアップロードはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Claude無料版でもファイルアップロードは可能です。公式ヘルプでは、チャットへの添付は1チャット最大20ファイル・1ファイル500MBまで（プロジェクトに入れるファイルは1ファイル30MBまで）です。PDF・Word・Excel・画像・テキストファイルなどに対応しています。この上限は無料版・有料版で共通です。"}},
     {"@type":"Question","name":"Claude無料版でProjectsは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年2月以降、ProjectsはClaude無料版でも利用可能になりました。ただし無料版では最大5プロジェクトまでという制限があります。Pro版以上ではプロジェクト数の上限が大幅に拡張されます。"}},
     {"@type":"Question","name":"Claude無料版でArtifactsは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Artifactsは無料版でも利用可能です。コードプレビュー・ドキュメント作成・データ可視化・簡単なWebアプリの作成など、Artifactsの主要機能は無料で使えます。"}},
-    {"@type":"Question","name":"Claude Pro（有料版）の料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"Claude Proは月額$20（年払いで月$17）です。日本円では約3,000円前後です（為替レートにより変動）。さらに上位にMax（月約1.5万〜3万円。Proの5倍の$100プランと20倍の$200プランの2段階）があります。Team版は1シートあたり月$25（Standard）と$125（Premium）です。Enterpriseは要問い合わせです。"}},
+    {"@type":"Question","name":"Claude Pro（有料版）の料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"Claude Proは月額$20（年払いで月$17）です。日本円では約3,000円前後です（為替レートにより変動）。さらに上位にMax（月$100、使える量はProの5倍）と、旧Max 20xにあたるUltra（月$200）があります。Team版は1シートあたり月$25（Standard）と$125（Premium）です。Enterpriseは要問い合わせです。"}},
     {"@type":"Question","name":"Claude無料版とPro版の最大の違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"最大の違いはメッセージ回数の上限とモデルの選択肢です。Proでは5時間あたりの利用枠が無料版の約5倍に広がり、最上位モデルOpus 5.5やClaude Codeも利用可能になります。また、ピーク時でも優先アクセスが保証されます。"}},
     {"@type":"Question","name":"Claude無料版でWeb検索はできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年現在、Claude無料版でもWeb検索機能が利用可能です。Claudeがリアルタイムの情報をWeb上から検索して回答に反映できます。ただし検索回数はメッセージの利用枠に含まれます。"}},
     {"@type":"Question","name":"Claude無料版に会話の記憶（メモリ）機能はありますか？","acceptedAnswer":{"@type":"Answer","text":"はい、2026年現在、Claude無料版でも会話をまたいだメモリ機能が利用できます。過去の会話で伝えた好みや文脈をClaudeが記憶し、次の会話に活かすことができます。"}},
-    {"@type":"Question","name":"Claude無料版の制限に達したらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"5時間のローリングリセットを待つか、別のAIツール（ChatGPT・Gemini・Copilotなど）を一時的に代用する方法があります。新しい会話を始めたり、メッセージを簡潔にすることで消費量を抑えることもできます。頻繁に制限に達する場合はPro版（月$20）へのアップグレードが根本的な解決策です。"}},
+    {"@type":"Question","name":"Claude無料版の制限に達したらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"最初のメッセージから5時間後のリセットを待つか、別のAIツール（ChatGPT・Gemini・Copilotなど）を一時的に代用する方法があります。新しい会話を始めたり、メッセージを簡潔にすることで消費量を抑えることもできます。頻繁に制限に達する場合はPro版（月$20）へのアップグレードが根本的な解決策です。"}},
     {"@type":"Question","name":"ChatGPT無料版とClaude無料版はどちらがおすすめですか？","acceptedAnswer":{"@type":"Answer","text":"用途によって異なります。日本語の長文作成・論理的な分析・コード生成にはClaude無料版が優れています。一方、画像生成・音声対話・プラグイン連携にはChatGPT無料版が強みを持っています。両方を無料で使い分けるのが最もコスパの良い方法です。"}}]}
   </script>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
@@ -270,7 +270,7 @@
       <ul>
         <li><strong>5時間あたり</strong>：約15〜40メッセージ</li>
         <li><strong>1日あたり</strong>：約30〜100メッセージ（推定）</li>
-        <li><strong>リセット方式</strong>：ローリング（直近5時間のウィンドウで管理）</li>
+        <li><strong>リセット方式</strong>：最初のメッセージから5時間後にまとめて回復</li>
         <li><strong>回数変動の要因</strong>：メッセージの長さ・ファイル添付の有無・サーバー混雑度・時間帯</li>
       </ul>
     </div>
@@ -281,7 +281,7 @@
     </div>
 
     <h3>なぜ回数が変動するのか？</h3>
-    <p>Claudeの制限は「1日〇回まで」という固定回数ではなく、<strong>ローリングウィンドウ方式</strong>で管理されています。これは直近5時間の利用量を元に残りの使用可能量が計算される仕組みです。たとえば14:00に送ったメッセージの枠は19:00頃に回復します。「5時間後に一括リセット」ではなく、古いメッセージから順に枠が戻る仕組みです。</p>
+    <p>Claudeの制限は「1日〇回まで」という固定の回数ではなく、<strong>5時間ごとの利用量</strong>で決まります。最初のメッセージを送ったときに5時間が始まり、5時間後に全部まとめて元に戻ります。14:00に使い始めたら、途中で上限に当たっても19:00に回復します。くわしくは<a href="/articles/claude-message-limit">Claudeの上限リセットの仕組み</a>で説明しています。</p>
 
     <p>そのため、以下のような要因で体感の回数が大きく変わります。</p>
 
@@ -425,7 +425,7 @@
             <th>無料版</th>
             <th>Pro（$20/月）</th>
             <th>Max 5x（$100/月）</th>
-            <th>Max 20x（$200/月）</th>
+            <th>Ultra（旧Max 20x・$200/月）</th>
             <th>Team（$25/席/月〜）</th>
           </tr>
         </thead>
@@ -530,7 +530,7 @@
       </table>
     </div>
 
-    <p>ほとんどの個人ユーザーにとって、選択肢は<strong>「無料」か「Pro（$20/月）」の二択</strong>です。Max（月約1.5万〜3万円）はAIを業務の中心に据えるプロフェッショナル向け。Teamは企業・チーム利用向けで、一括請求やデータ学習除外が含まれます。</p>
+    <p>ほとんどの個人ユーザーにとって、選択肢は<strong>「無料」か「Pro（$20/月）」の二択</strong>です。Max（月100ドル）とUltra（月200ドル）はAIを業務の中心に据えるプロフェッショナル向け。Teamは企業・チーム利用向けで、一括請求やデータ学習除外が含まれます。</p>
 
     <div class="summary-box">
       <h3>プラン選びの結論</h3>
@@ -547,7 +547,7 @@
     <figure style="margin:24px 0;text-align:center;"><img src="../images/infographics/claude-free-limit-1.svg" alt="Claude無料版で制限に達したときの対処法5つ（リセットを待つ・新しい会話・簡潔に送る・別AIで代用・Pro版）" width="800" height="860" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.08);"></figure>
 
     <h3>対処法1：5時間のリセットを待つ</h3>
-    <p>最もシンプルな方法です。Claudeの制限はローリング方式なので、<strong>制限がかかってから2〜3時間後には少しずつ枠が回復</strong>します。急ぎでなければ、表示された再開時刻まで別の作業を進めるのが一番ラクです。深夜や早朝はサーバーが空いているため、回復後に多めに送れる傾向があります。</p>
+    <p>いちばん簡単な方法です。最初のメッセージから5時間たつと、まとめて回復します。画面に出ている再開時刻まで、別の作業を進めてください。</p>
 
     <h3>対処法2：新しい会話を始める</h3>
     <p>同じ会話で長くやり取りを続けると、会話の文脈（コンテキスト）が蓄積されてメッセージあたりの消費量が増えます。<strong>途中で新しい会話を開始する</strong>と、1メッセージあたりの消費を抑えられる場合があります。そのときは前の会話の最後に「ここまでの要点を5行でまとめて」と頼み、その要約を新しい会話の最初に貼ると話の流れが切れません。</p>
@@ -723,7 +723,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版の制限はいつリセットされますか？</div>
-        <div class="faq-a">Claudeの制限はローリング方式で、直近5時間のウィンドウで利用量が管理されています。一律で「1日〇回まで」と決まっているわけではなく、5時間が経過すると徐々に使えるようになります。混雑時はリセット後も少ない回数で再び制限がかかることがあります。</div>
+        <div class="faq-a">最初のメッセージを送ってから5時間後に、使った分がまとめて元に戻ります。一律の「1日〇回まで」という回数は公表されていません。これとは別に、1週間ごとの上限もあります。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版でファイルアップロードはできますか？</div>
@@ -739,7 +739,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude Pro（有料版）の料金はいくらですか？</div>
-        <div class="faq-a">Claude Proは月額$20（年払いで月$17）です。日本円では約3,000円前後です（為替レートにより変動）。さらに上位にMax（月約1.5万〜3万円。Proの5倍の$100プランと20倍の$200プランの2段階）があります。Team版は1シートあたり月$25（Standard）と$125（Premium）です。Enterpriseは要問い合わせです。</div>
+        <div class="faq-a">Claude Proは月額$20（年払いで月$17）です。日本円では約3,000円前後です（為替レートにより変動）。さらに上位にMax（月$100、使える量はProの5倍）と、旧Max 20xにあたるUltra（月$200）があります。Team版は1シートあたり月$25（Standard）と$125（Premium）です。Enterpriseは要問い合わせです。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版とPro版の最大の違いは何ですか？</div>
@@ -755,7 +755,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Claude無料版の制限に達したらどうすればいいですか？</div>
-        <div class="faq-a">5時間のローリングリセットを待つか、別のAIツール（ChatGPT・Gemini・Copilotなど）を一時的に代用する方法があります。新しい会話を始めたり、メッセージを簡潔にすることで消費量を抑えることもできます。頻繁に制限に達する場合はPro版（月$20）へのアップグレードが根本的な解決策です。</div>
+        <div class="faq-a">最初のメッセージから5時間後のリセットを待つか、別のAIツール（ChatGPT・Gemini・Copilotなど）を一時的に代用する方法があります。新しい会話を始めたり、メッセージを簡潔にすることで消費量を抑えることもできます。頻繁に制限に達する場合はPro版（月$20）へのアップグレードが根本的な解決策です。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">ChatGPT無料版とClaude無料版はどちらがおすすめですか？</div>
@@ -780,7 +780,7 @@
     <div class="summary-box">
       <h3>Claude無料版の制限 まとめ</h3>
       <ul>
-        <li><strong>メッセージ回数</strong>：5時間あたり15〜40回（ローリング方式でリセット）</li>
+        <li><strong>メッセージ回数</strong>：5時間あたり15〜40回（回数は目安。最初のメッセージから5時間後にリセット）</li>
         <li><strong>使えるモデル</strong>：Sonnet 5.5 + Haiku 5.5（Opus 5.5は有料のみ）</li>
         <li><strong>Projects</strong>：最大5個まで</li>
         <li><strong>Artifacts・Web検索・メモリ・ファイルアップロード</strong>：無料でも利用可</li>
