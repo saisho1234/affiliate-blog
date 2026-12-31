@@ -44,7 +44,7 @@
 - [Claude AIの使い方【2026年】登録・プロンプト例10選](https://ai-navi.app/articles/claude-howto): Claude AIの登録方法から使い方・プロンプト例10選まで初心者向けに解説。無料版でできること、ChatGPTとの違い、Pro切替タイミングまで分かる完全ガイド。
 - [Claudeの料金プラン比較｜無料・Pro・Max・Ultraの違い【2026年】](https://ai-navi.app/articles/claude-pricing): Claudeの料金は、無料、Pro月20ドル、Max月100ドル、Ultra月200ドルです。Max 20xから名前が変わったUltra、2人から使えるTeamも含め、2026年12月の公式ページで違いと選び方を整理しました。
 - [ClaudeとChatGPTどっちに課金すべき？【2026年】](https://ai-navi.app/articles/claude-vs-chatgpt): 課金するなら、画像生成・音声会話も使う人はChatGPT Plus（月3,000円）、長文の読み込みや日本語の文章作成が中心の人はClaude Pro（月$20）が向いています。料
-- [Claude無料版の制限まとめ｜回数上限・Pro版との違い5つ【2026年】](https://ai-navi.app/articles/claude-free-limit): Claude無料版の制限を解説。回数は5時間で15〜40回・モデルはSonnet 5のみ。Pro版との違い5つと制限の対処法を紹介。無料で最大限活用する方法がわかります。
+- [Claude無料版の制限まとめ｜回数上限・Pro版との違い5つ【2026年】](https://ai-navi.app/articles/claude-free-limit): Claude無料版の制限を解説。回数は非公表で、5時間ごとと週ごとの上限があります。モデルはSonnetとHaikuのみ。Pro版との違い5つと制限の対処法を紹介。無料で最大限活用する方法がわかります。
 - [Claudeの上限リセットはいつ？5時間制と週の上限【2026年】](https://ai-navi.app/articles/claude-message-limit): Claudeの上限は、最初のメッセージを送ってから5時間後に全量リセットされます。週の上限が戻る日時、残りの確認方法、待てないときの対処法を、2026年12月の公式ヘルプをもとにまとめました。
 - [Gemini無料版の回数制限・上限【2026年】有料版との違い](https://ai-navi.app/articles/gemini-free-limit): Gemini無料版の回数制限は5時間ごとリセット＋週の上限。具体的な回数は非公開で、Plusは2倍・Proは4倍です。上限の確認方法、Deep Research・画像生成の制限、上
 - [Perplexityが勝手にインストールされた時の削除方法と解約手順【2026年】](https://ai-navi.app/articles/perplexity-cancel): Perplexityが勝手に入った時の確認・削除方法と、Proの解約手順を解説。解約は課金した場所（Web・App Store・Google Play・ソフトバンク等）で行います。
