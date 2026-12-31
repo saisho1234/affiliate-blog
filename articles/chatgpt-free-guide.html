@@ -20,9 +20,9 @@
 
   <!-- FAQPage JSON-LD -->
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ChatGPT無料版でできることは？","acceptedAnswer":{"@type":"Answer","text":"ChatGPT無料版では、標準モデル（GPT-5.6 Luna）を使った文章作成・翻訳・プログラミング補助・要約・ブレインストーミング・Excel関数作成・画像生成（1日2〜3枚が目安）・画像認識・PDF読み込み・音声会話・Web検索・データ分析・カスタムGPT利用・Canvas・メモリ機能の15機能が利用できます。テキストの会話は回数制限なしです。"}},
-    {"@type":"Question","name":"ChatGPT無料版の制限は？1日何回まで使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月からテキストの会話は回数制限なしになりました。上限があるのは画像生成（1日2〜3枚が目安）・ファイルのアップロード・データ分析・音声会話などで、正確な回数は公表されていません。画像生成の枠は上限到達後おおむね24時間で段階的に回復します。"}},
-    {"@type":"Question","name":"ChatGPT無料版とPlus（有料版）の違いは？","acceptedAnswer":{"@type":"Answer","text":"Plus（月3,000円）では上位モデルGPT-5.6 Solが使え、画像生成・ファイル・データ分析・Deep Researchの上限が大幅に緩和されます。GPTsの自作や優先処理も可能です。テキスト中心なら無料版で足り、画像やファイルを毎日使う人はPlus、その中間ならGo（月1,400円）が目安です。"}},
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ChatGPT無料版でできることは？","acceptedAnswer":{"@type":"Answer","text":"ChatGPT無料版では、標準モデル（GPT-6 Luna）を使った文章作成・翻訳・プログラミング補助・要約・ブレインストーミング・Excel関数作成・画像生成（枚数の上限は非公表）・画像認識・PDF読み込み・音声会話・Web検索・データ分析・カスタムGPT利用・Canvas・メモリ機能の15機能が利用できます。テキストの会話は回数制限なしです。"}},
+    {"@type":"Question","name":"ChatGPT無料版の制限は？1日何回まで使える？","acceptedAnswer":{"@type":"Answer","text":"2026年8月からテキストの会話は回数制限なしになりました。上限があるのは画像生成（枚数の上限は非公表）・ファイルのアップロード・データ分析・音声会話などで、正確な回数は公表されていません。画像生成の枠は上限到達後おおむね24時間で段階的に回復します。"}},
+    {"@type":"Question","name":"ChatGPT無料版とPlus（有料版）の違いは？","acceptedAnswer":{"@type":"Answer","text":"Plus（月3,000円）では上位モデルGPT-6 Solが使え、画像生成・ファイル・データ分析・Deep Researchの上限が大幅に緩和されます。GPTsの自作や優先処理も可能です。テキスト中心なら無料版で足り、画像やファイルを毎日使う人はPlus、その中間ならGo（月1,400円）が目安です。"}},
     {"@type":"Question","name":"ChatGPTの登録にクレジットカードは必要？","acceptedAnswer":{"@type":"Answer","text":"不要です。Googleアカウント・Microsoftアカウント・Apple ID・メールアドレスのいずれかがあれば、クレジットカードなしで完全無料で登録・利用できます。有料プラン（Plus/Pro）にアップグレードする場合のみクレジットカードが必要です。"}},
     {"@type":"Question","name":"ChatGPT無料版で画像生成はできる？","acceptedAnswer":{"@type":"Answer","text":"はい、無料版でも画像生成ができます。ただし1日2〜3枚程度が目安の上限があります（正確な枚数は非公表）。それ以上作りたい場合はGo・Plusへのアップグレードか、MiriCanvasなどの無料デザインツールの併用が現実的です。"}}]}
   </script>
@@ -113,7 +113,7 @@
 
   <!-- 導入文 -->
   <p>「<strong>ChatGPTって無料で使えるの？</strong>」「<strong>無料版で何ができるの？</strong>」</p>
-  <p>ChatGPTは<strong>完全無料</strong>で使えます。2026年11月時点では、無料版のテキストの会話に回数制限はありません（標準モデルはGPT-5.6 Luna）。上限があるのは画像生成・ファイル・音声などテキスト以外の機能です。なお、GPT-4oはChatGPTでの提供がすでに終了しています（詳しくは<a href="chatgpt-4o-guide">GPT-4oの提供終了まとめ</a>）。</p>
+  <p>ChatGPTは<strong>完全無料</strong>で使えます。2026年11月時点では、無料版のテキストの会話に回数制限はありません（標準モデルはGPT-6 Luna）。上限があるのは画像生成・ファイル・音声などテキスト以外の機能です。なお、GPT-4oはChatGPTでの提供がすでに終了しています（詳しくは<a href="chatgpt-4o-guide">GPT-4oの提供終了まとめ</a>）。</p>
   <p>この記事では、ChatGPT無料版でできること15個を実際の使用例とともに解説します。知っておくべき制限・有料版（Plus/Pro）との違い・登録方法もまとめました。</p>
 
   <div style="background:#f0f9ff;border-left:4px solid #2563eb;padding:16px 20px;border-radius:0 8px 8px 0;margin:24px 0;">
@@ -162,12 +162,12 @@
       <tr style="background:#f8fafc;">
         <td style="padding:10px;font-weight:bold;">Free（無料版）</td>
         <td style="padding:10px;text-align:center;color:#059669;font-weight:bold;">$0</td>
-        <td style="padding:10px;">テキストは回数制限なし・画像生成（1日2〜3枚が目安）・Web検索・音声会話</td>
+        <td style="padding:10px;">テキストは回数制限なし・画像生成（枚数の上限は非公表）・Web検索・音声会話</td>
       </tr>
       <tr>
         <td style="padding:10px;font-weight:bold;">Plus</td>
         <td style="padding:10px;text-align:center;">月3,000円</td>
-        <td style="padding:10px;">上位モデルGPT-5.6 Sol・画像やファイルの上限拡大・GPTs自作・優先アクセス</td>
+        <td style="padding:10px;">上位モデルGPT-6 Sol・画像やファイルの上限拡大・GPTs自作・優先アクセス</td>
       </tr>
       <tr style="background:#f8fafc;">
         <td style="padding:10px;font-weight:bold;">Pro</td>
@@ -186,7 +186,7 @@
 
   <p>無料版でも<strong>アカウント登録は必要</strong>ですが、クレジットカードは不要です。GoogleアカウントやApple IDがあれば、<strong>3分で登録完了</strong>してすぐ使い始められます。</p>
 
-  <p>
+  
 
   <!-- ===== セクション2: できること15選 ===== -->
   <h2 id="15things">ChatGPT無料版でできること15選【実例付き】</h2>
@@ -504,7 +504,7 @@
   <!-- 制限1: GPT-4o回数 -->
   <h3>制限1: テキストは無制限、上位モデルは有料プランのみ</h3>
 
-  <p>以前の無料版は「1日十数回で性能の低いモデルに切り替わる」仕組みでしたが、2026年8月からテキストの会話は<strong>回数制限なし</strong>になりました。無料版で使えるのは標準モデルの<strong>GPT-5.6 Luna</strong>で、上位モデルのGPT-5.6 SolはPlus以上が必要です。</p>
+  <p>以前の無料版は「1日十数回で性能の低いモデルに切り替わる」仕組みでしたが、2026年8月からテキストの会話は<strong>回数制限なし</strong>になりました。無料版で使えるのは標準モデルの<strong>GPT-6 Luna</strong>で、上位モデルのGPT-6 SolはPlus以上が必要です。</p>
 
   <p><strong>回数制限のポイント:</strong></p>
   <ul>
@@ -521,7 +521,7 @@
   <p>機能ごとの上限について詳しくは<a href="chatgpt-free-limit">ChatGPT無料版の制限まとめ【2026年最新】</a>もご覧ください。</p>
 
   <!-- 制限2: 画像生成 -->
-  <h3>制限2: 画像生成（1日2〜3枚が目安）</h3>
+  <h3>制限2: 画像生成（枚数の上限は非公表）</h3>
 
   <p>画像生成は<strong>1日2〜3枚程度</strong>が目安です（正確な枚数は非公表）。ブログのアイキャッチやSNS投稿用の画像を複数枚作りたい場合は、この制限がボトルネックになります。</p>
 
@@ -556,7 +556,7 @@
     <table style="width:100%;border-collapse:collapse;font-size:0.9em;">
       <tr style="border-bottom:1px solid #fca5a5;">
         <td style="padding:8px;font-weight:bold;">テキストの会話</td>
-        <td style="padding:8px;">回数制限なし（GPT-5.6 Luna）</td>
+        <td style="padding:8px;">回数制限なし（GPT-6 Luna）</td>
       </tr>
       <tr style="border-bottom:1px solid #fca5a5;">
         <td style="padding:8px;font-weight:bold;">画像生成</td>
@@ -616,7 +616,7 @@
           <td style="padding:10px;text-align:center;">スライダー調整</td>
         </tr>
         <tr>
-          <td style="padding:10px;font-weight:bold;">上位モデル（GPT-5.6 Sol）</td>
+          <td style="padding:10px;font-weight:bold;">上位モデル（GPT-6 Sol）</td>
           <td style="padding:10px;text-align:center;color:#dc2626;">利用不可</td>
           <td style="padding:10px;text-align:center;">利用可</td>
           <td style="padding:10px;text-align:center;">利用可（最上位モデルも）</td>
@@ -848,15 +848,15 @@
   <div class="faq-list">
     <div class="faq-item">
       <div class="faq-q">ChatGPT無料版でできることは？</div>
-      <div class="faq-a">ChatGPT無料版では、標準モデル（GPT-5.6 Luna）を使った文章作成・翻訳・プログラミング補助・要約・ブレインストーミング・Excel関数作成・画像生成（1日2〜3枚が目安）・画像認識・PDF読み込み・音声会話・Web検索・データ分析・カスタムGPT利用・Canvas・メモリ機能の15機能が利用できます。テキストの会話は回数制限なしです。</div>
+      <div class="faq-a">ChatGPT無料版では、標準モデル（GPT-6 Luna）を使った文章作成・翻訳・プログラミング補助・要約・ブレインストーミング・Excel関数作成・画像生成（枚数の上限は非公表）・画像認識・PDF読み込み・音声会話・Web検索・データ分析・カスタムGPT利用・Canvas・メモリ機能の15機能が利用できます。テキストの会話は回数制限なしです。</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">ChatGPT無料版の制限は？1日何回まで使える？</div>
-      <div class="faq-a">2026年8月からテキストの会話は回数制限なしになりました。上限があるのは画像生成（1日2〜3枚が目安）・ファイルのアップロード・データ分析・音声会話などで、正確な回数は公表されていません。画像生成の枠は上限到達後おおむね24時間で段階的に回復します。</div>
+      <div class="faq-a">2026年8月からテキストの会話は回数制限なしになりました。上限があるのは画像生成（枚数の上限は非公表）・ファイルのアップロード・データ分析・音声会話などで、正確な回数は公表されていません。画像生成の枠は上限到達後おおむね24時間で段階的に回復します。</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">ChatGPT無料版とPlus（有料版）の違いは？</div>
-      <div class="faq-a">Plus（月3,000円）では上位モデルGPT-5.6 Solが使え、画像生成・ファイル・データ分析・Deep Researchの上限が大幅に緩和されます。GPTsの自作や優先処理も可能です。テキスト中心なら無料版で足り、画像やファイルを毎日使う人はPlus、その中間ならGo（月1,400円）が目安です。</div>
+      <div class="faq-a">Plus（月3,000円）では上位モデルGPT-6 Solが使え、画像生成・ファイル・データ分析・Deep Researchの上限が大幅に緩和されます。GPTsの自作や優先処理も可能です。テキスト中心なら無料版で足り、画像やファイルを毎日使う人はPlus、その中間ならGo（月1,400円）が目安です。</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">ChatGPTの登録にクレジットカードは必要？</div>
@@ -877,7 +877,7 @@
     <p style="font-weight:bold;margin-bottom:12px;font-size:1.05em;">この記事のまとめ</p>
     <ul style="margin:0;padding-left:20px;line-height:2;">
       <li>ChatGPT無料版でできることは<strong>15種類</strong>（文章作成・翻訳・コード・画像生成ほか）</li>
-      <li>テキストの会話は<strong>回数制限なし</strong>（標準モデルGPT-5.6 Luna）</li>
+      <li>テキストの会話は<strong>回数制限なし</strong>（標準モデルGPT-6 Luna）</li>
       <li>画像生成は<strong>1日2〜3枚が目安</strong>、音声会話は時間に上限あり（非公表）</li>
       <li>毎日使うならPlus（月3,000円）がコスパ重視、週数回なら無料版で十分</li>
       <li>Claude・Gemini・Perplexityと<strong>使い分け</strong>ることで無課金でもフル活用可能</li>

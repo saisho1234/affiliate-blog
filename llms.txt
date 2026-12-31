@@ -34,7 +34,7 @@
 - [ChatGPT評判・口コミ｜無料vs Plus比較【2026年】](https://ai-navi.app/articles/chatgpt-review): ChatGPTの評判を、2年使い続けている筆者が本音レビュー。無料版とGo（月1,400円）・Plus（月3,000円）の違い、良い点と不満点、Claudeとの比較表を掲載。
 - [Claude評判・レビュー【2026年】ChatGPTと徹底比較](https://ai-navi.app/articles/claude-review): Claude AIを半年使った本音レビュー。ChatGPTとの比較表（速度・精度・価格・日本語品質）付きで違いを解説。無料版の制限・Pro（月$20）の価値・文章作成の実力を正直に
 - [Gemini（ジェミニ）の評判・評価【2026年】無料版と有料版を比較](https://ai-navi.app/articles/gemini-review): Geminiの評判を口コミで検証。無料版とAdvanced（月2,900円）の違い・ChatGPT/Claudeとの比較・Gmail連携の便利さを実体験で解説。Googleユーザー
-- [Perplexity AI 使い方・評判｜無料版 vs Pro比較【2026年】| AI navi](https://ai-navi.app/articles/perplexity-review): Perplexity AIを6ヶ月使った本音レビュー。無料版とPro(月$20)の違い・ChatGPTとの精度比較・活用法10選を実例付きで解説。登録不要で今すぐ試せます。
+- [Perplexityの使い方と料金｜無料版の回数制限とProの違い【2026年】](https://ai-navi.app/articles/perplexity-review): Perplexityは無料で使えます。詳しく調べるPro Searchは1日3回、Researchは月1回まで。無料版とProの違い、登録なしの使い方、質問のコツ、ChatGPTとの使い分けを公式ヘルプをもとに説明します。
 - [Copilot評判・口コミ｜無料版vs Pro比較【2026年】](https://ai-navi.app/articles/copilot-review): Microsoft Copilotの評判を本音レビュー。無料版でできること、Pro(月3,200円)との5つの違い、ChatGPTとの比較を解説。どちらを選ぶべきか今すぐ確認。
 - [ChatGPTの始め方・使い方｜登録5分で完了・活用例10選【2026年】](https://ai-navi.app/articles/chatgpt-howto): ChatGPTの始め方を初心者向けに解説。無料登録は5分で完了。アカウント作成手順・プロンプトのコツ・活用例10選を紹介。今すぐ無料で始めましょう。
 - [ChatGPT副業で稼げない5つの原因と対処法【2026年】](https://ai-navi.app/articles/chatgpt-freelance-guide): ChatGPT副業で稼げない主な原因は、AIの文章をそのまま納品する・単価の低い案件だけに応募する・実績を見せられないの3つです。原因別の対処法と、初心者が最初の1件を取るまでの手
@@ -150,6 +150,10 @@
 - [ChatGPTやClaudeで資料・ポスターを作る｜ミリキャンバス連携](https://ai-navi.app/articles/chatgpt-miricanvas): ミリキャンバスのAIコネクターを使うと、ChatGPTやClaudeとの会話からプレゼン資料・SNS投稿・ポスターを作れます。無料会員も作成回数の制限なし。できること、流れ、送られる情報、頼み方の例をまとめました。
 - [チラシをAIで無料作成する手順｜プロンプト例と印刷の注意](https://ai-navi.app/articles/ai-flyer-free): チラシを無料で作るなら、文章はChatGPT、デザインはテンプレートに任せるのが確実です。文字化けや「AIっぽさ」を防ぐ手順、そのまま使えるプロンプト、MiriCanvasとCanvaの選び方、印刷に出す前の確認点をまとめました。
 - [AIポスターを無料で作る方法｜例文とA3・A2に印刷する手順](https://ai-navi.app/articles/ai-poster-free): AIでポスターを無料で作る手順です。文章はChatGPT、レイアウトはテンプレートに分けると、日時や場所をあとから直せます。イベント・店舗・注意書きの例文と、A3より大きく印刷する方法もまとめました。
+- [寒中見舞いの無料テンプレートと文例｜2027年はいつまで？](https://ai-navi.app/articles/kanchu-mimai-template): 寒中見舞いに使える無料テンプレートを、登録なしの日本郵便と、文字を編集できるMiriCanvasで紹介します。2027年は1月8日から2月3日ごろまで。喪中、年賀状の返礼、お詫びの文例もそのまま使えます。
+- [賞状の無料テンプレートと例文｜子ども・スポーツ・社内表彰](https://ai-navi.app/articles/shojo-template-free): 賞状を無料で作れるテンプレートを、PowerPointとMiriCanvasで比べました。子どものお手伝い、スポーツ大会、社内表彰、感謝状の例文と、句読点を付けないなどの書き方、印刷の手順もまとめています。
+- [NotebookLMは無料でどこまで使える？回数制限と有料版の違い](https://ai-navi.app/articles/notebooklm-free): NotebookLM（現在の名前はGemini Notebook）は無料で使えます。チャットは1日50回、音声は1日3回、資料は1冊50件まで。上限が戻る時間、有料版との違い、上限に当たったときの対処法を公式ヘルプで確認しました。
+- [Copilotが使えない・開かないときの対処法｜接続できない原因](https://ai-navi.app/articles/copilot-not-working): Copilotが開かない、接続できない、応答しないときの直し方を、試す順にまとめました。2026年8月からサインインが必須になった点、アプリの修復とリセット、Copilotキーの設定、アンインストールの手順も説明します。
 - [登録なしで使える無料AI画像生成5選｜透かし・商用利用を比較](https://ai-navi.app/articles/ai-image-no-login): アカウント登録なしで使えるAI画像生成を5つ比較しました。Bing、Raphael AI、Duck.ai、Fotor、がぞうやについて、未ログインで試した結果、無料の回数、透かし、商用利用の条件をまとめています。
 - [Canvaの透かしの消し方｜無料で消す方法とProでも消えない原因](https://ai-navi.app/articles/canva-watermark): Canvaで保存しようとすると出る透かしの消し方を、公式ヘルプをもとにまとめました。無料素材への差し替え、1点だけ購入、Canvaプロの3つの方法と、Proなのに透かしが消えないときの原因を説明します。
 - [Colab「セッションが多すぎます」の対処法｜終了方法と同時に使える数](https://ai-navi.app/articles/colab-too-many-sessions): Google Colabで「セッションが多すぎます」と出て接続できないときの対処法です。残っているセッションを終了する手順、一覧にないのに出るときの試し方、2026年12月に増えた同時GPU数の報告をまとめています。
