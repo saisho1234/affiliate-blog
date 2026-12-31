@@ -103,7 +103,7 @@
     <div class="author-avatar"><img src="/images/author-avatar.png" alt="小田 健真" width="52" height="52" style="border-radius:50%;"></div>
     <div class="author-info">
       <div class="author-name">小田 健真</div>
-      <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールを実際に試し、使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
+      <div class="author-bio">ChatGPT・Claude・Geminiなど主要AIを日常的に活用するブロガー。各ツールの使いやすさ・料金・機能をわかりやすく比較・解説しています。</div>
     </div>
   </div>
   <div class="article-hero-img">
@@ -139,7 +139,7 @@
       <li><a href="#compare">他社VPS比較表（ConoHa・さくら・KAGOYA）</a></li>
       <li><a href="#merit">他社より有利な点：回線・お試し・プラン変更</a></li>
       <li><a href="#demerit">契約前に知っておきたい弱点</a></li>
-      <li><a href="#experience">V1プランを1ヶ月使った感想</a></li>
+      <li><a href="#experience">申込後に最初にやる設定</a></li>
       <li><a href="#recommend">向いている人・ほかを選ぶべき人</a></li>
       <li><a href="#howto">申込手順と初期設定のコツ</a></li>
       <li><a href="#faq">よくある質問（FAQ）</a></li>
@@ -270,7 +270,7 @@
       <p>公表している<strong>稼働率は99.99%以上</strong>。OPTAGE・IDC Frontier・NTT Communicationsといった複数のバックボーンにつながっているため、1経路で障害が起きても止まりにくい構成です。EAを24時間動かす用途では、ここが料金差より効いてきます。</p>
 
       <h3>200Mbps共用回線</h3>
-      <p>100Mbps共用が多い価格帯で、ABLENETは<strong>200Mbps共用回線</strong>。共用なので常に200Mbps出るわけではありませんが、上限が高い分、混雑時の落ち込みに余裕があります。サーバー間のファイル転送やAPIを連続で叩く処理では、体感でも速さを感じました。</p>
+      <p>100Mbps共用が多い価格帯で、ABLENETは<strong>200Mbps共用回線</strong>。共用なので常に200Mbps出るわけではありませんが、上限が高い分、混雑時の落ち込みに余裕があります。</p>
 
       <h3>クレカ払いなら10日間無料で試せる</h3>
       <p>クレジットカード払いで申し込むと<strong>10日間の無料お試し</strong>が自動で付きます。期間内にキャンセルすれば料金はかかりません。ConoHaとKAGOYAにはお試し期間がないので、「MT4が自分の環境で安定するか確かめてから払いたい」人にはここが決め手になります。キャンセル忘れを防ぐため、申込日にカレンダーへ9日後の予定を入れておくと安心です。</p>
@@ -335,21 +335,9 @@
 
 
     <!-- ===== セクション6: 体験談 ===== -->
-    <h2 id="experience">V1プランを1ヶ月使った感想</h2>
-    <p><strong>V1プラン（メモリ1.5GB / 2コア / SSD 40GB）</strong>を契約し、開発環境として1ヶ月使いました。</p>
-
-    <h3>申込から利用開始まで</h3>
-    <p>公式サイトで申し込み、クレジットカード情報を入れて完了。<strong>約15分でサーバーが使える状態</strong>になり、SSHの接続情報がメールで届きました。届いたらまず、rootのパスワード変更・一般ユーザー作成・SSH鍵認証への切り替えを済ませておくのがおすすめです。パスワードログインのまま放置すると、総当たり攻撃のログがすぐに溜まります。</p>
-
-    <h3>通信速度</h3>
-    <p><a href="onamae-review">お名前.comのサーバー</a>と比べて、SSHの応答とファイル転送は明らかに速く感じました。PythonスクリプトでAPIを連続して叩いたときも、レスポンスが極端に遅くなる場面はありませんでした。</p>
-
-    <h3>安定性</h3>
-    <p>Node.jsのアプリを常時動かしていましたが、1ヶ月の間<strong>サーバーが落ちたことは一度もありません</strong>でした。</p>
-
-    <h3>気になった点</h3>
-    <p>気になったのは管理パネルの古さくらいです。ただ、日常の操作はほぼSSHで済むので、パネルを開くのは再起動やOS再インストールのときだけでした。</p>
-
+    <h2 id="experience">申込後に最初にやる設定</h2>
+    <p>サーバーの接続情報が届いたら、rootのパスワード変更、一般ユーザーの作成、SSH鍵認証への切り替えを先に済ませてください。パスワードログインのまま放置すると、総当たり攻撃の対象になります。</p>
+    <p>日常の操作はSSHでできます。管理パネルを使うのは、再起動やOSの再インストールのときが中心です。</p>
 
     <!-- ===== セクション7: おすすめな人 ===== -->
     <h2 id="recommend">向いている人・ほかを選ぶべき人</h2>
@@ -432,7 +420,7 @@
   
   <details style="margin:12px 0;padding:16px;background:#fafafa;border-radius:8px;border:1px solid #e5e7eb;">
     <summary style="font-weight:bold;cursor:pointer;">ABLENET VPSの速度は？</summary>
-    <p style="margin-top:12px;">ABLENET VPSは200Mbps共用回線を提供しており、多くの他社VPS（100Mbps）の2倍の速度です。実際にSSH接続やファイル転送を試したところ、レスポンスタイムも安定しており、API通信やFX自動売買など通信速度が重要な用途で体感できるレベルの速さです。</p>
+    <p style="margin-top:12px;">ABLENET VPSは200Mbps共用回線を提供しており、多くの他社VPS（100Mbps）の2倍の速度です。API通信やFX自動売買など、通信速度が重要な用途に向いています。</p>
   </details>
   <details style="margin:12px 0;padding:16px;background:#fafafa;border-radius:8px;border:1px solid #e5e7eb;">
     <summary style="font-weight:bold;cursor:pointer;">他のVPSと比較して安い？</summary>
