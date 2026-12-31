@@ -196,6 +196,13 @@
     localStorage.setItem('af_banner_hidden', String(Date.now() + 24 * 60 * 60 * 1000));
   });
 
+  // 記事側の固定ボタンがある場合は、重なって隠れるので先に消す
+  function hideOldCta() {
+    document.querySelectorAll('#sticky-cta,.sticky-cta,.sticky-cta-mobile,.sticky-mobile-cta,.sp-only').forEach(function (e) {
+      if (getComputedStyle(e).position === 'fixed') e.style.setProperty('display', 'none', 'important');
+    });
+  }
+
   // スクロール30%でスライドイン表示（即表示より離脱が少ない）
   let shown = false;
   function checkScroll() {
@@ -203,6 +210,7 @@
     const scrolled = window.scrollY;
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     if (docHeight > 0 && scrolled / docHeight > 0.3) {
+      hideOldCta();
       bar.style.bottom = '0';
       document.body.style.paddingBottom = bar.offsetHeight + 'px';
       shown = true;
@@ -214,6 +222,7 @@
   // 5秒後にもスクロールしていなければ表示（短い記事対策）
   setTimeout(function() {
     if (!shown) {
+      hideOldCta();
       bar.style.bottom = '0';
       document.body.style.paddingBottom = bar.offsetHeight + 'px';
       shown = true;

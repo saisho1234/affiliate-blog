@@ -427,54 +427,21 @@
  <p>ChatGPTのAdvanced Voice Modeでは、人間に近い自然な音声会話ができます。英語学習・スピーキング練習・ハンズフリー利用など、音声で使いたいならChatGPT一択です。</p>
  <p>日本語音声の精度も年々向上しており、2026年現在では実用的なレベルに達しています。</p>
 
- <!-- 実際に比較 -->
- <h2 id="actual-comparison">実際に同じプロンプトで比較してみた</h2>
- <p>同じプロンプトをClaude（当時のClaude Sonnet 4.5）とChatGPT（GPT-4o）に入力して、出力を比較しました。モデルは更新されていますが、傾向の違いは今も参考になります。</p>
-
- <h3>テスト1: 日本語ビジネスメール作成</h3>
- <div class="prompt-box">
- <p><strong>プロンプト:</strong> 「取引先への納品遅延のお詫びメールを書いてください。丁寧な敬語で。」</p>
+ <!-- 用途別 -->
+ <h2 id="actual-comparison">同じ依頼でも、使える機能はここが違う</h2>
+ <p>文章のうまさは好みで評価が割れるので、ここでは機能の違いで分けます。</p>
+ <div class="compare-table-wrap">
+ <table class="compare-table">
+ <thead><tr><th>頼みたいこと</th><th>Claude</th><th>ChatGPT</th></tr></thead>
+ <tbody>
+ <tr><td><strong>メール・報告書を書く</strong></td><td>できる。Projectsに文体のルールを保存できる</td><td>できる。GPTsやカスタム指示に文体のルールを保存できる</td></tr>
+ <tr><td><strong>コードを書いて動かす</strong></td><td>できる。作った画面はアーティファクトでその場に表示</td><td>できる。Pythonを実行してグラフまで出せる</td></tr>
+ <tr><td><strong>PDFを要約する</strong></td><td>ファイルを添付して依頼</td><td>ファイルを添付して依頼。無料版は添付の回数に上限あり</td></tr>
+ <tr><td><strong>画像を作る</strong></td><td>写真のような画像の生成には非対応</td><td>対応</td></tr>
+ </tbody>
+ </table>
  </div>
- <div class="result-comparison">
- <div class="result-claude">
- <p><strong>Claude の評価: ◎</strong></p>
- <p>敬語の使い方が自然で、実際のビジネスシーンでそのまま使えるレベルの文章を生成。文末表現のバリエーションも豊富で、機械的な印象がない。</p>
- </div>
- <div class="result-chatgpt">
- <p><strong>ChatGPT の評価: ○</strong></p>
- <p>良質な文章を生成するが、やや定型的な表現が多い印象。実用上は問題ないが、Claudeと比べると若干ぎこちなさを感じる場面あり。</p>
- </div>
- </div>
-
- <h3>テスト2: Pythonコードの作成</h3>
- <div class="prompt-box">
- <p><strong>プロンプト:</strong> 「CSVファイルを読み込んで売上集計するPythonコードを書いてください。」</p>
- </div>
- <div class="result-comparison">
- <div class="result-claude">
- <p><strong>Claude の評価: ◎</strong></p>
- <p>エラーハンドリング・コメント・型ヒントまで含めた丁寧なコードを生成。コードの説明も充実していた。</p>
- </div>
- <div class="result-chatgpt">
- <p><strong>ChatGPT の評価: ◎</strong></p>
- <p>同様に高品質なコードを生成。Code Interpreterとの連携でコードをその場で実行・検証できるのはChatGPTの強み。</p>
- </div>
- </div>
-
- <h3>テスト3: 長文PDF（20ページ）の要約</h3>
- <div class="prompt-box">
- <p><strong>プロンプト:</strong> 「この論文（20ページ）の要点を3つにまとめてください。」</p>
- </div>
- <div class="result-comparison">
- <div class="result-claude">
- <p><strong>Claude の評価: ◎</strong></p>
- <p>200,000トークンのコンテキストで長文PDFも丸ごと処理可能。論文の核心を的確に捉えた要約を生成。</p>
- </div>
- <div class="result-chatgpt">
- <p><strong>ChatGPT の評価: ○</strong></p>
- <p>128,000トークンまで対応。20ページ程度であれば問題なく処理できるが、超長文になるとClaudeが有利。</p>
- </div>
- </div>
+ <p>迷ったら、普段書いているメールを1通、両方に同じ文面で頼んでみてください。直す箇所が少なかったほうが、あなたの仕事に合っています。どちらも無料版で試せます。</p>
 
  <!-- CTA② -->
  <div style="background:#f5f0ff;border-radius:12px;padding:20px;margin:24px 0;text-align:center;">

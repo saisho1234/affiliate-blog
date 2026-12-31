@@ -495,62 +495,21 @@
  <h3>3. 有料版にするか決める</h3>
  <p>無料版の制限に週に何度も当たるようになったら、Plusを検討する時期です。たまにしか当たらないなら、時間を置くだけで足ります。</p>
 
- <h2 id="ai-battle">ChatGPT vs Claude vs Gemini 実際に比べた</h2>
- <p>「どのAIが一番いいの？」という疑問に答えるため、同じ5つのタスクをChatGPT・Claude・Geminiに実際にやらせて比較しました。</p>
-
- <h3>比較タスクと結果</h3>
+ <h2 id="ai-battle">ChatGPT・Claude・Geminiの使い分け</h2>
+ <p>3つとも、要約・メール・コード作成は無料版でこなせます。差が出るのは、文章のほかに何ができるかです。</p>
  <div class="compare-table-wrap">
  <table class="compare-table">
- <thead>
- <tr>
- <th>タスク</th>
- <th>ChatGPT</th>
- <th>Claude<br>（比較時はSonnet 4.5）</th>
- <th>Gemini<br>（比較時は2.0 Pro）</th>
- <th>勝者</th>
- </tr>
- </thead>
+ <thead><tr><th>やりたいこと</th><th>向いているAI</th><th>理由</th></tr></thead>
  <tbody>
- <tr>
- <td><strong>文章要約</strong><br>（3,000字のビジネス記事）</td>
- <td>要点を的確に抽出。箇条書きで見やすい。やや機械的な文体</td>
- <td>自然な日本語で流れるように要約。ニュアンスの保持が最も優秀</td>
- <td>要点はカバーするが、日本語の自然さでClaudeに劣る</td>
- <td>Claude</td>
- </tr>
- <tr>
- <td><strong>コード生成</strong><br>（PythonでCSV集計）</td>
- <td>動作するコードを即座に生成。説明も丁寧</td>
- <td>コードの品質・可読性が高く、エラー処理も含む</td>
- <td>基本的なコードは生成できるが、エラー処理が省かれることがある</td>
- <td>引き分け<br>（ChatGPT/Claude）</td>
- </tr>
- <tr>
- <td><strong>創作文</strong><br>（短編小説の書き出し）</td>
- <td>安定した品質。読みやすいが個性はやや薄い</td>
- <td>文体が豊かで情景描写が秀逸。感情表現が自然</td>
- <td>ストーリーの展開は良いが、日本語表現のこなれ感でClaude/ChatGPTに劣る</td>
- <td>Claude</td>
- </tr>
- <tr>
- <td><strong>データ分析</strong><br>（売上データの傾向把握）</td>
- <td>コード実行機能でグラフまで生成可能。最も高機能</td>
- <td>分析の観点・示唆が豊富。テキストでの説明が詳細</td>
- <td>リアルタイムデータとの連携が強み。Google スプレッドシート連携が便利</td>
- <td>ChatGPT<br>（コード実行込み）</td>
- </tr>
- <tr>
- <td><strong>日本語文章校正</strong><br>（ビジネスメール1,000字）</td>
- <td>誤字脱字・敬語の修正は正確。ただしニュアンスの改善提案はやや少ない</td>
- <td>誤字修正＋文体のこなれ感・敬語の微妙なニュアンスまで提案。最も自然な仕上がり</td>
- <td>基本的な校正はできるが、日本語の細かいニュアンス把握でClaude/ChatGPTに劣る</td>
- <td>Claude</td>
- </tr>
+ <tr><td><strong>売上データの集計・グラフ化</strong></td><td>ChatGPT</td><td>会話の中でPythonを実行し、グラフまで出せる</td></tr>
+ <tr><td><strong>長い文書を読み込んで相談する</strong></td><td>Claude</td><td>Projectsに資料と指示をまとめておける</td></tr>
+ <tr><td><strong>GmailやGoogleドキュメントと一緒に使う</strong></td><td>Gemini</td><td>Googleのサービスと連携できる</td></tr>
+ <tr><td><strong>画像を作る</strong></td><td>ChatGPT・Gemini</td><td>どちらも無料版で作れる（回数に上限あり）</td></tr>
  </tbody>
  </table>
  </div>
 
- <h3>総合評価と「どんな人に向いているか」</h3>
+ <h3>どんな人に向いているか</h3>
  <div class="tools-grid" style="margin: 16px 0;">
  <div class="tool-card">
  <div class="tool-card-header"><div class="tool-icon"></div><h3>ChatGPT が向いている人</h3></div>
