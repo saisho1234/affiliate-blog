@@ -1,3 +1,10 @@
+// EMEAO!の年末年始停止中（2027-01-04 0:00まで）だけ翻訳代行の広告を隠す。期限後は自動で再表示
+(function () {
+  if (Date.now() >= Date.parse('2027-01-04T00:00:00+09:00')) return;
+  document.querySelectorAll('a[href*="4BGR93+4V1GMQ"]').forEach(function (a) {
+    if (a.parentElement.tagName === 'DIV') a.parentElement.style.display = 'none';
+  });
+})();
 /**
  * ai-navi.app 常時表示アフィリエイトバナー v2
  * スクロール30%後に表示（即表示よりCTR向上）
