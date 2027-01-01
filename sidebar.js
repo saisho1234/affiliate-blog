@@ -41,6 +41,9 @@
     honyaku: { name: '翻訳機 ポケトーク', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259D%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%2BS2' },
     epad:    { name: '電子メモパッド', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%259B%25BB%25E5%25AD%2590%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589' },
     shojo:   { name: '賞状用紙', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E8%25B3%259E%25E7%258A%25B6%25E7%2594%25A8%25E7%25B4%2599%2BA4' },
+    tepra:   { name: 'テプラ PRO', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2586%25E3%2583%2597%25E3%2583%25A9%2BPRO%2B%25E6%259C%25AC%25E4%25BD%2593' },
+    scan:    { name: 'ScanSnap', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DScanSnap' },
+    shred:   { name: '家庭用シュレッダー', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2B%25E5%25AE%25B6%25E5%25BA%25AD%25E7%2594%25A8' },
   };
 
   // ─── ページ別プログラム選択 ──────────────────────────
@@ -48,7 +51,13 @@
   let sub_a8  = A8.notta;
   let amz     = AMZ.book;
 
-  if (path.includes('honyakuki')) {
+  if (path.includes('tepra-')) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.tepra;
+  } else if (path.includes('scansnap')) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.scan;
+  } else if (path.includes('shredder')) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.shred;
+  } else if (path.includes('honyakuki')) {
     main_a8 = A8.yaraku; sub_a8 = A8.miricanvas; amz = AMZ.honyaku;
   } else if (path.includes('writing-tablet')) {
     main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.epad;
