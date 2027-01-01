@@ -54,7 +54,7 @@
   <!-- レビュー記事 -->
   <url><loc>https://ai-navi.app/articles/awarefy-review</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/aiarty-review</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/copilot-review</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai-navi.app/articles/copilot-review</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/midjourney-review</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/notion-ai-review</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/bunken-review</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -183,7 +183,7 @@
   </url>
   <url>
     <loc>https://ai-navi.app/articles/genspark-howto</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://ai-navi.app/articles/felo-howto</loc>
@@ -198,7 +198,7 @@
     <lastmod>2026-11-25</lastmod>
   </url>
   <url><loc>https://ai-navi.app/articles/ai-no-login</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-navi.app/articles/copilot-chat-migration</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-navi.app/articles/copilot-chat-migration</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai-navi.app/articles/anker-powerconf-h700-successor</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/ic-recorder-transcription</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai-navi.app/articles/plaud-note-accessories</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
