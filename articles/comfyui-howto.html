@@ -3,10 +3,10 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>ComfyUIの使い方【2026年】導入から画像生成まで初心者向け | AI navi</title>
- <meta name="description" content="ComfyUIの使い方を初心者向けに解説。Windowsへの導入方法、Colab・クラウドで使う方法、ノード画面の見方、最初の画像生成、ワークフロー保存、ComfyUI Manager、よくあるエラーの対処までまとめました。">
- <meta property="og:title" content="ComfyUIの使い方【2026年】導入から画像生成まで初心者向け">
- <meta property="og:description" content="ComfyUIの使い方を初心者向けに解説。Windowsへの導入方法、Colab・クラウドで使う方法、ノード画面の見方、最初の画像生成、ワークフロー保存、ComfyUI Manager、よくあるエラーの対処までまとめました。">
+ <title>ComfyUIのインストール方法と使い方｜Windows・Mac対応【2027年】 | AI navi</title>
+ <meta name="description" content="ComfyUIのインストール手順を公式の最新情報で解説。Comfy Desktopなら初回の画面に従うだけで入ります。Windows・Macの必要条件、ポータブル版、最初の1枚の作り方、Managerの入れ方、よくあるエラーも。">
+ <meta property="og:title" content="ComfyUIのインストール方法と使い方｜Windows・Mac対応【2027年】">
+ <meta property="og:description" content="ComfyUIのインストール手順を公式の最新情報で解説。Comfy Desktopなら初回の画面に従うだけで入ります。Windows・Macの必要条件、ポータブル版、最初の1枚の作り方、Managerの入れ方、よくあるエラーも。">
  <meta property="og:url" content="https://ai-navi.app/articles/comfyui-howto">
  <meta property="og:image" content="https://ai-navi.app/images/og/stable-diffusion-guide.png">
  <meta property="og:image:width" content="1200">
@@ -23,10 +23,10 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "ComfyUIの使い方【2026年】導入から画像生成まで初心者向け",
+    "headline": "ComfyUIのインストール方法と使い方｜Windows・Mac対応【2027年】",
     "image": "https://ai-navi.app/images/og/stable-diffusion-guide.png",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2027-01-01",
     "author": {"@type": "Person", "name": "小田 健真", "url": "https://ai-navi.app/about"},
     "publisher": {"@type": "Organization", "name": "AI navi", "url": "https://ai-navi.app"}
   }
@@ -64,10 +64,11 @@
 
 <div class="article-wrap">
  <div class="article-header">
- <h1>ComfyUIの使い方【2026年】導入から画像生成まで初心者向け</h1>
+ <h1>ComfyUIのインストール方法と使い方｜Windows・Mac対応【2027年】</h1>
 
  <div class="article-meta">
  <span>2026年12月5日</span>
+ <span>最終更新: 2027年1月1日</span>
  <span>約7,000字</span>
  </div>
  <p style="font-size:0.85em;color:#666;margin:8px 0 0;">【PR】※広告を含みます</p>
@@ -88,7 +89,8 @@
  <h3>先に結論</h3>
  <ul>
  <li>ComfyUIは、画像生成の処理を<strong>「ノード」というブロックをつないで組み立てる</strong>無料のツール</li>
- <li>Windowsなら<strong>Comfy Desktop（インストーラー）</strong>か<strong>ポータブル版（解凍して起動）</strong>で導入するのが手早い</li>
+ <li>初めてなら<strong>Comfy Desktop</strong>を選ぶ。<strong>comfy.org/download</strong>から入手し、<a href="#desktop">5つの手順</a>で使い始められる</li>
+ <li>必要なのは<strong>Windows 10以降</strong>か、<strong>macOS 13以降のMac（M1以降）</strong>と、約5GBの空き容量（画像用のモデルは別）</li>
  <li>最初はゼロから組まず、<strong>用意されたワークフローを読み込んで動かす</strong>のが近道</li>
  <li>GPU付きPCがないなら、<strong>ブラウザで使えるクラウドサービス</strong>を選ぶほうが現実的</li>
  </ul>
@@ -99,6 +101,7 @@
  <ol>
  <li><a href="#what">ComfyUIとは</a></li>
  <li><a href="#install">導入方法は3通り</a></li>
+ <li><a href="#desktop">Comfy Desktopのインストール手順</a></li>
  <li><a href="#screen">画面の見方（ノードとワークフロー）</a></li>
  <li><a href="#first">最初の1枚を生成する手順</a></li>
  <li><a href="#workflow">ワークフローの読み込みと保存</a></li>
@@ -125,9 +128,24 @@
  <tr><td style="padding:10px;border:1px solid #e2e8f0;">クラウドサービス</td><td style="padding:10px;border:1px solid #e2e8f0;">月額制・従量制</td><td style="padding:10px;border:1px solid #e2e8f0;">低</td><td style="padding:10px;border:1px solid #e2e8f0;">PCのスペックに自信がない人</td></tr>
  </table>
 
- <h3>方法1. Windowsにインストールする</h3>
- <p>Windowsでは、公式に次の2つの入れ方が用意されています。</p>
- <p><strong>Comfy Desktop（おすすめ）</strong>：公式がいちばんに推しているインストーラー形式です。WindowsとmacOSに対応しており、ダウンロードしたインストーラーを実行するだけで導入できます。ComfyUI Manager（後述）も最初から入っています。</p>
+ <h3 id="desktop">方法1. Comfy Desktopを入れる（初めての人向け）</h3>
+ <p>公式ドキュメントは、初めての人にComfy Desktopを勧めています。</p>
+ <table>
+ <tr><th>OS</th><th>必要な条件</th></tr>
+ <tr><td>Windows</td><td>Windows 10以降。NVIDIAかAMDのGPUを推奨（必須ではない）</td></tr>
+ <tr><td>Mac</td><td>macOS 13以降、Appleシリコン（M1以降）</td></tr>
+ <tr><td>Linux</td><td>x64。Ubuntu 22.04以降を推奨</td></tr>
+ <tr><td>空き容量</td><td>Windowsは1つの環境につき4.85GB以上。モデルの保存には別の容量が必要</td></tr>
+ </table>
+ <ol>
+ <li><strong>入手する：</strong><a href="https://www.comfy.org/download" target="_blank" rel="nofollow noopener">comfy.org/download</a>を開き、「DOWNLOAD DESKTOP」を押す</li>
+ <li><strong>入れる：</strong>Windowsは.exeを実行する。Macは.dmgを開き、アプリを「アプリケーション」へ移す</li>
+ <li><strong>確認する：</strong>初回の画面で、見つかったGPU・保存先・ダウンロードの大きさを見る。最初は設定を変えなくてよい</li>
+ <li><strong>同意して始める：</strong>利用規約の欄にチェックを入れて、インストールを進める。利用データの送信と試験機能の2つの欄は任意</li>
+ <li><strong>待つ：</strong>ホームに進み具合が出る。「Running」になると、ComfyUIの画面が開く</li>
+ </ol>
+ <p>GPUの欄に「No GPU acceleration」と出たら、CPUで動く設定です。使えますが、画像ができるまで時間がかかります。Macで初回に警告が出たときは、「システム設定」→「プライバシーとセキュリティ」→「このまま開く」を選びます。</p>
+ <h3 id="portable">ポータブル版を入れる（Windows・慣れた人向け）</h3>
  <p><strong>ポータブル版</strong>：圧縮ファイルを解凍して、中のバッチファイルを起動するだけで使える形式です。Pythonが同梱されているので、別途インストールする必要がありません。手順は次のとおりです。</p>
  <ol>
  <li>GitHubの公式リポジトリから、自分のGPUに合ったパッケージをダウンロードする（NVIDIA用・AMD用・Intel用などに分かれています）</li>
@@ -264,11 +282,12 @@
  <div class="faq-item"><div class="faq-q">Q. 他の人が作ったワークフローはどうやって使いますか？</div><div class="faq-a">ComfyUIで生成された画像やJSONファイルをキャンバスにドラッグ＆ドロップすると読み込めます。足りないカスタムノードはComfyUI Managerで、足りないモデルは個別にダウンロードして補います。</div></div>
 
  <div style="margin:32px 0;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:0.88em;">
- <p style="margin:0 0 8px;"><strong>参考にした公式情報</strong>（2026年12月5日時点で確認）</p>
+ <p style="margin:0 0 8px;"><strong>参考にした公式情報</strong>（2027年1月1日に導入方法を再確認）</p>
  <ul style="margin:0;padding-left:20px;">
  <li><a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="nofollow noopener">ComfyUI 公式GitHubリポジトリ</a></li>
  <li><a href="https://www.comfy.org/" target="_blank" rel="nofollow noopener">Comfy 公式サイト（comfy.org）</a></li>
  <li><a href="https://docs.comfy.org/installation/system_requirements" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：システム要件</a></li>
+ <li><a href="https://docs.comfy.org/installation/desktop/install" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：Comfy Desktopの導入</a></li>
  <li><a href="https://docs.comfy.org/installation/comfyui_portable_windows" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：Windowsポータブル版</a></li>
  <li><a href="https://docs.comfy.org/get_started/first_generation" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：最初の画像生成</a></li>
  <li><a href="https://docs.comfy.org/interface/shortcuts" target="_blank" rel="nofollow noopener">ComfyUI公式ドキュメント：ショートカット</a></li>
