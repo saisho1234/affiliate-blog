@@ -38,6 +38,9 @@
     desk:    { name: 'デスク・リモートワーク用品', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%25AA%25E3%2583%25A2%25E3%2583%25BC%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2B%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF' },
     book:    { name: 'AI活用 おすすめ本', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DAI%2B%25E6%25B4%25BB%25E7%2594%25A8%2B%25E6%259C%25AC' },
     speaker: { name: 'スマートスピーカー おすすめ', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B9%25E3%2583%2594%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC' },
+    honyaku: { name: '翻訳機 ポケトーク', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%259D%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%2BS2' },
+    epad:    { name: '電子メモパッド', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E9%259B%25BB%25E5%25AD%2590%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589' },
+    shojo:   { name: '賞状用紙', kw: 'Amazon で探す →', url: '//af.moshimo.com/af/c/click?a_id=5791508&p_id=170&pc_id=185&pl_id=4062&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E8%25B3%259E%25E7%258A%25B6%25E7%2594%25A8%25E7%25B4%2599%2BA4' },
   };
 
   // ─── ページ別プログラム選択 ──────────────────────────
@@ -45,7 +48,13 @@
   let sub_a8  = A8.notta;
   let amz     = AMZ.book;
 
-  if (path.includes('shukatsu') || path.includes('kimisuka')) {
+  if (path.includes('honyakuki')) {
+    main_a8 = A8.yaraku; sub_a8 = A8.miricanvas; amz = AMZ.honyaku;
+  } else if (path.includes('writing-tablet')) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.notta; amz = AMZ.epad;
+  } else if (path.includes('shojo-paper')) {
+    main_a8 = A8.miricanvas; sub_a8 = A8.irusiru; amz = AMZ.shojo;
+  } else if (path.includes('shukatsu') || path.includes('kimisuka')) {
     // 2026-12-21: 就活記事はキミスカ(無料登録700円・EPC442円)を先頭に
     main_a8 = A8.kimisuka; sub_a8 = A8.dmm; amz = null;
   } else if (/presentation|gamma-howto/.test(path)) {
