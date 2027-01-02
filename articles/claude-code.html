@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Claude Codeの使い方と料金｜Windows・Macのインストール手順【2027年】 | AI navi</title>
+ <meta name="description" content="Claude Codeは無料プランでは使えず、月20ドルのProからです。Windows・Mac・VS Code・デスクトップアプリの入れ方、「claudeが認識されない」ときの直し方、最初に送る日本語の指示、料金プランの選び方を公式情報で解説します。">
+ <meta name="keywords" content="Claude Code, Claude Code 使い方, Claude Code 料金, Claude Code インストール, Claude Code Windows, Claude Code 無料">
+ <meta property="og:title" content="Claude Codeの使い方と料金｜Windows・Macのインストール手順【2027年】">
+ <meta property="og:url" content="https://ai-navi.app/articles/claude-code">
+ <meta property="og:image" content="https://ai-navi.app/og-image.png">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="AI navi">
+ <meta property="og:description" content="Claude Codeは無料プランでは使えず、月20ドルのProからです。Windows・Mac・VS Code・デスクトップアプリの入れ方、「claudeが認識されない」ときの直し方、最初に送る日本語の指示、料金プランの選び方を公式情報で解説します。">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Claude Codeの使い方と料金｜Windows・Macのインストール手順【2027年】">
+ <meta name="twitter:description" content="Claude Codeは無料プランでは使えず、月20ドルのProからです。Windows・Mac・VS Code・デスクトップアプリの入れ方、「claudeが認識されない」ときの直し方、最初に送る日本語の指示、料金プランの選び方を公式情報で解説します。">
+ <meta name="twitter:image" content="https://ai-navi.app/og-image.png">
+ <link rel="canonical" href="https://ai-navi.app/articles/claude-code">
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../style.css?v=2026122701">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Claude Codeの使い方と料金｜Windows・Macのインストール手順【2027年】","image":"https://ai-navi.app/og-image.png","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"小田 健真","url":"https://ai-navi.app/about"},"publisher":{"@type":"Organization","name":"AI navi","logo":{"@type":"ImageObject","url":"https://ai-navi.app/og-image.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://ai-navi.app/"},{"@type":"ListItem","position":2,"name":"Claudeの使い方","item":"https://ai-navi.app/articles/claude-howto"},{"@type":"ListItem","position":3,"name":"Claude Codeの使い方と料金","item":"https://ai-navi.app/articles/claude-code"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claude Codeは無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えません。公式ドキュメントでは、無料のClaudeプランにClaude Codeは含まれないと説明されています。いちばん安いのは月20ドル（年払いなら月17ドル）のProです。"}},{"@type":"Question","name":"Claude Codeの料金は月いくらですか？","acceptedAnswer":{"@type":"Answer","text":"Proが月20ドル、Maxが月100ドル、Ultraが月200ドルです（税別、2027年1月2日確認）。1ドル150円で計算すると、約3,000円、約15,000円、約30,000円です。"}},{"@type":"Question","name":"プログラミングの経験がなくても使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。黒い画面（ターミナル）が苦手な人は、デスクトップアプリのCodeタブから始めるのが簡単です。ただし、できあがったものが正しいかは自分で確かめる必要があります。"}},{"@type":"Question","name":"Claude Codeは日本語で使えますか？","acceptedAnswer":{"@type":"Answer","text":"日本語で指示でき、日本語で返事が来ます。操作用のコマンドやエラーの一部は英語で表示されます。"}},{"@type":"Question","name":"Windowsでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。Windows 10（1809以降）かWindows Server 2019以降に対応し、メモリは4GB以上が必要です。管理者として実行する必要はありません。"}},{"@type":"Question","name":"Node.jsのインストールは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"公式がすすめるインストール方法なら不要です。デスクトップアプリにもClaude Codeが含まれています。"}}]}
+</script>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zqftdeno48");</script>
+</head>
+<body>
+
+<header>
+ <nav>
+ <a class="logo" href="/">AI <span>navi</span></a>
+ <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('nav-open')" aria-label="メニュー">
+ <span></span><span></span><span></span>
+ </button>
+ <ul>
+ <li><a href="/#ranking">ランキング</a></li>
+ <li><a href="/#compare">比較表</a></li>
+ <li><a href="claude-review">Claude</a></li>
+ <li><a href="chatgpt-review">ChatGPT</a></li>
+ <li><a href="/all-articles">記事一覧</a></li>
+ <li><a href="../diagnosis">AI診断</a></li>
+ </ul>
+ </nav>
+</header>
+
+<div class="breadcrumb">
+ <a href="/">ホーム</a> &gt; <a href="/articles/claude-howto">Claudeの使い方</a> &gt; Claude Codeの使い方と料金
+</div>
+
+<div class="article-wrap">
+ <div class="article-header">
+ <h1>Claude Codeの使い方と料金｜Windows・Macのインストール手順【2027年】</h1>
+ <div class="article-meta"><span>2027年1月2日</span></div>
+ </div>
+ <div class="affiliate-disc">本記事はアフィリエイト広告（A8.net等）を利用しています。リンクから申込みがあると、当サイトに報酬が発生することがあります。</div>
+ <div class="summary-box">
+ <h2 style="margin-top:0;font-size:1.1em;">結論：無料では使えない。初めてなら月20ドルのProとデスクトップアプリ</h2>
+ <ul>
+ <li><strong>料金</strong>：Pro 月20ドル（約3,000円）から。<a href="#price">プランの選び方</a></li>
+ <li><strong>初心者</strong>：<a href="#install">デスクトップアプリ</a>なら、黒い画面を使わずに始められる</li>
+ <li><strong>Windowsで入れる</strong>：PowerShellに <code>irm https://claude.ai/install.ps1 | iex</code> を貼る</li>
+ <li><strong>「claudeが認識されない」</strong>：<a href="#error">PATHの設定</a>を直し、画面を開き直す</li>
+ </ul>
+ </div>
+
+ <div class="article-toc">
+ <h2>目次</h2>
+ <ol>
+ <li><a href="#about">Claude Codeとは？普通のClaudeとの違い</a></li>
+ <li><a href="#price">料金｜どのプランを選ぶ？</a></li>
+ <li><a href="#install">インストール方法</a></li>
+ <li><a href="#error">「claudeが認識されない」などの直し方</a></li>
+ <li><a href="#howto">使い方｜最初の3ステップ</a></li>
+ <li><a href="#prompt">日本語の指示の例</a></li>
+ <li><a href="#safe">安全に使うための設定</a></li>
+ <li><a href="#save">上限に当たりにくくするコツ</a></li>
+ <li><a href="#faq">よくある質問</a></li>
+ </ol>
+ </div>
+
+ <div class="article-body">
+ <h2 id="about">Claude Codeとは？普通のClaudeとの違い</h2>
+ <p>Claude Codeは、パソコンの中のファイルを直接読み書きできるAIです。「このフォルダの写真を日付ごとに分けて」「サイトの文字を大きくして」と頼むと、自分でファイルを探し、書き換え、動くかどうかまで確かめます。</p>
+ <div class="table-wrapper">
+<table class="comparison-table">
+<thead><tr><th></th><th>普通のClaude（チャット）</th><th>Claude Code</th></tr></thead>
+<tbody>
+<tr><td>得意なこと</td><td>相談、文章作り、要約</td><td>プログラム作り、ファイルの整理や修正</td></tr>
+<tr><td>ファイル</td><td>自分で貼り付けるか添付する</td><td>パソコンのフォルダを自分で読む</td></tr>
+<tr><td>使う場所</td><td>ブラウザ、スマホ</td><td>パソコン（アプリ、ターミナル、VS Codeなど）</td></tr>
+<tr><td>無料プラン</td><td>使える</td><td><strong>使えない</strong></td></tr>
+</tbody>
+</table>
+</div>
+ <p>文章の相談だけなら、無料の<a href="/articles/claude-howto">普通のClaude</a>で足ります。</p>
+
+ <h2 id="price">料金｜どのプランを選ぶ？</h2>
+ <div class="table-wrapper">
+<table class="comparison-table">
+<thead><tr><th>プラン</th><th>月額（税別）</th><th>1ドル150円の場合</th><th>向いている人</th></tr></thead>
+<tbody>
+<tr><td><strong>Pro</strong></td><td>20ドル（年払いは月17ドル）</td><td>約3,000円</td><td>初めての人、週に数回使う人</td></tr>
+<tr><td><strong>Max</strong></td><td>100ドル</td><td>約15,000円</td><td>Proの上限に毎日当たる人</td></tr>
+<tr><td><strong>Ultra</strong></td><td>200ドル</td><td>約30,000円</td><td>1日中、仕事で使う人</td></tr>
+</tbody>
+</table>
+</div>
+ <p>ProとMaxで使える量は、5時間ごとと週ごとの2つの上限で決まります。Ultraは、本人確認が済んだアカウントなら5時間ごとの上限がなく、週ごとの上限だけです。チャットで使った分も同じ枠から減ります。いきなり年払いにせず、<strong>月払いのProで1か月試す</strong>のが失敗しにくい選び方です。各プランの細かい差は<a href="/articles/claude-pricing">Claudeの料金プラン比較</a>にまとめています。</p>
+ <p>使った分だけ払うAPIでも使えますが、金額が読みにくいので、個人の最初の1か月には向きません。公式によると、企業での平均は1人あたり月150〜250ドルです。</p>
+
+ <h2 id="install">インストール方法</h2>
+ <div class="table-wrapper">
+<table class="comparison-table">
+<thead><tr><th>方法</th><th>向いている人</th></tr></thead>
+<tbody>
+<tr><td>デスクトップアプリ</td><td>初めての人、黒い画面が苦手な人</td></tr>
+<tr><td>ターミナル</td><td>全部の機能を使いたい人</td></tr>
+<tr><td>VS Codeの拡張機能</td><td>ふだんVS CodeやCursorで書いている人</td></tr>
+</tbody>
+</table>
+</div>
+ <h3>デスクトップアプリ（いちばん簡単）</h3>
+ <ol>
+ <li><a href="https://code.claude.com/docs/ja/desktop-quickstart" target="_blank" rel="noopener">公式の案内ページ</a>から、WindowsかMac用のアプリを入れる</li>
+ <li>有料プランのアカウントでログインする</li>
+ <li>サイドバー上部の「Code」を開き、作業するフォルダを選ぶ</li>
+ </ol>
+ <h3>Windows（ターミナル）</h3>
+ <p>スタートメニューで「PowerShell」を検索して開き、次の1行を貼り付けてEnterを押します。管理者で開く必要はありません。</p>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">irm https://claude.ai/install.ps1 | iex</pre>
+ <p>進み具合は表示されません。終わったら<strong>新しい画面を開き</strong>、<code>claude --version</code> と打ちます。番号が出れば成功です。</p>
+ <h3>Mac・Linux（ターミナル）</h3>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">curl -fsSL https://claude.ai/install.sh | bash</pre>
+ <h3>VS Code・Cursor</h3>
+ <p>拡張機能の画面で「Claude Code」を検索して入れます。VS Codeは1.94.0以上が必要です。似た名前の拡張機能があるので、発行元がAnthropicかを確認してください。</p>
+
+ <h2 id="error">「claudeが認識されない」などの直し方</h2>
+ <div class="table-wrapper">
+<table class="comparison-table">
+<thead><tr><th>出る表示</th><th>原因と直し方</th></tr></thead>
+<tbody>
+<tr><td>'claude' is not recognized<br>command not found: claude</td><td>置き場所がパソコンに登録されていない。下の手順で直す</td></tr>
+<tr><td>'irm' is not recognized</td><td>PowerShellではなくコマンドプロンプトを使っている。PowerShellで開き直す</td></tr>
+<tr><td>The token '&amp;&amp;' is not a valid…</td><td>コマンドプロンプト用の1行をPowerShellに貼っている。上のWindows用の1行を使う</td></tr>
+<tr><td>does not support 32-bit Windows</td><td>「Windows PowerShell (x86)」を開いている。x86と付かない方を開く</td></tr>
+<tr><td>running scripts is disabled</td><td>npmで入れた場合に出やすい。上のWindows用の1行で入れ直す</td></tr>
+<tr><td>403のエラー</td><td>会社の回線などで止められている可能性がある。別の回線で試す</td></tr>
+</tbody>
+</table>
+</div>
+ <h3>Windowsで置き場所を登録する手順</h3>
+ <p>PowerShellに次の2行を貼り付けて実行し、画面を閉じて開き直します。</p>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')
+[Environment]::SetEnvironmentVariable('PATH', ("$currentPath;$env:USERPROFILE\.local\bin" -replace ';+', ';').TrimStart(';'), 'User')</pre>
+ <p>VS Codeの中のターミナルで出る場合は、VS Codeごと閉じて開き直してください。</p>
+
+ <h2 id="howto">使い方｜最初の3ステップ</h2>
+ <ol>
+ <li><strong>作業するフォルダで開く</strong>：ターミナルなら <code>cd フォルダの場所</code> のあとに <code>claude</code> と打つ</li>
+ <li><strong>ログインする</strong>：初回はブラウザが開くので、有料プランのアカウントで入る</li>
+ <li><strong>日本語で頼む</strong>：最初は「このフォルダに何があるか説明して」のように、書き換えない頼み方で試す</li>
+ </ol>
+ <div class="table-wrapper">
+<table class="comparison-table">
+<thead><tr><th>コマンド</th><th>できること</th></tr></thead>
+<tbody>
+<tr><td><code>/help</code></td><td>使えるコマンドの一覧を見る</td></tr>
+<tr><td><code>/clear</code></td><td>会話を新しくする。別の作業に移るときに使う</td></tr>
+<tr><td><code>/usage</code></td><td>今週あとどれくらい使えるかを見る</td></tr>
+<tr><td><code>/resume</code></td><td>前の会話の続きから始める</td></tr>
+<tr><td><code>/login</code></td><td>アカウントを切り替える</td></tr>
+</tbody>
+</table>
+</div>
+
+ <h2 id="prompt">日本語の指示の例</h2>
+ <p>「何を・どうしたい・やってはいけないこと」の3つを書くと、思いどおりになりやすくなります。</p>
+ <h3>ファイルの整理</h3>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">このフォルダの写真を、撮影した年と月ごとのフォルダに分けてください。ファイルは消さないでください。動かす前に、どう分けるかを一覧で見せてください。</pre>
+ <h3>簡単なホームページ作り</h3>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">カフェを紹介する1ページのホームページを作ってください。メニュー、営業時間、地図を載せる場所を入れてください。スマホで見やすくしてください。</pre>
+ <h3>エラーの修正</h3>
+ <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:46px 16px 14px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.92em;line-height:1.75;">次のエラーが出ます。まず原因を説明し、直し方を2つ出してください。私が選ぶまで、ファイルは書き換えないでください。
+（ここにエラーの文を貼る）</pre>
+
+ <h2 id="safe">安全に使うための設定</h2>
+ <p>Claude Codeは実際にファイルを書き換えます。今の版では、ターミナルとVS Codeで始めると、<strong>確認を省いて進める「auto」</strong>になることがあります（危ない操作かどうかの自動チェックは付きます）。最初は自分で確認できる設定に変えておきましょう。</p>
+ <ul>
+ <li><strong>Shift＋Tab</strong>で、許可の出し方を切り替えられる</li>
+ <li><strong>最初から確認ありで始める</strong>：<code>claude --permission-mode default</code></li>
+ <li><strong>計画だけ先に見る</strong>：<code>claude --permission-mode plan</code></li>
+ <li>大事なファイルは、先にコピーを取る</li>
+ <li>パスワードや顧客の情報が入ったフォルダでは使わない。会社のパソコンなら、先に会社の決まりを確認する</li>
+ </ul>
+
+ <h2 id="save">上限に当たりにくくするコツ</h2>
+ <ul>
+ <li>作業が変わったら <code>/clear</code> で会話を新しくする。長い会話ほど、1回で使う量が増える</li>
+ <li>「全部直して」ではなく、直すファイルと場所を書く</li>
+ <li><code>/usage</code> で残りを見て、大きな作業は余裕のある日に回す</li>
+ </ul>
+ <p>上限に当たったときの待ち時間は、<a href="/articles/claude-message-limit">Claudeの上限がリセットされる時間</a>で説明しています。</p>
+
+
+ <h2 id="faq">よくある質問</h2>
+ <div class="faq-list">
+ <div class="faq-item">
+ <div class="faq-q">Claude Codeは無料で使えますか？</div>
+ <div class="faq-a">使えません。公式ドキュメントでは、無料のClaudeプランにClaude Codeは含まれないと説明されています。いちばん安いのは月20ドル（年払いなら月17ドル）のProです。</div>
+ </div>
+ <div class="faq-item">
+ <div class="faq-q">Claude Codeの料金は月いくらですか？</div>
+ <div class="faq-a">Proが月20ドル、Maxが月100ドル、Ultraが月200ドルです（税別、2027年1月2日確認）。1ドル150円で計算すると、約3,000円、約15,000円、約30,000円です。</div>
+ </div>
+ <div class="faq-item">
+ <div class="faq-q">プログラミングの経験がなくても使えますか？</div>
+ <div class="faq-a">使えます。黒い画面（ターミナル）が苦手な人は、デスクトップアプリのCodeタブから始めるのが簡単です。ただし、できあがったものが正しいかは自分で確かめる必要があります。</div>
+ </div>
+ <div class="faq-item">
+ <div class="faq-q">Claude Codeは日本語で使えますか？</div>
+ <div class="faq-a">日本語で指示でき、日本語で返事が来ます。操作用のコマンドやエラーの一部は英語で表示されます。</div>
+ </div>
+ <div class="faq-item">
+ <div class="faq-q">Windowsでも使えますか？</div>
+ <div class="faq-a">使えます。Windows 10（1809以降）かWindows Server 2019以降に対応し、メモリは4GB以上が必要です。管理者として実行する必要はありません。</div>
+ </div>
+ <div class="faq-item">
+ <div class="faq-q">Node.jsのインストールは必要ですか？</div>
+ <div class="faq-a">公式がすすめるインストール方法なら不要です。デスクトップアプリにもClaude Codeが含まれています。</div>
+ </div>
+ </div>
+
+ <div class="dmm-camp-box" style="border:2px solid #1d4ed8;border-radius:10px;padding:16px 20px;margin:20px 0;background:#eff6ff;">
+ <p style="margin:0 0 6px;font-weight:700;color:#1e3a8a;">【PR】仕事でのAIの使い方を、講座で学びたい人へ</p>
+ <p style="margin:0 0 10px;font-size:0.92em;">1人で進めるのが不安な人は、「DMM 生成AI CAMP」の無料オンラインセミナーで講座の中身を確かめられます。Claude Code専門の講座ではないので、学べる内容をセミナーで確認してください。</p>
+ <a href="https://px.a8.net/svt/ejp?a8mat=4BGUE3+13W2B6+5VEK+5YRHE" rel="nofollow noopener" target="_blank" style="display:inline-block;background:#1d4ed8;color:#fff;padding:10px 22px;border-radius:8px;font-weight:700;text-decoration:none;">無料セミナーの日程を見る →</a>
+ <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGUE3+13W2B6+5VEK+5YRHE" alt="">
+ </div>
+
+ <section class="related-articles" style="background:#f8fafc;border-radius:12px;padding:24px;margin:32px 0;">
+ <h2 style="font-size:1.2em;margin-bottom:16px;">あわせて読みたい</h2>
+ <ul>
+ <li><a href="/articles/claude-pricing">Claudeの料金プラン比較</a></li>
+ <li><a href="/articles/github-copilot-review">GitHub Copilotの料金と使い方</a></li>
+ <li><a href="/articles/claude-howto">Claude AIの使い方</a></li>
+ </ul>
+ </section>
+
+ <p style="font-size:0.85em;color:#64748b;line-height:1.8;">参考（2027年1月2日に確認）：<br>
+ <a href="https://code.claude.com/docs/ja/quickstart" target="_blank" rel="noopener">Claude Code公式「クイックスタート」</a><br>
+ <a href="https://code.claude.com/docs/ja/setup" target="_blank" rel="noopener">Claude Code公式「高度なセットアップ」</a><br>
+ <a href="https://code.claude.com/docs/ja/desktop-quickstart" target="_blank" rel="noopener">Claude Code公式「デスクトップアプリを始める」</a><br>
+ <a href="https://code.claude.com/docs/ja/vs-code" target="_blank" rel="noopener">Claude Code公式「VS Codeで使用する」</a><br>
+ <a href="https://code.claude.com/docs/ja/troubleshoot-install" target="_blank" rel="noopener">Claude Code公式「インストールとログインのトラブルシューティング」</a><br>
+ <a href="https://code.claude.com/docs/ja/permission-modes" target="_blank" rel="noopener">Claude Code公式「権限モードを選択する」</a><br>
+ <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude公式の料金ページ</a></p>
+ </div>
+</div>
+
+<footer>
+ <div class="affiliate-disc">本サイトはアフィリエイト広告（A8.net等）を利用しています。記事内のリンクから商品・サービスを購入・申込みいただいた場合、当サイトに報酬が発生することがあります。</div>
+ <div class="footer-nav">
+ <a href="/">ホーム</a>
+ <a href="claude-review">Claudeレビュー</a>
+ <a href="chatgpt-review">ChatGPTレビュー</a>
+ <a href="/privacy-policy">プライバシーポリシー</a>
+ <a href="/contact">お問い合わせ</a>
+ </div>
+ <p>&copy; 2026 AI navi</p>
+</footer>
+
+<script src="../banner.js"></script>
+<script src="/sidebar.js?v=2027010202"></script>
+</body>
+</html>
