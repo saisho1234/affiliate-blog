@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stable Diffusion×Colab【2026年】使えない時の対処法 | AI navi</title>
   <meta name="description" content="Stable Diffusionの使い方を初心者向けに解説。Google Colabなら無料・インストール不要。使えない時の対処法やプロンプトの書き方も紹介【2026年最新】">
-  <meta name="keywords" content="Stable Diffusion,Google Colab,2026,使い方,無料,画像生成,インストール不要,使えない,対処法,AUTOMATIC1111,ComfyUI,SDXL,SD3,プロンプト,商用利用,Midjourney,DALL-E,比較,LoRA,AI画像生成">
+  <meta name="keywords" content="Stable Diffusion,Google Colab,2026,使い方,無料,画像生成,インストール不要,使えない,対処法,AUTOMATIC1111,ComfyUI,SDXL,SD3,プロンプト,商用利用,Midjourney,ChatGPT,比較,LoRA,AI画像生成">
   <meta property="og:title" content="Stable Diffusion×Colab【2026年】使えない時の対処法">
   <meta property="og:description" content="Stable Diffusionの使い方を初心者向けに解説。Google Colabなら無料・インストール不要。使えない時の対処法やプロンプトの書き方も紹介【2026年最新】">
   <meta property="og:url" content="https://ai-navi.app/articles/stable-diffusion-guide">
@@ -47,7 +47,7 @@
     {"@type":"Question","name":"ローカル環境に必要なPCスペックは？","acceptedAnswer":{"@type":"Answer","text":"最低限NVIDIA GPU（VRAM 4GB以上）・RAM 8GB・ストレージ20GB以上が必要です。快適に使うにはVRAM 8GB以上（RTX 3060以上）・RAM 16GB以上を推奨します。SDXLを使う場合はVRAM 8GB以上が必須です。Apple Silicon MacではMPS経由で動作しますが速度はNVIDIA GPUに劣ります。PCスペックが足りない場合はGoogle ColabやConoHa AI Canvasなどのクラウドサービスが代替手段になります。"}},
     {"@type":"Question","name":"Stable Diffusionで生成した画像は商用利用できる？","acceptedAnswer":{"@type":"Answer","text":"使用するモデルのライセンスによります。SD 1.5やSDXLの多くはCreativeML Open RAIL-Mライセンスで商用利用可能です。ただしモデルごとにライセンスが異なるため、Civitaiのモデルページやreadmeで必ず確認してください。SD 3系はStability AIのCommunity Licenseに従います。詳しくは商用利用ルールセクションをご覧ください。"}},
     {"@type":"Question","name":"MidjourneyとStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"Midjourneyはブラウザで手軽に使える有料サービス（月$10〜）で、初心者でも簡単に高品質画像を生成できます。Stable Diffusionは無料でオープンソースですが、高性能GPU（VRAM 8GB以上推奨）が必要で、セットアップにやや手間がかかります。一方でモデル・LoRA・拡張機能によるカスタマイズ性はStable Diffusionがかなり上です。詳しくはMidjourneyレビュー記事もご覧ください。"}},
-    {"@type":"Question","name":"DALL-E 3とStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならDALL-E 3、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。"}},
+    {"@type":"Question","name":"ChatGPTの画像生成とStable Diffusionの違いは？","acceptedAnswer":{"@type":"Answer","text":"ChatGPTの画像生成（ChatGPT Images）は無料版でも使え、Plus（月3,000円）で上限が増えます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならChatGPTの画像生成、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。"}},
     {"@type":"Question","name":"日本語プロンプトは使える？","acceptedAnswer":{"@type":"Answer","text":"基本的には英語プロンプトが推奨されます。日本語でも動作しますが精度が下がることが多いです。DeepLやChatGPTで英語に翻訳してからプロンプトを入力すると品質が向上します。SD 3以降はプロンプト理解度が向上し、日本語の精度も改善されています。"}},
     {"@type":"Question","name":"インストールは難しい？初心者でもできる？","acceptedAnswer":{"@type":"Answer","text":"AUTOMATIC1111を使えば比較的手順が整理されていますが、Pythonのインストールやコマンドライン操作が必要なため初心者にはハードルがあります。GPU付きのPCがない場合や、インストールでつまずきたくない場合は、ブラウザで使えるクラウドサービスやColab（無料版はWebUI実行が制限対象のため有料のProが確実）で生成の流れを掴んでから、ローカル環境に進むと挫折しにくくなります。"}},
     {"@type":"Question","name":"2026年おすすめのモデルは？","acceptedAnswer":{"@type":"Answer","text":"汎用性・品質ならSDXL（Stable Diffusion XL）が2026年現在も主流です。さらに高品質を求めるならSD 3.5 Mediumも選択肢に入ります。アニメ・イラスト系ならAnythingV5、リアル系ならRealisticVision、ファンタジー系ならDreamShaperが人気です。Civitaiで多数のモデルを無料でダウンロードできます。"}},
@@ -178,7 +178,7 @@
       <li>ローカル環境への必要スペックとインストール手順（AUTOMATIC1111 / ComfyUI）</li>
       <li><strong>プロンプトの書き方ガイド（日本語→英語変換のコツ・プロンプト例10個）</strong></li>
       <li>おすすめモデル・拡張機能紹介（SDXL・SD 3・LoRA）</li>
-      <li><strong>Stable Diffusion vs Midjourney vs DALL-E 3 比較表</strong></li>
+      <li><strong>Stable Diffusion vs Midjourney vs ChatGPTの画像生成 比較表</strong></li>
       <li><strong>生成した画像の商用利用ルール</strong></li>
       <li>よくあるエラーと解決策（RuntimeError・CUDA out of memory など）</li>
       <li>PCスペック不足でも使えるクラウド代替手段</li>
@@ -244,7 +244,7 @@
       <li><a href="#what">Stable Diffusionとは？</a></li>
       <li><a href="#colab-trouble">2026年最新: Google ColabでStable Diffusionが使えない問題と解決策</a> <span class="section-new-badge">NEW</span></li>
       <li><a href="#colab">Google Colabで無料で使う方法（2026年8月版）</a></li>
-      <li><a href="#compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 どれを選ぶか</a> <span class="section-new-badge">NEW</span></li>
+      <li><a href="#compare-tools">Stable Diffusion vs Midjourney vs ChatGPTの画像生成 どれを選ぶか</a> <span class="section-new-badge">NEW</span></li>
       <li><a href="#requirements">必要なスペック・環境</a></li>
       <li><a href="#install">ローカル環境のインストール方法</a></li>
       <li><a href="#howto">基本的な使い方・プロンプトの書き方</a></li>
@@ -288,7 +288,7 @@
       <img width="640" height="426" src="../images/photos/ai-robot.webp" alt="Stable Diffusion画像生成AI" style="width: 100%; height: 240px; object-fit: cover;" loading="lazy">
     </div>
     <p>Stable Diffusion（ステーブル・ディフュージョン）は、Stability AIが開発した<strong>オープンソースの画像生成AI</strong>です。2022年の公開以来、世界中のユーザーや開発者に利用されており、テキストから高品質な画像を生成できます。</p>
-    <p>最大の特徴は<strong>完全無料でローカル環境（自分のPC）にインストールできる</strong>こと。MidjourneyやDALL-Eのような有料クラウドサービスと異なり、一度環境を構築すれば生成コストがかからず、画像枚数の制限もありません。</p>
+    <p>最大の特徴は<strong>完全無料でローカル環境（自分のPC）にインストールできる</strong>こと。MidjourneyやChatGPTのようなクラウドサービスと異なり、一度環境を構築すれば生成コストがかからず、画像枚数の制限もありません。</p>
     <p>ソースコードとモデルの重みが公開されているので、第三者が作った派生モデルや拡張機能が大量にあります。CivitaiやHugging Faceでモデルを差し替えるだけで、写真風・アニメ塗り・水彩風と画風を切り替えられます。</p>
     <ul>
       <li><strong>オープンソース</strong>：無料・商用利用可（モデルによる）</li>
@@ -557,14 +557,14 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
       <strong>注意:</strong> 公開ノートブックは作者が更新をやめると動かなくなります。1時間以上の作業や数十枚単位の生成をするなら、ConoHa AI CanvasかColab Pro（月1,179円）に移したほうが途中で止まりません。
     </div>
 
-    <!-- ===== 4. SD vs Midjourney vs DALL-E 3 比較表 ===== -->
-    <h2 id="compare-tools">Stable Diffusion vs Midjourney vs DALL-E 3 どれを選ぶか</h2>
-    <p>3つとも「文章から画像を作る」点は同じですが、お金のかかり方と手間のかかる場所が違います。SDは初期設定に時間がかかる代わりに生成は無料、MidjourneyとDALL-E 3は月額を払う代わりに設定がほぼ要りません。</p>
+    <!-- ===== 4. SD vs Midjourney vs ChatGPTの画像生成 比較表 ===== -->
+    <h2 id="compare-tools">Stable Diffusion vs Midjourney vs ChatGPTの画像生成 どれを選ぶか</h2>
+    <p>3つとも「文章から画像を作る」点は同じですが、お金のかかり方と手間のかかる場所が違います。SDは初期設定に時間がかかる代わりに生成は無料、Midjourneyは月額制、ChatGPTの画像生成は無料でも使えて上限を増やすには月額が必要ですが、どちらも設定はほぼ要りません。</p>
 
     <div class="compare-table-wrap">
       <table class="compare-table">
         <thead>
-          <tr><th>項目</th><th class="compare-highlight-green">Stable Diffusion</th><th class="compare-highlight-blue">Midjourney</th><th class="compare-highlight-purple">DALL-E 3</th></tr>
+          <tr><th>項目</th><th class="compare-highlight-green">Stable Diffusion</th><th class="compare-highlight-blue">Midjourney</th><th class="compare-highlight-purple">ChatGPTの画像生成</th></tr>
         </thead>
         <tbody>
           <tr><td><strong>料金</strong></td><td><span class="tag-free">無料（ローカル/Colab）</span></td><td><span class="tag-paid">月$10〜$60</span></td><td><span class="tag-paid">ChatGPT Plus 月3,000円</span></td></tr>
@@ -585,7 +585,7 @@ drive.mount(<span class="string">'/content/drive'</span>)</div>
     </div>
 
     <div class="info-box">
-      <strong>選び方:</strong> 同じキャラや画風で大量に作る・LoRAで学習させたいなら<strong>Stable Diffusion</strong>。設定なしで見栄えのいい1枚が欲しいなら<strong>Midjourney</strong>。すでにChatGPT Plusを払っていて、日本語で指示を出したい・画像内に文字を入れたいなら<strong>DALL-E 3</strong>で追加費用なしに済みます。詳しい比較は<a href="ai-image-generation">AI画像生成ツール比較記事</a>もご覧ください。
+      <strong>選び方:</strong> 同じキャラや画風で大量に作る・LoRAで学習させたいなら<strong>Stable Diffusion</strong>。設定なしで見栄えのいい1枚が欲しいなら<strong>Midjourney</strong>。すでにChatGPT Plusを払っていて、日本語で指示を出したい・画像内に文字を入れたいなら<strong>ChatGPTの画像生成</strong>で追加費用なしに済みます。詳しい比較は<a href="ai-image-generation">AI画像生成ツール比較記事</a>もご覧ください。
     </div>
 
     <!-- 関連ツール比較ボックス（内部リンク誘導） -->
@@ -1380,8 +1380,8 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         <div class="faq-a">Midjourneyはブラウザで手軽に使える有料サービス（月$10〜）で、初心者でも簡単に高品質画像を生成できます。Stable Diffusionは無料でオープンソースですが、高性能GPU（VRAM 8GB以上推奨）が必要で、セットアップにやや手間がかかります。一方でモデル・LoRA・拡張機能によるカスタマイズ性はStable Diffusionがかなり上です。詳しくは<a href="midjourney-review">Midjourneyレビュー記事</a>もご覧ください。</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">DALL-E 3とStable Diffusionの違いは？</div>
-        <div class="faq-a">DALL-E 3はOpenAIが提供するAI画像生成で、ChatGPT Plus（月3,000円）経由で利用できます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならDALL-E 3、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。</div>
+        <div class="faq-q">ChatGPTの画像生成とStable Diffusionの違いは？</div>
+        <div class="faq-a">ChatGPTの画像生成（ChatGPT Images）は無料版でも使え、Plus（月3,000円）で上限が増えます。日本語で指示しても意図をよく汲み取り、画像内の文字描写も得意です。Stable Diffusionは無料・オープンソースでカスタマイズ性が高い反面、環境構築が必要です。すでにChatGPT Plusを契約しているならChatGPTの画像生成、モデルやLoRAで絵柄を作り込みたいならStable Diffusionが向いています。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">日本語プロンプトは使える？</div>
@@ -1471,7 +1471,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     <!-- チャット形式Q&A -->
     <div class="chat-box">
       <img src="/images/reader-avatar.svg" alt="読者" class="chat-avatar" width="52" height="52" loading="lazy">
-      <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">Stable Diffusionって結局、パソコンが古いと無理ですか？</div></div>
+      <div class="chat-content"><div class="chat-name">よくある疑問</div><div class="chat-bubble">Stable Diffusionって結局、パソコンが古いと無理ですか？</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
       <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">ローカルで動かすのは厳しいですが、クラウドなら大丈夫です。ColabやConoHa AI Canvasは生成をクラウド側のGPUがやるので、手元のPCはブラウザが動けば足ります。ただColabの無料版はWebUIの実行が制限対象になったので、続けるなら有料プランか専用サービスを選んでください。</div></div>
@@ -1479,7 +1479,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
     </div>
     <div class="chat-box">
       <img src="/images/reader-avatar.svg" alt="読者" class="chat-avatar" width="52" height="52" loading="lazy">
-      <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">生成した画像って商用利用できるんですか？SNSや仕事に使いたいんですが。</div></div>
+      <div class="chat-content"><div class="chat-name">よくある疑問</div><div class="chat-bubble">生成した画像って商用利用できるんですか？SNSや仕事に使いたいんですが。</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
       <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">基本的にStable Diffusionで生成した画像は商用利用OKです。ただし使用したモデルのライセンスを必ず確認してください。Civitaiからダウンロードしたモデルは商用禁止のものもあります。公式のSD 1.5・SDXLはOpenRAIL系ライセンスで商用利用可。SD 3.5は年間売上$100万未満なら無料で使えます。</div></div>
@@ -1566,7 +1566,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
 <a href="../articles/midjourney-review" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">Midjourney レビュー【2026年最新】料金・使い方・商用利用まで解説</a>
 </li>
 <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
-<a href="../articles/ai-image-generation" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">AI画像生成ツール比較おすすめ8選｜Stable Diffusion・Midjourney・DALL-Eを比較</a>
+<a href="../articles/ai-image-generation" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">AI画像生成ツール比較おすすめ8選｜Stable Diffusion・Midjourney・ChatGPTを比較</a>
 </li>
 <li style="margin-bottom: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #e2e8f0;">
 <a href="../articles/comfyui-howto" style="text-decoration: none; color: #1a1a1a; font-weight: bold;">ComfyUIのインストール方法と使い方</a>
@@ -1604,7 +1604,7 @@ beautiful anime girl, blue hair, sunset background, high quality, detailed, 8k</
         <a href="/articles/ai-image-generation" style="display: block; text-decoration: none; background: rgba(255,255,255,0.1); border-radius: 10px; padding: 20px; border: 1px solid rgba(255,255,255,0.2); transition: background 0.2s;">
           <span style="display: inline-block; background: #2563eb; color: #fff; font-size: 0.7rem; font-weight: 700; padding: 3px 10px; border-radius: 4px; margin-bottom: 10px;">比較</span>
           <h3 style="color: #fff; font-size: 1rem; margin: 0 0 8px; border: none;">AI画像生成ツールおすすめ15選比較【2026年最新】</h3>
-          <p style="color: #94a3b8; font-size: 0.85rem; margin: 0;">Stable Diffusion以外にも多数のAI画像生成ツールがあります。Midjourney・DALL-E・Adobe Firefly含む15ツールを比較。</p>
+          <p style="color: #94a3b8; font-size: 0.85rem; margin: 0;">Stable Diffusion以外にも多数のAI画像生成ツールがあります。Midjourney・ChatGPT・Adobe Firefly含む15ツールを比較。</p>
           <span style="display: inline-block; margin-top: 12px; color: #60a5fa; font-weight: 700; font-size: 0.88rem;">AI画像生成ツール比較を見る →</span>
         </a>
         <a href="/articles/conoha-ai-canvas-howto" style="display: block; text-decoration: none; background: rgba(255,255,255,0.1); border-radius: 10px; padding: 20px; border: 1px solid rgba(255,255,255,0.2); transition: background 0.2s;">

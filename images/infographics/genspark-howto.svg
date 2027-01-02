@@ -2,7 +2,7 @@
   <rect width="800" height="500" fill="#f8fafc" rx="16"/>
   <rect x="0" y="0" width="800" height="72" fill="#2563eb" rx="16"/>
   <rect x="0" y="56" width="800" height="16" fill="#2563eb"/>
-  <text x="400" y="44" text-anchor="middle" fill="white" font-size="22" font-weight="bold">Genspark 料金プラン早見表（2026年11月時点）</text>
+  <text x="400" y="44" text-anchor="middle" fill="white" font-size="22" font-weight="bold">Genspark 料金プラン早見表（2027年1月時点）</text>
 
   <!-- Free -->
   <rect x="28" y="92" width="236" height="300" fill="white" rx="12" stroke="#dbeafe" stroke-width="2"/>

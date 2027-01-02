@@ -42,7 +42,7 @@
     {"@type":"Question","name":"CopilotとChatGPTはどう違いますか？","acceptedAnswer":{"@type":"Answer","text":"最大の違いはMicrosoftエコシステムとの統合です。CopilotはBingのWeb検索と連携してリアルタイム情報を取得でき、Windows・Edge・Microsoft 365と深く統合されています。ChatGPTはOpenAIが開発した独立したAIサービスで、プラグインやGPTs機能が充実しています。どちらもOpenAIのGPT-5系などのモデルを使っていますが、用途や使用環境によって選択が変わります。"}},
     {"@type":"Question","name":"Copilotは日本語で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Copilotは日本語に完全対応しています。日本語で質問・指示を入力すれば日本語で回答が返ってきます。翻訳・要約・文章作成なども日本語で問題なく利用できます。"}},
     {"@type":"Question","name":"WordやExcelでCopilotを使うには？","acceptedAnswer":{"@type":"Answer","text":"WordやExcelでCopilotを使うには、Microsoft 365のサブスクリプション（Microsoft 365 PersonalまたはFamily）が必要です。さらにCopilotの有料プラン（Copilot Proは新規販売終了・後継はMicrosoft 365 Premium）に加入することで、Word・Excel・PowerPoint・Outlook・OneNote内でCopilot機能が有効になります。リボンメニューにCopilotボタンが表示され、文書の要約・文章生成・データ分析などをAIがサポートします。"}},
-    {"@type":"Question","name":"Copilotで画像を生成できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Copilotの「Designer（旧Bing Image Creator）」機能でAI画像生成が可能です。テキストで描きたい画像を説明すると、DALL-E 3ベースの高品質な画像を生成してくれます。無料版でも利用できますが、高速生成のブーストには制限があります。"}},
+    {"@type":"Question","name":"Copilotで画像を生成できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Copilotの「Designer（旧Bing Image Creator）」機能でAI画像生成が可能です。テキストで描きたい画像を説明すると、指示に沿った画像を生成してくれます。無料版でも利用できますが、高速生成のブーストには制限があります。"}},
     {"@type":"Question","name":"Copilot for Microsoft 365とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Copilot for Microsoft 365は、企業向けのAI機能パッケージです。Word・Excel・PowerPoint・Outlook・TeamsなどのMicrosoft 365アプリ全体にCopilot機能を統合し、業務データと連携したAIアシスタントとして機能します。個人向けのMicrosoft 365 Premium（旧Copilot Pro）とは異なり、組織のデータを安全に活用できるエンタープライズ向け設計になっています。"}},
     {"@type":"Question","name":"Copilotはスマホで使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい、Microsoft CopilotはiOS・Android向けの公式アプリが提供されており、スマートフォンから無料で利用できます。App StoreまたはGoogle Playで「Microsoft Copilot」を検索してインストールしてください。スマホアプリでもテキスト生成・画像生成・Web検索連携が利用できます。"}},
     {"@type":"Question","name":"CopilotはGPT-4を使っていますか？","acceptedAnswer":{"@type":"Answer","text":"現在のMicrosoft Copilotは、OpenAIのGPT-5系などの最新モデルを使っています。MicrosoftはOpenAIへの大規模投資により最新モデルへの優先アクセス権を持っています。使われるモデルは時期や機能によって変わり、無料版でも利用できますが、混雑時は応答が制限される場合があります。"}},
@@ -176,7 +176,7 @@
     <ul>
       <li><strong>テキスト生成・文章作成</strong>：メール文章・報告書・企画書のドラフト生成</li>
       <li><strong>Web検索連携</strong>：Bingと統合したリアルタイム情報収集・要約</li>
-      <li><strong>画像生成（Designer）</strong>：DALL-E 3ベースのAI画像生成</li>
+      <li><strong>画像生成（Designer）</strong>：文章の指示から画像を作れる</li>
       <li><strong>コード生成・デバッグ</strong>：Python・JavaScript等のコード作成支援</li>
       <li><strong>翻訳・要約</strong>：多言語翻訳と長文の要約</li>
       <li><strong>Microsoft 365連携</strong>：Word・Excel・PowerPoint・Teams・Outlookとの統合（有料）</li>
@@ -379,8 +379,8 @@
           </tr>
           <tr>
             <td>画像生成</td>
-            <td>DALL-E 3</td>
-            <td>DALL-E 3</td>
+            <td>対応</td>
+            <td>対応</td>
             <td>なし</td>
             <td>Imagen 3</td>
           </tr>
@@ -506,7 +506,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Copilotで画像を生成できますか？</div>
-        <div class="faq-a">はい、Copilotの「Designer（旧Bing Image Creator）」機能でAI画像生成が可能です。テキストで描きたい画像を説明すると、DALL-E 3ベースの高品質な画像を生成してくれます。無料版でも利用できますが、高速生成のブーストには制限があります。</div>
+        <div class="faq-a">はい、Copilotの「Designer（旧Bing Image Creator）」機能でAI画像生成が可能です。テキストで描きたい画像を説明すると、指示に沿った画像を生成してくれます。無料版でも利用できますが、高速生成のブーストには制限があります。</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Copilot for Microsoft 365とは何ですか？</div>
@@ -541,7 +541,7 @@
     <!-- チャット形式Q&A -->
     <div class="chat-box">
       <img src="/images/reader-avatar.svg" alt="読者" class="chat-avatar" width="52" height="52" loading="lazy">
-      <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">CopilotとChatGPTの無料版、どちらを先に試すべきですか？</div></div>
+      <div class="chat-content"><div class="chat-name">よくある疑問</div><div class="chat-bubble">CopilotとChatGPTの無料版、どちらを先に試すべきですか？</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
       <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">WindowsユーザーならCopilotから始めるのがおすすめです。タスクバーのボタンひとつで起動でき、無料でリアルタイムWeb検索も使えます。Google系サービスをよく使う方はGeminiとの比較も検討してみてください。</div></div>
@@ -549,7 +549,7 @@
     </div>
     <div class="chat-box">
       <img src="/images/reader-avatar.svg" alt="読者" class="chat-avatar" width="52" height="52" loading="lazy">
-      <div class="chat-content"><div class="chat-name">読者からの質問</div><div class="chat-bubble">Copilot ProはMicrosoft 365を持っていないと意味がないですか？</div></div>
+      <div class="chat-content"><div class="chat-name">よくある疑問</div><div class="chat-bubble">Copilot ProはMicrosoft 365を持っていないと意味がないですか？</div></div>
     </div>
     <div class="chat-box" style="justify-content:flex-end;">
       <div class="chat-content" style="align-items:flex-end;"><div class="chat-name" style="text-align:right;">小田 健真（筆者）</div><div class="chat-bubble bubble-recommend">Copilot Proは新規販売が終了しているので、これから申し込むなら後継のMicrosoft 365 Premiumが対象です。Copilot Pro時代はOffice連携にMicrosoft 365との両方への加入（月計5,000円弱）が必要でした。後継のMicrosoft 365 Premium（月3,200円）は、WordやExcelなどのアプリとCopilotの両方を含むため、別々に契約する必要はありません。</div></div>
