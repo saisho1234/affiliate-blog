@@ -212,7 +212,7 @@
 (function () {
   var blocks = document.querySelectorAll('pre, .code-block, code[style*="display:block"]');
   blocks.forEach(function (el) {
-    if (el.closest('.code-copy-wrap') || el.closest('.prompt-box') || (el.tagName === 'CODE' && el.closest('pre'))) return;
+    if (el.closest('.code-copy-wrap') || (el.closest('.prompt-box') && el.closest('.prompt-box').querySelector('.pb-copy')) || (el.tagName === 'CODE' && el.closest('pre'))) return;
     var wrap = document.createElement('div');
     wrap.className = 'code-copy-wrap';
     el.parentNode.insertBefore(wrap, el);
