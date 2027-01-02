@@ -147,7 +147,7 @@
   else if (path.includes('eikaiwa') || path.includes('speak') || path.includes('english')) idx = 8;
   else if (path.includes('design') || path.includes('canva') || path.includes('miri') || path.includes('gamma') || path.includes('free-ai')) idx = 0;
   // 学び直し系だけDMM。AIチャットのレビューは無料ツールを探す読者なので、12月に登録率11%のMiriCanvasへ(2026-12-27)
-  else if (path.includes('generative-ai') || path.includes('genai')) idx = 10; // DMM 生成AI CAMP（無料セミナー予約2,257円）
+  else if (path.includes('generative-ai') || path.includes('genai') || path.includes('g-kentei')) idx = 10; // DMM 生成AI CAMP（無料セミナー予約2,257円）
   else if (path.includes('writing')) idx = 0;
   else idx = 0; // デフォルト: MiriCanvas
 
